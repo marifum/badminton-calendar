@@ -42,8 +42,12 @@ def scrape_address_playwright(page, url, plz_raw, ort_raw):
         return fallback_addr, "" # (Location, Halle)
     
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=15000)
-        page.wait_for_selector('.h-card', timeout=5000)
+        # Dem GitHub-Server 30 Sekunden Zeit geben, die Grundseite zu laden
+        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        
+        # Dem Server 15 Sekunden Zeit geben, bis das JavaScript die Adresse anzeigt
+        page.wait_for_selector('.h-card', timeout=15000)
+
         
         # 1. Hallenname aus der Überschrift holen
         hall_name = ""
@@ -253,5 +257,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
