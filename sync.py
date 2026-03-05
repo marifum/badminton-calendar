@@ -29,9 +29,9 @@ def get_ej_type(row):
     return has_e, has_j
 
 def scrape_address_playwright(page, url, plz_raw, ort_raw):
-    """Gibt ein Tupel (Location, Halle) zurück. Location = Nur Straße & Ort."""
+    """Sucht nach Adresse und Halle, klickt automatisch US/DE-Cookie-Banner weg."""
     
-    # Fallback-Adresse bereinigen
+    # 1. Fallback-Adresse bereinigen
     plz = str(plz_raw).split('.')[0].strip() if pd.notna(plz_raw) else ""
     if plz.lower() == 'nan' or plz == 'none': plz = ""
     ort = str(ort_raw).strip() if pd.notna(ort_raw) else ""
@@ -39,38 +39,47 @@ def scrape_address_playwright(page, url, plz_raw, ort_raw):
     fallback_addr = f"{plz} {ort}".strip() if f"{plz} {ort}".strip() else "Ort unbekannt"
     
     if pd.isna(url) or not str(url).startswith('http'):
-        return fallback_addr, "" # (Location, Halle)
+        return fallback_addr, ""
     
     try:
-        # Dem GitHub-Server 30 Sekunden Zeit geben, die Grundseite zu laden
+        # Dem Server 30 Sekunden Zeit geben, die Grundseite zu laden
         page.goto(url, wait_until="domcontentloaded", timeout=30000)
         
-        # Dem Server 15 Sekunden Zeit geben, bis das JavaScript die Adresse anzeigt
-        page.wait_for_selector('.h-card', timeout=15000)
-
+        # --- DER SERVER-COOKIE-KLICKER ---
+        try:
+            # Nutzt jetzt die exakte HTML-Klasse (.js-accept-basic) für den US-Server
+            # plus unsere alten Fallbacks für deutsche Text-Versionen
+            cookie_btn = page.locator(".js-accept-basic, button:has-text('Zustimmen'), button:has-text('Akzeptieren'), button:has-text('Alle akzeptieren'), button:has-text('Accept')").first
+            cookie_btn.click(timeout=3000)
+            time.sleep(1.5) # Etwas mehr Zeit für den Server zum Nachladen geben
+        except Exception:
+            pass # Kein Banner da, alles bestens!
         
-        # 1. Hallenname aus der Überschrift holen
+        # --- ADRESSE SUCHEN ---
+        # Wir geben dem Server maximal 15 Sekunden Zeit, das Adressfeld zu laden
+        page.wait_for_selector('.h-card', timeout=15000)
+        
         hall_name = ""
         block = page.locator('.media__content').filter(has=page.locator('.h-card'))
         if block.count() > 0 and block.locator('.media__title').count() > 0:
             hall_name = block.locator('.media__title').first.inner_text().strip()
 
-        # 2. Straße, PLZ, Ort aus der .h-card einsammeln
         card = page.locator('.h-card').first
         street = card.locator('.p-street-address').first.inner_text().strip() if card.locator('.p-street-address').count() > 0 else ""
         zip_code = card.locator('.p-postal-code').first.inner_text().strip() if card.locator('.p-postal-code').count() > 0 else ""
         city = card.locator('.p-locality').first.inner_text().strip() if card.locator('.p-locality').count() > 0 else ""
+        
+        # Schneidet hässliche Zusätze wie "[01-0551]" ab
         if "[" in city and "]" in city:
             city = city.split("[")[0].strip()
                 
-        # 3. Logik-Check: Hat der Veranstalter die Halle als Straße eingetragen?
+        # Prüfen auf typische Hallen-Wörter im Straßenfeld (Faulheit der Veranstalter abfangen)
         if not hall_name and street:
-            # Prüfen auf typische Hallen-Wörter
             if any(kw in street.lower() for kw in ['halle', 'schule', 'sph', 'arena', 'gymnasium']):
-                hall_name = street # In Halle verschieben
-                street = ""        # Aus Straße entfernen
+                hall_name = street 
+                street = ""        
                 
-        # 4. Location bauen (nur Straße, PLZ, Ort)
+        # Puzzleteile intelligent zusammenfügen
         adress_teile = []
         if street and street.lower() != hall_name.lower():
             adress_teile.append(street)
@@ -83,10 +92,11 @@ def scrape_address_playwright(page, url, plz_raw, ort_raw):
             
         return location_str, hall_name
             
-    except Exception as e:
-         print(f"⚠️ Scraping-Fehler bei {url}: {e}") 
-        
-    return fallback_addr, ""
+    except Exception:
+        # Wenn auch nach 15 Sekunden keine Adresse gefunden wurde (weil der Veranstalter 
+        # keine auf der Webseite eingetragen hat), nutzen wir lautlos den CSV-Fallback.
+        return fallback_addr, ""
+
 
 # ==========================================
 # 3. HAUPTLOGIK & GOOGLE UPLOAD
@@ -257,6 +267,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
 
