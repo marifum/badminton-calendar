@@ -30,4 +30,4 @@ jobs:
 
       - name: Kalender-Skript starten
         # HIER DEN NAMEN DEINER PYTHON DATEI EINTRAGEN (falls sie nicht badminton_sync.py heißt)
-        run: python badminton_sync.py 
+        run: python sync.py 
