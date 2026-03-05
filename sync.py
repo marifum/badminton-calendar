@@ -14,7 +14,7 @@ import os
 # ==========================================
 CSV_URL = "https://turniere.badminton.de/download?name=&year=2026&remaining=remaining&colortype=&jws=0&form%5Bsearch%5D=1&federation%5B%5D=70&federation%5B%5D=91&federation%5B%5D=86&federation%5B%5D=87&federation%5B%5D=88&agegroup%5B%5D=U9&agegroup%5B%5D=U11&agegroup%5B%5D=U13&agegroup%5B%5D=U15&agegroup%5B%5D=U17&agegroup%5B%5D=U19&agegroup%5B%5D=U22&agegroup%5B%5D=O19&category%5B%5D=79&category%5B%5D=80&category%5B%5D=81&category%5B%5D=82&category%5B%5D=83&category%5B%5D=108&category%5B%5D=107&category%5B%5D=106&category%5B%5D=104&category%5B%5D=97&category%5B%5D=102&category%5B%5D=92&category%5B%5D=98&category%5B%5D=93&category%5B%5D=87&category%5B%5D=95&category%5B%5D=91&category%5B%5D=88&category%5B%5D=103&category%5B%5D=94&category%5B%5D=84&category%5B%5D=86&category%5B%5D=100&category%5B%5D=89&category%5B%5D=85&discipline%5B%5D=Einzel&discipline%5B%5D=Doppel&discipline%5B%5D=Mixed" # Hier deine komplette CSV-URL einfügen
 CALENDAR_ID = "018e97dc2b7e7735dccf157d8fdb1a0b04f67939240620bd111ca5639ec0fd16@group.calendar.google.com"
-CREDENTIALS_FILE = "badminton_cal\\badmintonkalender-sync-7052aee6651c.json"
+CREDENTIALS_FILE = "credentials.json"
 
 # ==========================================
 # 2. HILFSFUNKTIONEN
@@ -253,3 +253,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
