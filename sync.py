@@ -79,8 +79,8 @@ def scrape_address_playwright(page, url, plz_raw, ort_raw):
             
         return location_str, hall_name
             
-    except Exception:
-        pass 
+    except Exception as e:
+         print(f"⚠️ Scraping-Fehler bei {url}: {e}") 
         
     return fallback_addr, ""
 
@@ -253,4 +253,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
