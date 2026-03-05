@@ -1,0 +1,33 @@
+name: Kalender Auto-Sync
+
+on:
+  schedule:
+    # Läuft jeden 1. des Monats um 04:00 Uhr nachts (Serverzeit)
+    - cron: '0 4 1 * *'
+  workflow_dispatch: # Erlaubt dir, das Skript jederzeit per Knopfdruck manuell zu starten
+
+jobs:
+  run-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code vom Repository laden
+        uses: actions/checkout@v3
+
+      - name: Python installieren
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Bibliotheken installieren
+        run: |
+          pip install requests pandas google-api-python-client playwright
+          playwright install chromium
+
+      - name: Geheime JSON-Dateien wiederherstellen
+        run: |
+          echo '${{ secrets.GOOGLE_CREDENTIALS }}' > credentials.json
+          echo '${{ secrets.COOKIE_STATE }}' > cookie_state.json
+
+      - name: Kalender-Skript starten
+        # HIER DEN NAMEN DEINER PYTHON DATEI EINTRAGEN (falls sie nicht badminton_sync.py heißt)
+        run: python badminton_sync.py 
