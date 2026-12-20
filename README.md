@@ -36,7 +36,8 @@ Welche Kalender angezeigt werden, steht in der Adresse hinter `feeds=`:
 
 | Parameter | Wirkung |
 |---|---|
-| `feeds=verein-erwachsene,verein-jugend` | Kalender auswählen (Standard: alle) |
+| `feeds=verein-erwachsene,verein-jugend` | Kalender auswählen (Standard: alle Turnier-Kalender) |
+| `feeds=…,meldeschluss-verein-jugend` | Meldeschlüsse zusätzlich als eigene Einträge anzeigen (nur wenn angegeben) |
 | `view=month` | mit Monatsansicht starten (Standard: Liste) |
 | `embed=1` | ohne Überschrift, für das Einbetten |
 

@@ -45,6 +45,7 @@
   .ev { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; border: 1px solid var(--line);
         border-left: 4px solid var(--c); border-radius: var(--radius); margin-bottom: 8px; background: var(--bg); }
   .ev.past { opacity: .55; }
+  .ev.dl { background: color-mix(in srgb, var(--c) 7%, white); border-style: dashed; border-left-style: solid; }
   .date { text-align: center; line-height: 1.1; }
   .date .d { font-size: 1.45rem; font-weight: 700; }
   .date .w { font-size: .78rem; color: var(--muted); }
@@ -144,7 +145,9 @@
 
 <script>
 const COLORS = { "mein-sachsen": "#1f9d55", "mein-thueringen": "#2457c5", "mein-info": "#8a93a6",
-                 "verein-erwachsene": "#8e44ad", "verein-jugend": "#1f9d55" };
+                 "verein-erwachsene": "#8e44ad", "verein-jugend": "#1f9d55",
+                 "meldeschluss-mein": "#c0392b", "meldeschluss-verein-erwachsene": "#d35400",
+                 "meldeschluss-verein-jugend": "#e0a100" };
 const FALLBACK = ["#d35400", "#16a085", "#c0392b", "#2c3e50"];
 const WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
 const params = new URLSearchParams(location.search);
@@ -165,8 +168,10 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(init).catch
 function init(d) {
   data = d;
   const wanted = (params.get("feeds") || "").split(",").map(s => s.trim()).filter(Boolean);
+  // Turnier-Kalender: ohne Angabe alle. Meldeschluss-Kalender: nur, wenn sie in "feeds=" stehen.
   feeds = data.feeds.filter(f => !wanted.length || wanted.includes(f.id))
-                    .map((f, i) => ({ ...f, color: COLORS[f.id] || FALLBACK[i % FALLBACK.length] }));
+    .concat((data.deadline_feeds || []).filter(f => wanted.includes(f.id)).map(f => ({ ...f, deadline: true })))
+    .map((f, i) => ({ ...f, color: COLORS[f.id] || FALLBACK[i % FALLBACK.length] }));
   feeds.forEach(f => active.add(f.id));
   $("#stand").textContent = "Quelle: turniere.badminton.de · Stand " +
     new Date(data.generated).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" });
@@ -191,8 +196,9 @@ function buildPrint() {
   const months = +$("#p-months").value;
   const from = new Date(); const to = new Date(from.getFullYear(), from.getMonth() + months, from.getDate());
   const toIso = to.toLocaleDateString("sv-SE");
-  const evs = visibleEvents().filter(e => e.end > todayIso && e.start < toIso);
-  const shown = feeds.filter(f => active.has(f.id));
+  // Meldeschlüsse stehen in der Tabelle schon als eigene Spalte
+  const evs = visibleEvents().filter(e => !e.isDeadline && e.end > todayIso && e.start < toIso);
+  const shown = feeds.filter(f => active.has(f.id) && !f.deadline);
   const short = iso => fmt(day(iso), { weekday: "short", day: "2-digit", month: "2-digit" });
   let rows = "", m = "";
   for (const e of evs) {
@@ -225,13 +231,29 @@ function setView(v) {
 // Termine, die zu einem sichtbaren Kalender gehören; Titel/Farbe vom ersten passenden Kalender
 function visibleEvents() {
   const q = $("#q").value.trim().toLowerCase();
-  return data.events.map(e => {
-    const fs = feeds.filter(f => active.has(f.id) && e.feeds[f.id]);
-    if (!fs.length) return null;
-    const first = e.feeds[fs[0].id];
-    const clashes = [...new Set(fs.flatMap(f => e.feeds[f.id].clashes))];
-    return { ...e, title: first.title, color: fs[0].color, feedList: fs, clashes };
-  }).filter(e => e && (!q || [e.name, e.location, e.org, ...(e.also || [])].join(" ").toLowerCase().includes(q)));
+  const out = [];
+  for (const e of data.events) {
+    // Turnier selbst
+    const fs = feeds.filter(f => !f.deadline && active.has(f.id) && e.feeds[f.id]);
+    if (fs.length) {
+      const first = e.feeds[fs[0].id];
+      const clashes = [...new Set(fs.flatMap(f => e.feeds[f.id].clashes))];
+      out.push({ ...e, title: first.title, color: fs[0].color, feedList: fs, clashes });
+    }
+    // Meldeschluss als eigener Termin, wenn ein passender Meldeschluss-Kalender gewählt ist
+    const ds = feeds.filter(f => f.deadline && active.has(f.id) && f.sources.some(s => e.feeds[s]));
+    const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(e.deadline || "");
+    if (ds.length && m) {
+      const iso = `${m[3]}-${m[2]}-${m[1]}`;
+      const src = ds[0].sources.find(s => e.feeds[s]);
+      const next = new Date(day(iso).getTime() + 864e5).toLocaleDateString("sv-SE");
+      out.push({ ...e, id: "ms-" + e.id, isDeadline: true, tournament: { start: e.start, end: e.end },
+                 start: iso, end: next, color: ds[0].color, feedList: ds, clashes: [],
+                 title: "📝 Meldeschluss: " + e.feeds[src].title.replace(/^⚠️\s*/, "") });
+    }
+  }
+  return out.filter(e => !q || [e.name, e.location, e.org, ...(e.also || [])].join(" ").toLowerCase().includes(q))
+            .sort((a, b) => a.start.localeCompare(b.start));
 }
 
 function render() {
@@ -256,11 +278,14 @@ function card(e) {
     .concat(Object.entries(e.links).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${k === "turnier.de" ? "🔗 turnier.de" : "📄 " + esc(k)}</a>`));
   const deadline = e.deadline ? ` · Meldeschluss ${esc(e.deadline)}` : "";
   const tags = e.feedList.length > 1 || feeds.length > 1 ? e.feedList.map(f => `<span class="tag">${esc(f.name)}</span>`).join("") : "";
-  return `<article class="ev${e.end <= todayIso ? " past" : ""}" style="--c:${e.color}">
+  const meta = e.isDeadline
+    ? `Meldeschluss ${esc(dateRange(e))} · Turnier ${esc(dateRange(e.tournament))}`
+    : `${esc(dateRange(e))}${deadline} · ${esc(e.category)}`;
+  return `<article class="ev${e.isDeadline ? " dl" : ""}${e.end <= todayIso ? " past" : ""}" style="--c:${e.color}">
     <div class="date"><div class="d">${s.getDate()}</div><div class="w">${fmt(s, { weekday: "short" })}</div></div>
     <div>
       <p class="title">${esc(e.title)}</p>
-      <div class="meta">${esc(dateRange(e))}${deadline} · ${esc(e.category)}</div>
+      <div class="meta">${meta}</div>
       <div class="place">${place}</div>
       <div class="links">${links.join("")}</div>
       ${e.also?.length ? `<div class="meta" style="margin-top:6px">Auch als: ${e.also.map(esc).join(", ")}</div>` : ""}
@@ -272,7 +297,7 @@ function card(e) {
 function renderList(evs) {
   const past = evs.filter(e => e.end <= todayIso), upcoming = evs.filter(e => e.end > todayIso);
   const list = showPast ? evs : upcoming;
-  let html = past.length ? `<p class="toggle-past"><button id="tp">${showPast ? "Vergangene Turniere ausblenden" : `${past.length} vergangene Turniere anzeigen`}</button></p>` : "";
+  let html = past.length ? `<p class="toggle-past"><button id="tp">${showPast ? "Vergangene ausblenden" : `${past.length} vergangene Termine anzeigen`}</button></p>` : "";
   if (!list.length) html += '<div class="empty">Keine Turniere gefunden.</div>';
   let m = "";
   for (const e of list) {
@@ -347,9 +372,10 @@ function renderSubscribe() {
       · <a href="#" data-copy="${esc(https)}">Link kopieren</a></li>`;
   };
   const shownIds = feeds.map(f => f.id);
-  const deadlines = (data.deadline_feeds || []).filter(d => d.sources.some(s => shownIds.includes(s)));
-  $("#subscribe").innerHTML = `📲 <strong>Im eigenen Kalender abonnieren</strong> (aktualisiert sich automatisch):
-    <ul>${feeds.map(item).join("")}</ul>` + (deadlines.length ? `
+  const deadlines = (data.deadline_feeds || []).filter(d => shownIds.includes(d.id) || d.sources.some(s => shownIds.includes(s)));
+  const tournamentFeeds = feeds.filter(f => !f.deadline);
+  $("#subscribe").innerHTML = (tournamentFeeds.length ? `📲 <strong>Im eigenen Kalender abonnieren</strong> (aktualisiert sich automatisch):
+    <ul>${tournamentFeeds.map(item).join("")}</ul>` : "") + (deadlines.length ? `
     <p style="margin:12px 0 0">📝 <strong>Meldeschlüsse</strong> – ein Termin am Tag des Meldeschlusses, mit Erinnerung 5 Tage vorher:</p>
     <ul>${deadlines.map(item).join("")}</ul>` : "");
   $("#subscribe").onclick = e => {
