@@ -1,0 +1,9 @@
+# Zugangsdaten nie einchecken
+credentials.json
+cookie_state.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

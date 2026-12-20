@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//badminton-kalender//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mein Kalender – Sachsen (Prio)
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:📋 [O19] 3. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+DTSTAMP:20261220T220153Z
+UID:eb4d1caa-1d32-4ec9-91c1-17ed0f754aaa@badminton-kalender
+DESCRIPTION:Halle: TSV Großschönau\nAdresse: Friedrich-Ludwig-Jahn Sport
+ stätte Hauptstr. 57a\, 02779 Großschönau\n\nGleichzeitig ausgeschrieben
+  als:\n• Bezirksmeisterschaften SAC RVO O19\n\nMeldeschluss: 24.10.2026
+ \nRangliste · D1-Level · Veranstalter SAC\n\nDisziplinen:\n  U9: Einzel
+ \n  O19: Einzel/Doppel/Mixed\n\n⏰ Startzeit bitte der Ausschreibung entn
+ ehmen.\nturnier.de: https://dbv.turnier.de/sport/events.aspx?id=eb4d1caa-1
+ d32-4ec9-91c1-17ed0f754aaa\nAusschreibung (PDF): https://turniere.badminto
+ n.de/uploads/44457.pdf
+LOCATION:TSV Großschönau\, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 
+ 57a\, 02779 Großschönau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/sport/events.aspx?id=eb4d1caa-1d32-4ec9-91c1-17
+ ed0f754aaa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📋 [O19] C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261116
+DTSTAMP:20261220T220153Z
+UID:4217a182-f7e7-4e6b-94fe-2b89ab707302@badminton-kalender
+DESCRIPTION:Halle: Sporthalle am Ottokarplatz\nAdresse: 02763 Zittau\n\nMe
+ ldeschluss: 08.11.2026\nRangliste · C1-Level · Veranstalter SAC\n\nDiszi
+ plinen:\n  O19: Einzel/Doppel/Mixed\n\n⏰ Startzeit bitte der Ausschreibu
+ ng entnehmen.\nturnier.de: https://dbv.turnier.de/tournament/4217A182-F7E7
+ -4E6B-94FE-2B89AB707302\nAusschreibung (PDF): https://turniere.badminton.d
+ e/uploads/44707.pdf
+LOCATION:Sporthalle am Ottokarplatz\, 02763 Zittau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/4217A182-F7E7-4E6B-94FE-2B89AB707302
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🥇 [O19] Bezirksmeisterschaften SAC RV Chemnitz O19
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+DTSTAMP:20261220T220153Z
+UID:29572ab2-37a4-4797-b309-93a9eb2151ee@badminton-kalender
+DESCRIPTION:Halle: Turnhalle\nAdresse: Schulweg 2\, 09399 Niederwürschnit
+ z\n\nMeldeschluss: 21.11.2026\nMeisterschaft · D1-Level · Veranstalter S
+ AC\n\nDisziplinen:\n  O19: Einzel/Doppel/Mixed\n\n⏰ Startzeit bitte der 
+ Ausschreibung entnehmen.\nturnier.de: https://dbv.turnier.de/tournament/29
+ 572AB2-37A4-4797-B309-93A9EB2151EE\nAusschreibung (PDF): https://turniere.
+ badminton.de/uploads/44510.pdf
+LOCATION:Turnhalle\, Schulweg 2\, 09399 Niederwürschnitz
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/29572AB2-37A4-4797-B309-93A9EB2151EE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🥇 [O19] Landesmeisterschaften SAC O19 (Victor SEM)
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261220T220153Z
+UID:798abfb2-be82-421a-8f15-e607554c57bc@badminton-kalender
+DESCRIPTION:Halle: Turnhalle Carl von Bach Gymnasium Stollberg\nAdresse: U
+ hlmannstarße 4\, 09366 Stollberg\n\nMeldeschluss: 29.11.2026\nMeisterscha
+ ft · C1-Level · Veranstalter SAC\n\nDisziplinen:\n  O19: Einzel/Doppel/M
+ ixed\n\n⏰ Startzeit bitte der Ausschreibung entnehmen.\nturnier.de: http
+ s://dbv.turnier.de/tournament/798ABFB2-BE82-421A-8F15-E607554C57BC\nAussch
+ reibung (PDF): https://turniere.badminton.de/uploads/44747.pdf
+LOCATION:Turnhalle Carl von Bach Gymnasium Stollberg\, Uhlmannstarße 4\, 
+ 09366 Stollberg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/798ABFB2-BE82-421A-8F15-E607554C57BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📋 [O19] 1. D-RLT SAC RV Dresden O19 (XLIV. Traditionsdoppelturn
+ ier)
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+DTSTAMP:20261220T220153Z
+UID:813552ee-6031-4b42-b94a-6a22561789e2@badminton-kalender
+DESCRIPTION:Halle: Sporthalle Bertold-Brecht-Gymnasium Dresden\nAdresse: T
+ homaestraße 1\, 01307 Dresden\n\nMeldeschluss: 20.12.2026\nRangliste · D
+ 1-Level · Veranstalter SAC\n\nDisziplinen:\n  O19: Doppel/Mixed\n\n⏰ St
+ artzeit bitte der Ausschreibung entnehmen.\nturnier.de: https://dbv.turnie
+ r.de/tournament/813552EE-6031-4B42-B94A-6A22561789E2\nAusschreibung (PDF):
+  https://turniere.badminton.de/uploads/44748.pdf\nAusschreibung: https://t
+ sv-dresden-badminton.de/doppelturnier/
+LOCATION:Sporthalle Bertold-Brecht-Gymnasium Dresden\, Thomaestraße 1\, 0
+ 1307 Dresden
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/813552EE-6031-4B42-B94A-6A22561789E2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📋 [O19] D. D-RLT SAC RV Chemnitz U11/O19
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261220T220153Z
+UID:e1fca9cd25e9df961b240f85df2fea28@badminton-kalender
+DESCRIPTION:Adresse: Ort noch offen\n(Keine genaue Hallenadresse gefunden 
+ – bitte Ausschreibung prüfen.)\n\nMeldeschluss: 21.02.2027\nRangliste 
+ · D1-Level · Veranstalter SAC\n\nDisziplinen:\n  U11: Einzel/Doppel\n  O
+ 19: Einzel/Mixed\n\n⏰ Startzeit bitte der Ausschreibung entnehmen.
+LOCATION:Ort noch offen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📋 [O19] 1. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+DTSTAMP:20261220T220153Z
+UID:e412f69c-c7e5-446e-978c-ff7d007c8793@badminton-kalender
+DESCRIPTION:Halle: 1.BV Görlitz\nAdresse: Emil-von-Schenkendorff-Halle Hu
+ go-Keller-Str. 15/16\, 02826 Görlitz\n\nGleichzeitig ausgeschrieben als:
+ \n• 1. D-RLT SAC RVO O19\n\nMeldeschluss: 27.03.2027\nRangliste · D1-Le
+ vel · Veranstalter SAC\n\nDisziplinen:\n  U9: Einzel\n  O19: Einzel/Doppe
+ l\n\n⏰ Startzeit bitte der Ausschreibung entnehmen.\nturnier.de: https:/
+ /dbv.turnier.de/tournament/E412F69C-C7E5-446E-978C-FF7D007C8793\nAusschrei
+ bung (PDF): https://turniere.badminton.de/uploads/44865.pdf
+LOCATION:1.BV Görlitz\, Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/
+ 16\, 02826 Görlitz
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/E412F69C-C7E5-446E-978C-FF7D007C8793
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📋 [O19] 2. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+DTSTAMP:20261220T220153Z
+UID:bbf13360-b249-4427-be13-20f97439db04@badminton-kalender
+DESCRIPTION:Halle: TSV Großschönau\nAdresse: Friedrich-Ludwig-Jahn Sport
+ stätte Hauptstr. 57a\, 02779 Großschönau\n\nGleichzeitig ausgeschrieben
+  als:\n• 2. D-RLT SAC RVO O19\n\nMeldeschluss: 29.05.2027\nRangliste · 
+ D1-Level · Veranstalter SAC\n\nDisziplinen:\n  U9: Einzel\n  O19: Einzel/
+ Doppel\n\n⏰ Startzeit bitte der Ausschreibung entnehmen.\nturnier.de: ht
+ tps://dbv.turnier.de/tournament/BBF13360-B249-4427-BE13-20F97439DB04\nAuss
+ chreibung (PDF): https://turniere.badminton.de/uploads/44871.pdf
+LOCATION:TSV Großschönau\, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 
+ 57a\, 02779 Großschönau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/BBF13360-B249-4427-BE13-20F97439DB04
+END:VEVENT
+END:VCALENDAR

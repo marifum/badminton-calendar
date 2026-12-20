@@ -1,0 +1,895 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//badminton-kalender//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Meldeschlüsse – Mein Kalender
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Bezirksmeisterschaften BAY Oberbayern O19
+  (OBB Einzelmeisterschaften Aktive)
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-d3a2626e-e349-4dcd-a569-1594d2f16d4e@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 17.10.2026\n\nTurnier: Bezirksmei
+ sterschaften BAY Oberbayern O19 (OBB Einzelmeisterschaften Aktive)\nTermin
+ : Sa 14.11. – So 15.11.2026\nAltersklassen: O19\nHalle: Halle der Theres
+ e-Giehse-Realschule\nAdresse: Münchener Ring 8\, 85716 Unterschleißheim
+ \nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden 
+ auf turnier.de: https://dbv.turnier.de/tournament/D3A2626E-E349-4DCD-A569-
+ 1594D2F16D4E\nAusschreibung (PDF): https://turniere.badminton.de/uploads/4
+ 4397.pdf
+LOCATION:Halle der Therese-Giehse-Realschule\, Münchener Ring 8\, 85716 U
+ nterschleißheim
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/D3A2626E-E349-4DCD-A569-1594D2F16D4E
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (17.10.): Bezirksmeisterschaften BAY O
+ berbayern O19 (OBB Einzelmeisterschaften Aktive)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] A-RLT O19 (4. DBV-Ranglistenturnier 2026)
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-2321da58-783d-4241-ad1b-3889bbf79c27@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Dienstag\, 20.10.2026\n\nTurnier: A-RLT O19
+  (4. DBV-Ranglistenturnier 2026)\nTermin: Fr 13.11. – So 15.11.2026\nAlt
+ ersklassen: O19\nHalle: Mehrzweckhalle Mellensee\nAdresse: Hauptstraße 21
+ \, 15838 Mellensee\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY
+ \, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/2321DA
+ 58-783D-4241-AD1B-3889BBF79C27\nAusschreibung (PDF): https://turniere.badm
+ inton.de/uploads/44390.pdf
+LOCATION:Mehrzweckhalle Mellensee\, Hauptstraße 21\, 15838 Mellensee
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/2321DA58-783D-4241-AD1B-3889BBF79C27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (20.10.): A-RLT O19 (4. DBV-Ranglisten
+ turnier 2026)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] 3. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-eb4d1caa-1d32-4ec9-91c1-17ed0f754aaa@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 24.10.2026\n\nTurnier: 3. D-RLT S
+ AC RVO U9\nTermin: Sa 07.11.2026\nAltersklassen: O19\nHalle: TSV Großsch
+ önau\nAdresse: Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a\, 02779 G
+ roßschönau\nKalender: Mein Kalender – Sachsen (Prio)\n\nMelden auf tur
+ nier.de: https://dbv.turnier.de/sport/events.aspx?id=eb4d1caa-1d32-4ec9-91
+ c1-17ed0f754aaa\nAusschreibung (PDF): https://turniere.badminton.de/upload
+ s/44457.pdf
+LOCATION:TSV Großschönau\, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 
+ 57a\, 02779 Großschönau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/sport/events.aspx?id=eb4d1caa-1d32-4ec9-91c1-17
+ ed0f754aaa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (24.10.): 3. D-RLT SAC RVO U9
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VII 2026
+ )
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-04dcfc58-4e06-4a15-923e-2c89401f70ef@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 07.11.2026\n\nTurnier: C-RLT THÜ
+  O19 (HOLZLAND MASTERS VII 2026)\nTermin: Sa 21.11. – So 22.11.2026\nAlt
+ ersklassen: O19\nHalle: Werner-Seelenbinder-Halle\nAdresse: An der Sportha
+ lle\, 07629 Hermsdorf\nKalender: Mein Kalender – Thüringen\n\nMelden au
+ f turnier.de: https://dbv.turnier.de/sport/events.aspx?id=04dcfc58-4e06-4a
+ 15-923e-2c89401f70ef\nAusschreibung: https://cloud2.badminton.de/index.php
+ /f/9569109
+LOCATION:Werner-Seelenbinder-Halle\, An der Sporthalle\, 07629 Hermsdorf
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/sport/events.aspx?id=04dcfc58-4e06-4a15-923e-2c
+ 89401f70ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (07.11.): C-RLT THÜ O19 (HOLZLAND MAS
+ TERS VII 2026)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT
+ -CUP Nord O19
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-2fe60cfa502a12fa80341924c67ad66c@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 07.11.2026\n\nTurnier: THÜ-Nord.
+ Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19\nTermin: Sa 14.11. – So 15.
+ 11.2026\nAltersklassen: O19\nAdresse: 37339 Gernrode\nKalender: Mein Kalen
+ der – Thüringen\n\nMelden auf turnier.de: https://www.svgernrode.de/Abt
+ eilungen/badminton/Geimel-Night-Cup.html\nAusschreibung: https://cloud2.ba
+ dminton.de/index.php/s/bMtHg3b9Kz3F3rY
+LOCATION:37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://www.svgernrode.de/Abteilungen/badminton/Geimel-Night-Cup.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (07.11.): THÜ-Nord.Freizeitturnier 9.
+  GEIMEL-NIGHT-CUP Nord O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT SAC O19 (50. Internationaler Grenzl
+ and-Pokal)
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-4217a182-f7e7-4e6b-94fe-2b89ab707302@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 08.11.2026\n\nTurnier: C-RLT SAC 
+ O19 (50. Internationaler Grenzland-Pokal)\nTermin: Sa 14.11. – So 15.11.
+ 2026\nAltersklassen: O19\nHalle: Sporthalle am Ottokarplatz\nAdresse: 0276
+ 3 Zittau\nKalender: Mein Kalender – Sachsen (Prio)\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/tournament/4217A182-F7E7-4E6B-94FE-2B89AB70730
+ 2\nAusschreibung (PDF): https://turniere.badminton.de/uploads/44707.pdf
+LOCATION:Sporthalle am Ottokarplatz\, 02763 Zittau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/4217A182-F7E7-4E6B-94FE-2B89AB707302
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (08.11.): C-RLT SAC O19 (50. Internati
+ onaler Grenzland-Pokal)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Bezirksmeisterschaften BAY Franken O19 (F
+ ränkische Bezirksmeisterschaft)
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-e8e28674-833a-494f-8615-17f5e1d9de38@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 08.11.2026\n\nTurnier: Bezirksmei
+ sterschaften BAY Franken O19 (Fränkische Bezirksmeisterschaft)\nTermin: S
+ a 14.11. – So 15.11.2026\nAltersklassen: O19\nHalle: Fränkische Bezirks
+ meisterschaften der Aktiven 2026\nAdresse: Gymnasium Carolinum\, 91522 Ans
+ bach\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMel
+ den auf turnier.de: https://dbv.turnier.de/tournament/E8E28674-833A-494F-8
+ 615-17F5E1D9DE38\nAusschreibung (PDF): https://turniere.badminton.de/uploa
+ ds/44737.pdf
+LOCATION:Fränkische Bezirksmeisterschaften der Aktiven 2026\, Gymnasium C
+ arolinum\, 91522 Ansbach
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/E8E28674-833A-494F-8615-17F5E1D9DE38
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (08.11.): Bezirksmeisterschaften BAY F
+ ranken O19 (Fränkische Bezirksmeisterschaft)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier 11. Bachtal Badminton Cup
+  2026 Schwaben O19
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-1fa3828b-e1ed-46c6-bf38-06095c749b56@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 11.11.2026\n\nTurnier: Freizeitt
+ urnier 11. Bachtal Badminton Cup 2026 Schwaben O19\nTermin: Sa 14.11.2026
+ \nAltersklassen: O19\nHalle: Bachtalhalle Syrgenstein\nAdresse: Schulstra
+ ße 8\, 89428 Syrgenstein\nKalender: Mein Kalender – Info (Süd-Ost\, SA
+ H\, BAY\, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament
+ /1FA3828B-E1ED-46C6-BF38-06095C749B56\nAusschreibung (PDF): https://turnie
+ re.badminton.de/uploads/44658.pdf
+LOCATION:Bachtalhalle Syrgenstein\, Schulstraße 8\, 89428 Syrgenstein
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/1FA3828B-E1ED-46C6-BF38-06095C749B56
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (11.11.): Freizeitturnier 11. Bachtal 
+ Badminton Cup 2026 Schwaben O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Landesmeisterschaften SAH O19
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-1d01ec21-744e-4e96-a39a-735a02ea33e5@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 20.11.2026\n\nTurnier: Landesmeis
+ terschaften SAH O19\nTermin: So 29.11.2026\nAltersklassen: O19\nHalle: Ris
+ chmühlenhalle\nAdresse: Rischnmühle 3\, 06217 Merseburg\nKalender: Mein 
+ Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: h
+ ttps://dbv.turnier.de/tournament/1d01ec21-744e-4e96-a39a-735a02ea33e5\nAus
+ schreibung: https://www.blsa.de/images/icagenda/files/20261129-lem-sah-edm
+ -o19-merseburg-4.pdf
+LOCATION:Rischmühlenhalle\, Rischnmühle 3\, 06217 Merseburg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/1d01ec21-744e-4e96-a39a-735a02ea33e5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (20.11.): Landesmeisterschaften SAH O1
+ 9
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Bezirksmeisterschaften SAC RV Chemnitz O1
+ 9
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-29572ab2-37a4-4797-b309-93a9eb2151ee@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 21.11.2026\n\nTurnier: Bezirksmei
+ sterschaften SAC RV Chemnitz O19\nTermin: Sa 28.11.2026\nAltersklassen: O1
+ 9\nHalle: Turnhalle\nAdresse: Schulweg 2\, 09399 Niederwürschnitz\nKalend
+ er: Mein Kalender – Sachsen (Prio)\n\nMelden auf turnier.de: https://dbv
+ .turnier.de/tournament/29572AB2-37A4-4797-B309-93A9EB2151EE\nAusschreibung
+  (PDF): https://turniere.badminton.de/uploads/44510.pdf
+LOCATION:Turnhalle\, Schulweg 2\, 09399 Niederwürschnitz
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/29572AB2-37A4-4797-B309-93A9EB2151EE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (21.11.): Bezirksmeisterschaften SAC R
+ V Chemnitz O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Landesmeisterschaften BAY O19 (71. BBV-Vi
+ ctor-Meisterschaft der Aktiven / 23. Bay. Bezirksligen EM der Aktiven)
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-5e0280a7-9638-4ca4-b45a-e7f7691d8a52@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Dienstag\, 24.11.2026\n\nTurnier: Landesmei
+ sterschaften BAY O19 (71. BBV-Victor-Meisterschaft der Aktiven / 23. Bay. 
+ Bezirksligen EM der Aktiven)\nTermin: Sa 05.12. – So 06.12.2026\nAltersk
+ lassen: O19\nHalle: Städtische Sporthalle Nord\nAdresse: Isarstr. 24\, 93
+ 057 Regensburg\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, D
+ BV)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/5e0280a7-9
+ 638-4ca4-b45a-e7f7691d8a52\nAusschreibung (PDF): https://turniere.badminto
+ n.de/uploads/44752.pdf
+LOCATION:Städtische Sporthalle Nord\, Isarstr. 24\, 93057 Regensburg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/5e0280a7-9638-4ca4-b45a-e7f7691d8a52
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (24.11.): Landesmeisterschaften BAY O1
+ 9 (71. BBV-Victor-Meisterschaft der Aktiven / 23. Bay. Bezirksligen EM der
+  Aktiven)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier Glühweinturnier Aichach 
+ O19
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-68711e0849abc74749a37017b95a23f3@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Dienstag\, 24.11.2026\n\nTurnier: Freizeitt
+ urnier Glühweinturnier Aichach O19\nTermin: Sa 05.12.2026\nAltersklassen:
+  O19\nHalle: Grundschule Aichach Nord\nAdresse: Mozartstraße 1\, 86551 Ai
+ chach\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nAu
+ sschreibung (PDF): https://turniere.badminton.de/uploads/44509.pdf
+LOCATION:Grundschule Aichach Nord\, Mozartstraße 1\, 86551 Aichach
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/44509.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (24.11.): Freizeitturnier Glühweintur
+ nier Aichach O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Landesmeisterschaften THÜ O19 (Thüringe
+ r Meisterschaft)
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-a3824836-cb50-4160-bf2c-fdce297d744a@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 25.11.2026\n\nTurnier: Landesmei
+ sterschaften THÜ O19 (Thüringer Meisterschaft)\nTermin: Sa 05.12. – So
+  06.12.2026\nAltersklassen: O19\nHalle: Ilm-Sporthalle\nAdresse: Richard-B
+ ock-Straße 10\, 98693 Ilmenau\nKalender: Mein Kalender – Thüringen\n\n
+ Melden auf turnier.de: https://dbv.turnier.de/tournament/A3824836-CB50-416
+ 0-BF2C-FDCE297D744A\nAusschreibung: https://cloud2.badminton.de/index.php/
+ s/TQmLjAP4C2p6JW3
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/A3824836-CB50-4160-BF2C-FDCE297D744A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (25.11.): Landesmeisterschaften THÜ O
+ 19 (Thüringer Meisterschaft)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier OCS Xmas Turnier 2026 Bay
+ ern O19
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-031e865a80544abd686156a617bf1aa5@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 28.11.2026\n\nTurnier: Freizeittu
+ rnier OCS Xmas Turnier 2026 Bayern O19\nTermin: Sa 05.12.2026\nAltersklass
+ en: O19\nAdresse: Riesstraße 42\, 80992 München\nKalender: Mein Kalender
+  – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nAusschreibung (PDF): https://tur
+ niere.badminton.de/uploads/44554.pdf
+LOCATION:Riesstraße 42\, 80992 München
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/44554.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (28.11.): Freizeitturnier OCS Xmas Tur
+ nier 2026 Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Landesmeisterschaften SAC O19 (Victor SEM
+ )
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-798abfb2-be82-421a-8f15-e607554c57bc@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 29.11.2026\n\nTurnier: Landesmeis
+ terschaften SAC O19 (Victor SEM)\nTermin: Sa 05.12. – So 06.12.2026\nAlt
+ ersklassen: O19\nHalle: Turnhalle Carl von Bach Gymnasium Stollberg\nAdres
+ se: Uhlmannstarße 4\, 09366 Stollberg\nKalender: Mein Kalender – Sachse
+ n (Prio)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/798AB
+ FB2-BE82-421A-8F15-E607554C57BC\nAusschreibung (PDF): https://turniere.bad
+ minton.de/uploads/44747.pdf
+LOCATION:Turnhalle Carl von Bach Gymnasium Stollberg\, Uhlmannstarße 4\, 
+ 09366 Stollberg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/798ABFB2-BE82-421A-8F15-E607554C57BC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (29.11.): Landesmeisterschaften SAC O1
+ 9 (Victor SEM)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] E-RLT BAY Oberbayern O19 (Nikolausturnier
+  2026)
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-3fae0328ef7b40e13f99e352ec748746@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 29.11.2026\n\nTurnier: E-RLT BAY 
+ Oberbayern O19 (Nikolausturnier 2026)\nTermin: Sa 05.12. – So 06.12.2026
+ \nAltersklassen: O19\nHalle: Halle ESV Neuaubing\nAdresse: Papinstraße 22
+ \, 81249 München\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\, BAY
+ \, DBV)\n\nAusschreibung (PDF): https://turniere.badminton.de/uploads/4386
+ 7.pdf
+LOCATION:Halle ESV Neuaubing\, Papinstraße 22\, 81249 München
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/43867.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (29.11.): E-RLT BAY Oberbayern O19 (Ni
+ kolausturnier 2026)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT SAH O19
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-833d859a-4c01-4d7f-9e15-9a4a5d135ebb@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 04.12.2026\n\nTurnier: C-RLT SAH 
+ O19\nTermin: So 13.12.2026\nAltersklassen: O19\nHalle: Sph. KGS "Wilhelm v
+ on Humboldt"\nAdresse: Saddornweg 16\, 06122 Halle(Saale)\nKalender: Mein 
+ Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: h
+ ttps://dbv.turnier.de/tournament/833D859A-4C01-4D7F-9E15-9A4A5D135EBB\nAus
+ schreibung (PDF): https://turniere.badminton.de/uploads/44569.pdf\nAusschr
+ eibung: https://blsa.de/images/icagenda/files/20261213-c-rlt-sah-em-o19-ha
+ lle-3.pdf
+LOCATION:Sph. KGS "Wilhelm von Humboldt"\, Saddornweg 16\, 06122 Halle(Saa
+ le)
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/833D859A-4C01-4D7F-9E15-9A4A5D135EBB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (04.12.): C-RLT SAH O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Südostdeutsche Meisterschaften O19 (2027
+ )
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-63669602-737f-4f54-ad91-2602b1582496@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 12.12.2026\n\nTurnier: Südostdeu
+ tsche Meisterschaften O19 (2027)\nTermin: Sa 09.01. – So 10.01.2027\nAlt
+ ersklassen: O19\nHalle: Sporthalle Längenholz\nAdresse: Marienstr. beim H
+ allenbad\, 71083 Herrenberg\nKalender: Mein Kalender – Info (Süd-Ost\, 
+ SAH\, BAY\, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.de/tourname
+ nt/63669602-737F-4F54-AD91-2602B1582496\nAusschreibung (PDF): https://turn
+ iere.badminton.de/uploads/44352.pdf
+LOCATION:Sporthalle Längenholz\, Marienstr. beim Hallenbad\, 71083 Herren
+ berg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/63669602-737F-4F54-AD91-2602B1582496
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (12.12.): Südostdeutsche Meisterschaf
+ ten O19 (2027)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier Pfaffenhofener Heilig-Dre
+ i-König-Turnier 2027 Bayern O19
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-6499d262-94b0-4d2e-950f-a626a1b15eaf@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 18.12.2026\n\nTurnier: Freizeittu
+ rnier Pfaffenhofener Heilig-Drei-König-Turnier 2027 Bayern O19\nTermin: M
+ i 06.01.2027\nAltersklassen: O19\nHalle: Grundschule Niederscheyern\nAdres
+ se: Schrobenhausener Str. 24\, 85276 Pfaffenhofen\nKalender: Mein Kalender
+  – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: https://d
+ bv.turnier.de/tournament/6499D262-94B0-4D2E-950F-A626A1B15EAF\nAusschreibu
+ ng (PDF): https://turniere.badminton.de/uploads/44753.pdf
+LOCATION:Grundschule Niederscheyern\, Schrobenhausener Str. 24\, 85276 Pfa
+ ffenhofen
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/6499D262-94B0-4D2E-950F-A626A1B15EAF
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (18.12.): Freizeitturnier Pfaffenhofen
+ er Heilig-Drei-König-Turnier 2027 Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] 1. D-RLT SAC RV Dresden O19 (XLIV. Tradit
+ ionsdoppelturnier)
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-813552ee-6031-4b42-b94a-6a22561789e2@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 20.12.2026\n\nTurnier: 1. D-RLT S
+ AC RV Dresden O19 (XLIV. Traditionsdoppelturnier)\nTermin: Sa 02.01.2027\n
+ Altersklassen: O19\nHalle: Sporthalle Bertold-Brecht-Gymnasium Dresden\nAd
+ resse: Thomaestraße 1\, 01307 Dresden\nKalender: Mein Kalender – Sachse
+ n (Prio)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/81355
+ 2EE-6031-4B42-B94A-6A22561789E2\nAusschreibung (PDF): https://turniere.bad
+ minton.de/uploads/44748.pdf\nAusschreibung: https://tsv-dresden-badminton.
+ de/doppelturnier/
+LOCATION:Sporthalle Bertold-Brecht-Gymnasium Dresden\, Thomaestraße 1\, 0
+ 1307 Dresden
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/813552EE-6031-4B42-B94A-6A22561789E2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (20.12.): 1. D-RLT SAC RV Dresden O19 
+ (XLIV. Traditionsdoppelturnier)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier 6. Wendelsteiner Wintertu
+ rnier Bayern O19
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-620b7a27-df34-4f73-9c0e-f40784a2cd55@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 25.12.2026\n\nTurnier: Freizeittu
+ rnier 6. Wendelsteiner Winterturnier Bayern O19\nTermin: Sa 02.01. – So 
+ 03.01.2027\nAltersklassen: O19\nHalle: TSV Kleinschwarzenlohe e.V.\nAdress
+ e: Hans-Seufert Sporthalle Am Schießhaus 2\, 90530 Wendelstein\nKalender:
+  Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/onlineentry/onlineentry.aspx?id=620B7A27-DF34-
+ 4F73-9C0E-F40784A2CD55\nAusschreibung (PDF): https://turniere.badminton.de
+ /uploads/44876.pdf\nAusschreibung: https://tsv72.de/artikel/winterturnier-
+ 2027
+LOCATION:TSV Kleinschwarzenlohe e.V.\, Hans-Seufert Sporthalle Am Schießh
+ aus 2\, 90530 Wendelstein
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/onlineentry/onlineentry.aspx?id=620B7A27-DF34-4
+ F73-9C0E-F40784A2CD55
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (25.12.): Freizeitturnier 6. Wendelste
+ iner Winterturnier Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier Winterturnier Freystadt -
+  Offene Kreis- und Stadtmeisterschaften Bayern O19
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-c40997db325e8a322f35f77faed06810@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 27.12.2026\n\nTurnier: Freizeittu
+ rnier Winterturnier Freystadt - Offene Kreis- und Stadtmeisterschaften Bay
+ ern O19\nTermin: Di 29.12.2026\nAltersklassen: O19\nHalle: Mehrzweckhalle 
+ Freystadt\nAdresse: Allersberger Straße 11\, 92342 Freystadt\nKalender: M
+ ein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nAusschreibung (PDF):
+  https://turniere.badminton.de/uploads/44922.pdf
+LOCATION:Mehrzweckhalle Freystadt\, Allersberger Straße 11\, 92342 Freyst
+ adt
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/44922.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (27.12.): Freizeitturnier Winterturnie
+ r Freystadt - Offene Kreis- und Stadtmeisterschaften Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier 30. Rodinger Drei-Königs
+ -Pokal-Turnier Bayern O19
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-c0edb92d-329e-4c5b-951a-d2488b797c67@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 02.01.2027\n\nTurnier: Freizeittu
+ rnier 30. Rodinger Drei-Königs-Pokal-Turnier Bayern O19\nTermin: Sa 09.01
+ .2027\nAltersklassen: O19\nHalle: Dreifachturnhalle Roding\nAdresse: Adolf
+ -Kolping-Straße 16\, 93426 Roding\nKalender: Mein Kalender – Info (Süd
+ -Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.de/o
+ nlineentry/onlineentry.aspx?id=C0EDB92D-329E-4C5B-951A-D2488B797C67\nAussc
+ hreibung (PDF): https://turniere.badminton.de/uploads/44729.pdf\nAusschrei
+ bung: https://www.tb03-roding.de/badminton/3-koenigs-turnier/2027/
+LOCATION:Dreifachturnhalle Roding\, Adolf-Kolping-Straße 16\, 93426 Rodin
+ g
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/onlineentry/onlineentry.aspx?id=C0EDB92D-329E-4
+ C5B-951A-D2488B797C67
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (02.01.): Freizeitturnier 30. Rodinger
+  Drei-Königs-Pokal-Turnier Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-71037c1e-2251-470a-86b2-96c7e70f8f12@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 06.01.2027\n\nTurnier: D-RLT TH
+ Ü THÜ-Süd O19 (BM-Süd O19)\nTermin: Sa 09.01. – Sa 16.01.2027\nAlter
+ sklassen: O19\nHalle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9
+ 8693 Ilmenau\nKalender: Mein Kalender – Thüringen\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/tournament/71037C1E-2251-470A-86B2-96C7E70F8F1
+ 2\nAusschreibung: https://cloud2.badminton.de/index.php/s/B7K5fcTTyYP6ti4
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/71037C1E-2251-470A-86B2-96C7E70F8F12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (06.01.): D-RLT THÜ THÜ-Süd O19 (BM
+ -Süd O19)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT SAH O19
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-55547da7-2dbc-4f93-b02c-2b6720cf400c@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 15.01.2027\n\nTurnier: C-RLT SAH 
+ O19\nTermin: So 24.01.2027\nAltersklassen: O19\nHalle: Albrecht-Dürer-Hal
+ le\nAdresse: Albrecht-Dürer-Straße 2\, 06217 Merseburg\nKalender: Mein K
+ alender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: ht
+ tps://dbv.turnier.de/tournament/55547DA7-2DBC-4F93-B02C-2B6720CF400C\nAuss
+ chreibung: https://blsa.de/images/icagenda/files/20270124-c-rlt-sah-ed-o19
+ -merseburg-2.pdf
+LOCATION:Albrecht-Dürer-Halle\, Albrecht-Dürer-Straße 2\, 06217 Mersebu
+ rg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/55547DA7-2DBC-4F93-B02C-2B6720CF400C
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (15.01.): C-RLT SAH O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] A-RLT O19 (1. DBV-Ranglistenturnier 2027)
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-abfdaacc19bf70c62361d47ca77beffc@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Dienstag\, 16.02.2027\n\nTurnier: A-RLT O19
+  (1. DBV-Ranglistenturnier 2027)\nTermin: Fr 12.03. – So 14.03.2027\nAlt
+ ersklassen: O19\nAdresse: 31139 Hildesheim\nKalender: Mein Kalender – In
+ fo (Süd-Ost\, SAH\, BAY\, DBV)\n
+LOCATION:31139 Hildesheim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (16.02.): A-RLT O19 (1. DBV-Ranglisten
+ turnier 2027)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] D. D-RLT SAC RV Chemnitz U11/O19
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-e1fca9cd25e9df961b240f85df2fea28@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 21.02.2027\n\nTurnier: D. D-RLT S
+ AC RV Chemnitz U11/O19\nTermin: So 28.02.2027\nAltersklassen: O19\nAdresse
+ : Ort noch offen\nKalender: Mein Kalender – Sachsen (Prio)\n
+LOCATION:Ort noch offen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (21.02.): D. D-RLT SAC RV Chemnitz U11
+ /O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT SAH O19
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-380dbe23-71b3-4903-8eb4-9e543a24e5a8@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 05.03.2027\n\nTurnier: C-RLT SAH 
+ O19\nTermin: So 14.03.2027\nAltersklassen: O19\nHalle: Bodelandhalle\nAdre
+ sse: Rambergweg 7\, 06484 Quedlinburg\nKalender: Mein Kalender – Info (S
+ üd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.d
+ e/tournament/380dbe23-71b3-4903-8eb4-9e543a24e5a8\nAusschreibung: https://
+ blsa.de/images/icagenda/files/20270314-c-rlt-sah-o19-em-quedlinburg-2.pdf
+LOCATION:Bodelandhalle\, Rambergweg 7\, 06484 Quedlinburg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/380dbe23-71b3-4903-8eb4-9e543a24e5a8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (05.03.): C-RLT SAH O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier 5. SV Esting Cup Bayern O
+ 19
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-38223f80-9b39-4639-ab31-e87eed27204f@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 07.03.2027\n\nTurnier: Freizeittu
+ rnier 5. SV Esting Cup Bayern O19\nTermin: Sa 13.03. – So 14.03.2027\nAl
+ tersklassen: O19\nHalle: Mehrzweckhalle Schwaigfeld\nAdresse: Georgenstra
+ ße 9a\, 82140 Olching\nKalender: Mein Kalender – Info (Süd-Ost\, SAH\,
+  BAY\, DBV)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/38
+ 223F80-9B39-4639-AB31-E87EED27204F\nAusschreibung (PDF): https://turniere.
+ badminton.de/uploads/44873.pdf
+LOCATION:Mehrzweckhalle Schwaigfeld\, Georgenstraße 9a\, 82140 Olching
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/38223F80-9B39-4639-AB31-E87EED27204F
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (07.03.): Freizeitturnier 5. SV Esting
+  Cup Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Deutsche Meisterschaften O19 (75. Deutsch
+ e Meisterschaften O19 2027)
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-c21cd707c0e33def05a310d38599551e@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.03.2027\n\nTurnier: Deutsche 
+ Meisterschaften O19 (75. Deutsche Meisterschaften O19 2027)\nTermin: Do 08
+ .04. – So 11.04.2027\nAltersklassen: O19\nAdresse: 07545 Gera\nKalender:
+  Mein Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n
+LOCATION:07545 Gera
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (10.03.): Deutsche Meisterschaften O19
+  (75. Deutsche Meisterschaften O19 2027)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] 1. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-e412f69c-c7e5-446e-978c-ff7d007c8793@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 27.03.2027\n\nTurnier: 1. D-RLT S
+ AC RVO U9\nTermin: Sa 10.04.2027\nAltersklassen: O19\nHalle: 1.BV Görlitz
+ \nAdresse: Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/16\, 02826 Gö
+ rlitz\nKalender: Mein Kalender – Sachsen (Prio)\n\nMelden auf turnier.de
+ : https://dbv.turnier.de/tournament/E412F69C-C7E5-446E-978C-FF7D007C8793\n
+ Ausschreibung (PDF): https://turniere.badminton.de/uploads/44865.pdf
+LOCATION:1.BV Görlitz\, Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/
+ 16\, 02826 Görlitz
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/E412F69C-C7E5-446E-978C-FF7D007C8793
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (27.03.): 1. D-RLT SAC RVO U9
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier Altöttinger Badmintontur
+ nier Bayern O19
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-8a793970b1862377fd160dfef0fca448@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 11.04.2027\n\nTurnier: Freizeittu
+ rnier Altöttinger Badmintonturnier Bayern O19\nTermin: Sa 17.04. – So 1
+ 8.04.2027\nAltersklassen: O19\nAdresse: 84503 Altötting\nKalender: Mein K
+ alender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nAusschreibung (PDF): http
+ s://turniere.badminton.de/uploads/44920.pdf
+LOCATION:84503 Altötting
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/44920.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (11.04.): Freizeitturnier Altöttinger
+  Badmintonturnier Bayern O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] A-RLT O19 (2. DBV-RAnglistenturnier 2027)
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-6a852b72a4a1d7cf5670bb0b85e001eb@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Dienstag\, 20.04.2027\n\nTurnier: A-RLT O19
+  (2. DBV-RAnglistenturnier 2027)\nTermin: Fr 21.05. – So 23.05.2027\nAlt
+ ersklassen: O19\nAdresse: Ort noch offen\nKalender: Mein Kalender – Info
+  (Süd-Ost\, SAH\, BAY\, DBV)\n
+LOCATION:Ort noch offen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (20.04.): A-RLT O19 (2. DBV-RAnglisten
+ turnier 2027)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT SAH O19
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-369ad717-5778-4d33-ab01-53faf1653539@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 30.04.2027\n\nTurnier: C-RLT SAH 
+ O19\nTermin: So 09.05.2027\nAltersklassen: O19\nHalle: Sph. KGS "Wilhem vo
+ n Humboldt"\nAdresse: Sanddornweg 16\, 06122 Halle(Saale)\nKalender: Mein 
+ Kalender – Info (Süd-Ost\, SAH\, BAY\, DBV)\n\nMelden auf turnier.de: h
+ ttps://dbv.turnier.de/tournament/369AD717-5778-4D33-AB01-53FAF1653539\nAus
+ schreibung (PDF): https://turniere.badminton.de/uploads/44584.pdf
+LOCATION:Sph. KGS "Wilhem von Humboldt"\, Sanddornweg 16\, 06122 Halle(Saa
+ le)
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/369AD717-5778-4D33-AB01-53FAF1653539
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (30.04.): C-RLT SAH O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] 2. D-RLT SAC RVO U9
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-bbf13360-b249-4427-be13-20f97439db04@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Samstag\, 29.05.2027\n\nTurnier: 2. D-RLT S
+ AC RVO U9\nTermin: Sa 12.06.2027\nAltersklassen: O19\nHalle: TSV Großsch
+ önau\nAdresse: Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a\, 02779 G
+ roßschönau\nKalender: Mein Kalender – Sachsen (Prio)\n\nMelden auf tur
+ nier.de: https://dbv.turnier.de/tournament/BBF13360-B249-4427-BE13-20F9743
+ 9DB04\nAusschreibung (PDF): https://turniere.badminton.de/uploads/44871.pd
+ f
+LOCATION:TSV Großschönau\, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 
+ 57a\, 02779 Großschönau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/BBF13360-B249-4427-BE13-20F97439DB04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (29.05.): 2. D-RLT SAC RVO U9
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] Freizeitturnier 2. Hädefelder Spessart-C
+ up 2027 Unterfranken O19
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-c83dcefd03f065a15f02158f47d2ffbe@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Freitag\, 11.06.2027\n\nTurnier: Freizeittu
+ rnier 2. Hädefelder Spessart-Cup 2027 Unterfranken O19\nTermin: Sa 19.06.
+ 2027\nAltersklassen: O19\nHalle: Hans-Wilhelm-Renkhoﬀ-Halle\nAdresse: Am
+  Sportzentrum 5\, 97828 Marktheidenfeld\nKalender: Mein Kalender – Info 
+ (Süd-Ost\, SAH\, BAY\, DBV)\n\nAusschreibung (PDF): https://turniere.badm
+ inton.de/uploads/44754.pdf
+LOCATION:Hans-Wilhelm-Renkhoﬀ-Halle\, Am Sportzentrum 5\, 97828 Markthei
+ denfeld
+TRANSP:TRANSPARENT
+URL:https://turniere.badminton.de/uploads/44754.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (11.06.): Freizeitturnier 2. Hädefeld
+ er Spessart-Cup 2027 Unterfranken O19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT THÜ O19 (20. ENNO-CUP)
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-5da88a09-7c1a-40f7-83d9-a45c2fb61980@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 23.06.2027\n\nTurnier: C-RLT TH
+ Ü O19 (20. ENNO-CUP)\nTermin: Sa 03.07. – So 04.07.2027\nAltersklassen:
+  O19\nHalle: Ostvorstädtische Turnhalle\nAdresse: Bauvereinsstraße 49\, 
+ 07545 Gera\nKalender: Mein Kalender – Thüringen\n\nMelden auf turnier.d
+ e: https://dbv.turnier.de/tournament/5DA88A09-7C1A-40F7-83D9-A45C2FB61980
+ \nAusschreibung: https://cloud2.badminton.de/index.php/s/2rPRs7ceFfPcMbD
+LOCATION:Ostvorstädtische Turnhalle\, Bauvereinsstraße 49\, 07545 Gera
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/5DA88A09-7C1A-40F7-83D9-A45C2FB61980
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (23.06.): C-RLT THÜ O19 (20. ENNO-CUP
+ )
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VIII 202
+ 7)
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-e21e88e3-8236-4683-b36a-9399022d7d50@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Sonntag\, 07.11.2027\n\nTurnier: C-RLT THÜ
+  O19 (HOLZLAND MASTERS VIII 2027)\nTermin: Sa 20.11. – So 21.11.2027\nAl
+ tersklassen: O19\nHalle: Werner-Seelenbinder-Halle\nAdresse: An der Sporth
+ alle\, 07629 Hermsdorf\nKalender: Mein Kalender – Thüringen\n\nMelden a
+ uf turnier.de: https://dbv.turnier.de/tournament/E21E88E3-8236-4683-B36A-9
+ 399022D7D50\nAusschreibung: https://cloud.badminton.de/index.php/s/c2knDKQ
+ FwFHnByG
+LOCATION:Werner-Seelenbinder-Halle\, An der Sporthalle\, 07629 Hermsdorf
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/E21E88E3-8236-4683-B36A-9399022D7D50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (07.11.): C-RLT THÜ O19 (HOLZLAND MAS
+ TERS VIII 2027)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

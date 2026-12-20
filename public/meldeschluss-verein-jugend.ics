@@ -1,0 +1,834 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//badminton-kalender//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Meldeschlüsse – Verein Jugend
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U13] 3. D-RLT THÜ Nord U9-U13 (GEIMEL 
+ KIDS CUP)
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-37b1b581-a7dd-41bf-b70d-3cb8f913cd6f@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 28.10.2026\n\nTurnier: 3. D-RLT 
+ THÜ Nord U9-U13 (GEIMEL KIDS CUP)\nTermin: Sa 07.11.2026\nAltersklassen: 
+ U9/U11/U13\nHalle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
+ rnrode\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de:
+  https://dbv.turnier.de/tournament/37B1B581-A7DD-41BF-B70D-3CB8F913CD6F\nA
+ usschreibung: https://cloud.badminton.de/index.php/s/29QqB2Bpft24eDd
+LOCATION:Turnhalle Gernrode\, Schulstraße 11\, 37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/37B1B581-A7DD-41BF-B70D-3CB8F913CD6F
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (28.10.): 3. D-RLT THÜ Nord U9-U13 (G
+ EIMEL KIDS CUP)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15] 3. D-RLT THÜ Süd U9-U15
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-1b4ce835-803a-46ba-a7a5-94168b0e29ef@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 28.10.2026\n\nTurnier: 3. D-RLT 
+ THÜ Süd U9-U15\nTermin: Sa 07.11.2026\nAltersklassen: U9/U11/U15\nHalle:
+  Sporthalle Gehren\nAdresse: Michael-Bach-Straße\, 98694 Ilmenau\nKalende
+ r: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.tu
+ rnier.de/tournament/1B4CE835-803A-46BA-A7A5-94168B0E29EF\nAusschreibung: h
+ ttps://cloud.badminton.de/index.php/s/dD9ditYd2jgyAMN
+LOCATION:Sporthalle Gehren\, Michael-Bach-Straße\, 98694 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/1B4CE835-803A-46BA-A7A5-94168B0E29EF
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (28.10.): 3. D-RLT THÜ Süd U9-U15
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U17/U19] 3. D-RLT THÜ Nord U15-U19 (GEIME
+ L KIDS CUP)
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-489511d7-f5db-4dc8-b36b-0644e6a727e9@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 29.10.2026\n\nTurnier: 3. D-RL
+ T THÜ Nord U15-U19 (GEIMEL KIDS CUP)\nTermin: So 08.11.2026\nAltersklasse
+ n: U15/U17/U19\nHalle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 3733
+ 9 Gernrode\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/tournament/489511D7-F5DB-4DC8-B36B-0644E6A727E
+ 9\nAusschreibung: https://cloud.badminton.de/index.php/s/a7D6NfTwR2nFoMY
+LOCATION:Turnhalle Gernrode\, Schulstraße 11\, 37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/489511D7-F5DB-4DC8-B36B-0644E6A727E9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (29.10.): 3. D-RLT THÜ Nord U15-U19 (
+ GEIMEL KIDS CUP)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 4. C-RLT THÜ U13/U17
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-b03c6831-e0df-4fb8-a14b-ceead6ed5204@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 04.11.2026\n\nTurnier: 4. C-RLT 
+ THÜ U13/U17\nTermin: Sa 14.11.2026\nAltersklassen: U13/U17\nHalle: Evange
+ lische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-Straße 22\, 990
+ 85 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.
+ de: https://dbv.turnier.de/tournament/B03C6831-E0DF-4FB8-A14B-CEEAD6ED5204
+ \nAusschreibung: https://cloud.badminton.de/index.php/s/QXPobSoGwGx5NJg
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/B03C6831-E0DF-4FB8-A14B-CEEAD6ED5204
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (04.11.): 4. C-RLT THÜ U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] 4. C-RLT THÜ U15/U19
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-10048c7b-a11a-44a9-a2a2-5b0f5ed762c2@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 11.11.2026\n\nTurnier: 4. C-RLT 
+ THÜ U15/U19\nTermin: Sa 21.11.2026\nAltersklassen: U15/U19\nHalle: Ilm-Sp
+ orthalle\nAdresse: Richard-Bock-Straße 10\, 98693 Ilmenau\nKalender: Vere
+ in – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turnier.d
+ e/tournament/10048C7B-A11A-44A9-A2A2-5B0F5ED762C2\nAusschreibung: https://
+ cloud.badminton.de/index.php/s/JE2NpofEfJ8rTBe
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/10048C7B-A11A-44A9-A2A2-5B0F5ED762C2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (11.11.): 4. C-RLT THÜ U15/U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11] 4. C-RLT THÜ U9/U11
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-032b44e8-6337-4a97-8b17-71cb2edd65c7@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 18.11.2026\n\nTurnier: 4. C-RLT 
+ THÜ U9/U11\nTermin: Sa 28.11.2026\nAltersklassen: U9/U11\nHalle: Karl-The
+ odor-Liebe-Gymnasium\nAdresse: Trebnitzer Str. 18\, 07545 Gera\nKalender: 
+ Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turni
+ er.de/tournament/032B44E8-6337-4A97-8B17-71CB2EDD65C7\nAusschreibung: http
+ s://cloud.badminton.de/index.php/s/zDqaikr8jGRbQc7
+LOCATION:Karl-Theodor-Liebe-Gymnasium\, Trebnitzer Str. 18\, 07545 Gera
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/032B44E8-6337-4A97-8B17-71CB2EDD65C7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (18.11.): 4. C-RLT THÜ U9/U11
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 3. D-RLT THÜ Ost U13/U17
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-dc2adf62-fd9f-4bc7-8af5-fbf06dc9a255@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 02.12.2026\n\nTurnier: 3. D-RLT 
+ THÜ Ost U13/U17\nTermin: Sa 12.12.2026\nAltersklassen: U13/U17\nHalle: Sp
+ orthalle der Regelschule "Unter den Dornburger Schlössern"\nAdresse: Brü
+ ckenstraße 38\, 07774 Dornburg-Camburg\nKalender: Verein – Jugend (Thü
+ ringen)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/DC2ADF
+ 62-FD9F-4BC7-8AF5-FBF06DC9A255\nAusschreibung: https://cloud.badminton.de/
+ index.php/s/LGfarqPKZQKsg8Z
+LOCATION:Sporthalle der Regelschule "Unter den Dornburger Schlössern"\, B
+ rückenstraße 38\, 07774 Dornburg-Camburg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/DC2ADF62-FD9F-4BC7-8AF5-FBF06DC9A255
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (02.12.): 3. D-RLT THÜ Ost U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 1. C-RLT THÜ U13/U17
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-881aa63e-1d58-4906-a6ec-f205740bac7d@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 31.12.2026\n\nTurnier: 1. C-RL
+ T THÜ U13/U17\nTermin: Sa 09.01.2027\nAltersklassen: U13/U17\nHalle: Spor
+ t- u. Festhalle\nAdresse: Pößnecker Straße 5\, 07806 Neustadt an der Or
+ la\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: htt
+ ps://dbv.turnier.de/tournament/881AA63E-1D58-4906-A6EC-F205740BAC7D\nAussc
+ hreibung: https://cloud.badminton.de/index.php/s/kg9daiYq6yNtAaA
+LOCATION:Sport- u. Festhalle\, Pößnecker Straße 5\, 07806 Neustadt an d
+ er Orla
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/881AA63E-1D58-4906-A6EC-F205740BAC7D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (31.12.): 1. C-RLT THÜ U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11] 1. C-RLT THÜ U9/U11
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-a08aceb6-2b1e-4398-a521-9da3344d0ea3@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 06.01.2027\n\nTurnier: 1. C-RLT 
+ THÜ U9/U11\nTermin: Sa 16.01.2027\nAltersklassen: U9/U11\nHalle: Werner-S
+ eelenbinder-Sporthalle\nAdresse: An der Sporthalle\, 07629 Hermsdorf\nKale
+ nder: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv
+ .turnier.de/tournament/A08ACEB6-2B1E-4398-A521-9DA3344D0EA3\nAusschreibung
+ : https://cloud.badminton.de/index.php/s/stg4dzZmBY8pp9w
+LOCATION:Werner-Seelenbinder-Sporthalle\, An der Sporthalle\, 07629 Hermsd
+ orf
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/A08ACEB6-2B1E-4398-A521-9DA3344D0EA3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (06.01.): 1. C-RLT THÜ U9/U11
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] 1. C-RLT THÜ U15/U19
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-a2c50c31-962c-4b05-ad42-064c2f85b5da@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 13.01.2027\n\nTurnier: 1. C-RLT 
+ THÜ U15/U19\nTermin: Sa 23.01.2027\nAltersklassen: U15/U19\nHalle: Sporth
+ alle Nordstraße\nAdresse: Nordstraße 11\, 99427 Weimar\nKalender: Verein
+  – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turnier.de/
+ tournament/A2C50C31-962C-4B05-AD42-064C2F85B5DA\nAusschreibung: https://cl
+ oud.badminton.de/index.php/s/W48WiEWzJL6zARm
+LOCATION:Sporthalle Nordstraße\, Nordstraße 11\, 99427 Weimar
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/A2C50C31-962C-4B05-AD42-064C2F85B5DA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (13.01.): 1. C-RLT THÜ U15/U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-
+ Ost U11-U19
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-acba7e1b-c311-4168-9a27-91b2ceceff34@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.02.2027\n\nTurnier: Bezirksme
+ isterschaften THÜ THÜ-Ost U11-U19\nTermin: Sa 13.02.2027\nAltersklassen:
+  U11/U15/U19\nAdresse: 07629 Hermsdorf\nKalender: Verein – Jugend (Thür
+ ingen)\n\nMelden auf turnier.de: https://dbv.turnier.de/sport/tournament.a
+ spx?id=acba7e1b-c311-4168-9a27-91b2ceceff34
+LOCATION:07629 Hermsdorf
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/sport/tournament.aspx?id=acba7e1b-c311-4168-9a2
+ 7-91b2ceceff34
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (03.02.): Bezirksmeisterschaften THÜ 
+ THÜ-Ost U11-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] Bezirksmeisterschaften THÜ THÜ-Süd
+  U15/U19
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-7830e938-340a-4fd1-b172-51f8e9b7deb0@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 04.02.2027\n\nTurnier: Bezirks
+ meisterschaften THÜ THÜ-Süd U15/U19\nTermin: Sa 13.02.2027\nAltersklass
+ en: U15/U19\nAdresse: 98527 Suhl\nKalender: Verein – Jugend (Thüringen)
+ \n\nMelden auf turnier.de: https://dbv.turnier.de/sport/tournament.aspx?id
+ =7830e938-340a-4fd1-b172-51f8e9b7deb0
+LOCATION:98527 Suhl
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/sport/tournament.aspx?id=7830e938-340a-4fd1-b17
+ 2-51f8e9b7deb0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (04.02.): Bezirksmeisterschaften THÜ 
+ THÜ-Süd U15/U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Nord U9-U19
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-a63af87f-162c-4d5a-907e-7c2ebff3250e@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
+ THÜ THÜ-Nord U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U1
+ 9\nHalle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-
+ Straße 22\, 99085 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMel
+ den auf turnier.de: https://dbv.turnier.de/tournament/A63AF87F-162C-4D5A-9
+ 07E-7C2EBFF3250E
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/A63AF87F-162C-4D5A-907E-7C2EBFF3250E
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (10.02.): 1. D-RLT THÜ THÜ-Nord U9-U
+ 19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Süd U9-U19
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-3eb7c44e-68a3-42de-aa61-df4976d84fd0@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
+ THÜ THÜ-Süd U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U1
+ 9\nHalle: Sporthalle „Am Drachenberg“\nAdresse: Tulpenweg 2\, 98617 Me
+ iningen\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de
+ : https://dbv.turnier.de/tournament/3EB7C44E-68A3-42DE-AA61-DF4976D84FD0
+LOCATION:Sporthalle „Am Drachenberg“\, Tulpenweg 2\, 98617 Meiningen
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/3EB7C44E-68A3-42DE-AA61-DF4976D84FD0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (10.02.): 1. D-RLT THÜ THÜ-Süd U9-U
+ 19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Ost U9-U19
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-2d63bfe6-d0ad-4dbf-a45b-2aa6c38670a7@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
+ THÜ THÜ-Ost U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U19
+ \nHalle: Werner-Seelenbinder-Sporthalle\nAdresse: An der Sporthalle\, 0762
+ 9 Hermsdorf\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnie
+ r.de: https://dbv.turnier.de/tournament/2D63BFE6-D0AD-4DBF-A45B-2AA6C38670
+ A7
+LOCATION:Werner-Seelenbinder-Sporthalle\, An der Sporthalle\, 07629 Hermsd
+ orf
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/2D63BFE6-D0AD-4DBF-A45B-2AA6C38670A7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (10.02.): 1. D-RLT THÜ THÜ-Ost U9-U1
+ 9
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 1. D-RLT THÜ THÜ-Nord U13/U17
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-a2077ef3-c83b-4a39-aa59-6120b4b551c2@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 24.02.2027\n\nTurnier: 1. D-RLT 
+ THÜ THÜ-Nord U13/U17\nTermin: Sa 06.03.2027\nAltersklassen: U13/U17\nHal
+ le: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-Straß
+ e 22\, 99085 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMelden au
+ f turnier.de: https://dbv.turnier.de/tournament/A2077EF3-C83B-4A39-AA59-61
+ 20B4B551C2
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/A2077EF3-C83B-4A39-AA59-6120B4B551C2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (24.02.): 1. D-RLT THÜ THÜ-Nord U13/
+ U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 1. D-RLT THÜ THÜ-Süd U13/U17
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-5f08bbbf-de45-434f-a251-8c1efc49bfbe@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 24.02.2027\n\nTurnier: 1. D-RLT 
+ THÜ THÜ-Süd U13/U17\nTermin: Sa 06.03.2027\nAltersklassen: U13/U17\nHal
+ le: Halle an der Stadtmauer\nAdresse: Mauerstr. 1a\, 98660 Themar\nKalende
+ r: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.tu
+ rnier.de/tournament/5F08BBBF-DE45-434F-A251-8C1EFC49BFBE
+LOCATION:Halle an der Stadtmauer\, Mauerstr. 1a\, 98660 Themar
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/5F08BBBF-DE45-434F-A251-8C1EFC49BFBE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (24.02.): 1. D-RLT THÜ THÜ-Süd U13/
+ U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11] 2. C-RLT THÜ U9/U11
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-c0c56d02-75dd-45fd-88f4-b10b0b85b6d6@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.03.2027\n\nTurnier: 2. C-RLT 
+ THÜ U9/U11\nTermin: Sa 13.03.2027\nAltersklassen: U9/U11\nHalle: Turnhall
+ e Sportgymnasium\nAdresse: Wöllnitzer Straße 40\, 07749 Jena\nKalender: 
+ Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turni
+ er.de/tournament/C0C56D02-75DD-45FD-88F4-B10B0B85B6D6
+LOCATION:Turnhalle Sportgymnasium\, Wöllnitzer Straße 40\, 07749 Jena
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/C0C56D02-75DD-45FD-88F4-B10B0B85B6D6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (03.03.): 2. C-RLT THÜ U9/U11
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] 2. C-RLT THÜ U15/U19
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-3dfbeb26-7c92-42fb-8035-ab440d5534ff@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 31.03.2027\n\nTurnier: 2. C-RLT 
+ THÜ U15/U19\nTermin: Sa 10.04.2027\nAltersklassen: U15/U19\nHalle: Ilm-Sp
+ orthalle\nAdresse: Richard-Bock-Straße 10\, 98693 Ilmenau\nKalender: Vere
+ in – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turnier.d
+ e/tournament/3DFBEB26-7C92-42FB-8035-AB440D5534FF
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/3DFBEB26-7C92-42FB-8035-AB440D5534FF
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (31.03.): 2. C-RLT THÜ U15/U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 2. D-RLT THÜ THÜ Nord U9-U19
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-5a3cc3f0-534e-45bf-a242-8c39e2a4aa50@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 14.04.2027\n\nTurnier: 2. D-RLT 
+ THÜ THÜ Nord U9-U19\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/U1
+ 9\nHalle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Gernrode\nK
+ alender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://
+ dbv.turnier.de/tournament/5A3CC3F0-534E-45BF-A242-8C39E2A4AA50
+LOCATION:Turnhalle Gernrode\, Schulstraße 11\, 37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/5A3CC3F0-534E-45BF-A242-8C39E2A4AA50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (14.04.): 2. D-RLT THÜ THÜ Nord U9-U
+ 19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] D-RLT THÜ THÜ Süd U9-U19 (2
+ )
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-2248b4bcee07dbc54a9e63538ca7fa97@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 14.04.2027\n\nTurnier: D-RLT TH
+ Ü THÜ Süd U9-U19 (2)\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/
+ U19\nAdresse: 98527 Suhl\nKalender: Verein – Jugend (Thüringen)\n
+LOCATION:98527 Suhl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (14.04.): D-RLT THÜ THÜ Süd U9-U19 
+ (2)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 2. D-RLT THÜ Ost U9-U19
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-ac326eeb-a615-4e9b-8c77-72c0bd9e284a@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 15.04.2027\n\nTurnier: 2. D-RL
+ T THÜ Ost U9-U19\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/U19\nH
+ alle: Sport- und Festhalle\nAdresse: Pößnecker Straße 5\, 07806 Neustad
+ t/Orla\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de:
+  https://dbv.turnier.de/tournament/AC326EEB-A615-4E9B-8C77-72C0BD9E284A
+LOCATION:Sport- und Festhalle\, Pößnecker Straße 5\, 07806 Neustadt/Orl
+ a
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/AC326EEB-A615-4E9B-8C77-72C0BD9E284A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (15.04.): 2. D-RLT THÜ Ost U9-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U13/U17] Bezirksmeisterschaften THÜ THÜ S
+ üd U9-U17
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-66e29381-c55c-49c7-8e3a-734c1918d1f0@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 12.05.2027\n\nTurnier: Bezirksme
+ isterschaften THÜ THÜ Süd U9-U17\nTermin: Sa 22.05.2027\nAltersklassen:
+  U9/U13/U17\nHalle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 986
+ 93 Ilmenau\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/tournament/66E29381-C55C-49C7-8E3A-734C1918D1F
+ 0
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/66E29381-C55C-49C7-8E3A-734C1918D1F0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (12.05.): Bezirksmeisterschaften THÜ 
+ THÜ Süd U9-U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ 
+ Süd U11-U19
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-49c1f37a-0eee-4d32-b68b-d43ee0e7304e@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 26.05.2027\n\nTurnier: Bezirksme
+ isterschaften THÜ THÜ Süd U11-U19\nTermin: Sa 05.06.2027\nAltersklassen
+ : U11/U15/U19\nHalle: SH Paul-Greifzu-Schule\nAdresse: Otto-Bruchholz-Stra
+ ße 2\, 98527 Suhl\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf
+  turnier.de: https://dbv.turnier.de/tournament/49C1F37A-0EEE-4D32-B68B-D43
+ EE0E7304E
+LOCATION:SH Paul-Greifzu-Schule\, Otto-Bruchholz-Straße 2\, 98527 Suhl
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/49C1F37A-0EEE-4D32-B68B-D43EE0E7304E
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (26.05.): Bezirksmeisterschaften THÜ 
+ THÜ Süd U11-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-
+ Nord U11-U19
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-7e2d2963-6f10-4813-abb9-8fe00fd09104@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 26.05.2027\n\nTurnier: Bezirksme
+ isterschaften THÜ THÜ-Nord U11-U19\nTermin: Sa 05.06.2027\nAltersklassen
+ : U11/U15/U19\nHalle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eu
+ gen-Richter-Straße 22\, 99085 Erfurt\nKalender: Verein – Jugend (Thüri
+ ngen)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/7E2D2963
+ -6F10-4813-ABB9-8FE00FD09104
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/7E2D2963-6F10-4813-ABB9-8FE00FD09104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (26.05.): Bezirksmeisterschaften THÜ 
+ THÜ-Nord U11-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ Ost U
+ 11-U19
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-7ba582dd-9b3d-457f-b74b-e34c100e1546@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 27.05.2027\n\nTurnier: Bezirks
+ meisterschaften THÜ Ost U11-U19\nTermin: Sa 05.06.2027\nAltersklassen: U1
+ 1/U15/U19\nHalle: Sport- und Festhalle\nAdresse: Pößnecker Straße 5\, 0
+ 7806 Neustadt/Orla\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf
+  turnier.de: https://dbv.turnier.de/tournament/7BA582DD-9B3D-457F-B74B-E34
+ C100E1546
+LOCATION:Sport- und Festhalle\, Pößnecker Straße 5\, 07806 Neustadt/Orl
+ a
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/7BA582DD-9B3D-457F-B74B-E34C100E1546
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (27.05.): Bezirksmeisterschaften THÜ 
+ Ost U11-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 3. C-RLT THÜ U13/U17
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-e7b8dbaa-5c5d-4ec5-b332-2131d26116fa@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 02.06.2027\n\nTurnier: 3. C-RLT 
+ THÜ U13/U17\nTermin: Sa 12.06.2027\nAltersklassen: U13/U17\nHalle: Turnha
+ lle Sportgymnasium\nAdresse: Wöllnitzer Straße 40\, 07749 Jena\nKalender
+ : Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.tur
+ nier.de/tournament/E7B8DBAA-5C5D-4EC5-B332-2131D26116FA
+LOCATION:Turnhalle Sportgymnasium\, Wöllnitzer Straße 40\, 07749 Jena
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/E7B8DBAA-5C5D-4EC5-B332-2131D26116FA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (02.06.): 3. C-RLT THÜ U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] 3. C-RLT THÜ U15/U19
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-6ac752ef-9c9d-48ac-88b7-e6dfd87095a1@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 16.06.2027\n\nTurnier: 3. C-RLT 
+ THÜ U15/U19\nTermin: Sa 26.06.2027\nAltersklassen: U15/U19\nHalle: Evange
+ lische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-Straße 22\, 990
+ 85 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.
+ de: https://dbv.turnier.de/tournament/6AC752EF-9C9D-48AC-88B7-E6DFD87095A1
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/6AC752EF-9C9D-48AC-88B7-E6DFD87095A1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (16.06.): 3. C-RLT THÜ U15/U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11] 3. D-RLT THÜ THÜ Nord U9/U11
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-77cfde6f-bf0d-4a89-b8be-7ed5918430f3@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 23.06.2027\n\nTurnier: 3. D-RLT 
+ THÜ THÜ Nord U9/U11\nTermin: Sa 03.07.2027\nAltersklassen: U9/U11\nHalle
+ : Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Gernrode\nKalender:
+  Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turn
+ ier.de/tournament/77CFDE6F-BF0D-4A89-B8BE-7ED5918430F3
+LOCATION:Turnhalle Gernrode\, Schulstraße 11\, 37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/77CFDE6F-BF0D-4A89-B8BE-7ED5918430F3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (23.06.): 3. D-RLT THÜ THÜ Nord U9/U
+ 11
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 2. D-RLT THÜ  U13/U17
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-27453943-011d-46f8-b493-49020e6cffa4@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 18.08.2027\n\nTurnier: 2. D-RLT 
+ THÜ  U13/U17\nTermin: Sa 28.08.2027\nAltersklassen: U13/U17\nHalle: Evang
+ elische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-Straße 22\, 99
+ 085 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier
+ .de: https://dbv.turnier.de/tournament/27453943-011D-46F8-B493-49020E6CFFA
+ 4
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/27453943-011D-46F8-B493-49020E6CFFA4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (18.08.): 2. D-RLT THÜ  U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U13/U17] Landesmeisterschaften THÜ U9-U17
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-64120b37-a886-4b71-b4e6-fa2222f9cef0@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 25.08.2027\n\nTurnier: Landesmei
+ sterschaften THÜ U9-U17\nTermin: Sa 04.09.2027\nAltersklassen: U9/U13/U17
+ \nHalle: Sporthalle Nordstraße\nAdresse: Nordstraße 11\, 99427 Weimar\nK
+ alender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://
+ dbv.turnier.de/tournament/64120B37-A886-4B71-B4E6-FA2222F9CEF0
+LOCATION:Sporthalle Nordstraße\, Nordstraße 11\, 99427 Weimar
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/64120B37-A886-4B71-B4E6-FA2222F9CEF0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (25.08.): Landesmeisterschaften THÜ U
+ 9-U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U11/U15/U19] Landesmeisterschaften THÜ U11-U1
+ 9
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-07d87cd0-733e-4332-af05-d608aa82a5a1@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 15.09.2027\n\nTurnier: Landesmei
+ sterschaften THÜ U11-U19\nTermin: Sa 25.09.2027\nAltersklassen: U11/U15/U
+ 19\nHalle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 98693 Ilmena
+ u\nKalender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: http
+ s://dbv.turnier.de/tournament/07D87CD0-733E-4332-AF05-D608AA82A5A1
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/07D87CD0-733E-4332-AF05-D608AA82A5A1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (15.09.): Landesmeisterschaften THÜ U
+ 11-U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] D-RLT THÜ THÜ Nord U13/U17 (3)
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-f3880956-1110-4144-9ca1-3e8efd37f9fa@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 27.10.2027\n\nTurnier: D-RLT TH
+ Ü THÜ Nord U13/U17 (3)\nTermin: Sa 06.11.2027\nAltersklassen: U13/U17\nH
+ alle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Gernrode\nKalen
+ der: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.
+ turnier.de/tournament/F3880956-1110-4144-9CA1-3E8EFD37F9FA
+LOCATION:Turnhalle Gernrode\, Schulstraße 11\, 37339 Gernrode
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/F3880956-1110-4144-9CA1-3E8EFD37F9FA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (27.10.): D-RLT THÜ THÜ Nord U13/U17
+  (3)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 3. D-RLT THÜ Ost U13/U17
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-455da811-f452-45ef-9700-8598e5e9ae9d@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 28.10.2027\n\nTurnier: 3. D-RL
+ T THÜ Ost U13/U17\nTermin: Sa 06.11.2027\nAltersklassen: U13/U17\nHalle: 
+ Sporthalle der Regelschule "Unter den Dornburger Schlössern"\nAdresse: Br
+ ückenstraße 38\, 07774 Dornburg-Camburg\nKalender: Verein – Jugend (Th
+ üringen)\n\nMelden auf turnier.de: https://dbv.turnier.de/tournament/455D
+ A811-F452-45EF-9700-8598E5E9AE9D
+LOCATION:Sporthalle der Regelschule "Unter den Dornburger Schlössern"\, B
+ rückenstraße 38\, 07774 Dornburg-Camburg
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/455DA811-F452-45EF-9700-8598E5E9AE9D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (28.10.): 3. D-RLT THÜ Ost U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] C-RLT THÜ U15/U19 (4)
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-09af420b-a4b6-4e9b-a66e-73f04b229d1a@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.11.2027\n\nTurnier: C-RLT TH
+ Ü U15/U19 (4)\nTermin: Sa 13.11.2027\nAltersklassen: U15/U19\nHalle: Turn
+ halle Sportgymnasium\nAdresse: Wöllnitzer Straße 40\, 07749 Jena\nKalend
+ er: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.t
+ urnier.de/tournament/09AF420B-A4B6-4E9B-A66E-73F04B229D1A
+LOCATION:Turnhalle Sportgymnasium\, Wöllnitzer Straße 40\, 07749 Jena
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/09AF420B-A4B6-4E9B-A66E-73F04B229D1A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (03.11.): C-RLT THÜ U15/U19 (4)
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U13/U17] 4. C-RLT THÜ U13/U17
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-7a149022-141c-47f7-ab5b-a157802b9690@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Donnerstag\, 11.11.2027\n\nTurnier: 4. C-RL
+ T THÜ U13/U17\nTermin: Sa 20.11.2027\nAltersklassen: U13/U17\nHalle: Spor
+ t- und Festhalle\nAdresse: Pößnecker Straße 5\, 07806 Neustadt/Orla\nKa
+ lender: Verein – Jugend (Thüringen)\n\nMelden auf turnier.de: https://d
+ bv.turnier.de/tournament/7A149022-141C-47F7-AB5B-A157802B9690
+LOCATION:Sport- und Festhalle\, Pößnecker Straße 5\, 07806 Neustadt/Orl
+ a
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/7A149022-141C-47F7-AB5B-A157802B9690
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (11.11.): 4. C-RLT THÜ U13/U17
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U9/U11] 4. C-RLT THÜ U9/U11
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-d77f3a46-ceaa-40d1-9dc8-c1fd653607bf@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 17.11.2027\n\nTurnier: 4. C-RLT 
+ THÜ U9/U11\nTermin: Sa 27.11.2027\nAltersklassen: U9/U11\nHalle: Ilm-Spor
+ thalle\nAdresse: Richard-Bock-Straße 10\, 98693 Ilmenau\nKalender: Verein
+  – Jugend (Thüringen)\n\nMelden auf turnier.de: https://dbv.turnier.de/
+ tournament/D77F3A46-CEAA-40D1-9DC8-C1FD653607BF
+LOCATION:Ilm-Sporthalle\, Richard-Bock-Straße 10\, 98693 Ilmenau
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/D77F3A46-CEAA-40D1-9DC8-C1FD653607BF
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (17.11.): 4. C-RLT THÜ U9/U11
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📝 Meldeschluss: [U15/U19] 3. D-RLT THÜ THÜ-Nord U15/U19
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+DTSTAMP:20261220T220153Z
+UID:meldeschluss-7806701c-1e05-401c-9be8-70641121acac@badminton-kalender
+DESCRIPTION:📝 Meldeschluss: Mittwoch\, 01.12.2027\n\nTurnier: 3. D-RLT 
+ THÜ THÜ-Nord U15/U19\nTermin: Sa 11.12.2027\nAltersklassen: U15/U19\nHal
+ le: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen-Richter-Straß
+ e 22\, 99085 Erfurt\nKalender: Verein – Jugend (Thüringen)\n\nMelden au
+ f turnier.de: https://dbv.turnier.de/tournament/7806701C-1E05-401C-9BE8-70
+ 641121ACAC
+LOCATION:Evangelische Gemeinschaftsschule Erfurt\, Eugen-Richter-Straße 2
+ 2\, 99085 Erfurt
+TRANSP:TRANSPARENT
+URL:https://dbv.turnier.de/tournament/7806701C-1E05-401C-9BE8-70641121ACAC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meldeschluss in 5 Tagen (01.12.): 3. D-RLT THÜ THÜ-Nord U15/
+ U19
+TRIGGER:-P4DT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,3022 @@
+{
+ "0020A751-7FF2-4C6B-B571-CD28BDCB95D5": {
+  "checked": "2026-12-20",
+  "city": "Halle (Saale)",
+  "hall": "Sph.KGS\"Wilhelm von Humboldt\"",
+  "plz": "06122",
+  "source": "turnier.de",
+  "street": "Sanddornweg 16"
+ },
+ "0023DAD3-4613-431A-BE4A-E89A7C98D090": {
+  "checked": "2026-12-20",
+  "city": "Zwenkau",
+  "hall": "BV Zwenkau",
+  "plz": "04442",
+  "source": "turnier.de",
+  "street": "Stadthalle Zwenkau"
+ },
+ "0058F55F-1CF0-4852-BB77-62FE3C958325": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Regensburg",
+  "plz": "",
+  "source": "turnier.de",
+  "street": "Hans-Sachs-Straße 2"
+ },
+ "0165D075-3129-44CF-A80E-93B71A2A1B0B": {
+  "checked": "2026-12-20",
+  "city": "Suhl",
+  "hall": "SH Paul-Greifzu-Schule",
+  "plz": "98527",
+  "source": "turnier.de",
+  "street": "Otto-Bruchholz-Straße 2"
+ },
+ "032B44E8-6337-4A97-8B17-71CB2EDD65C7": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Karl-Theodor-Liebe-Gymnasium",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Trebnitzer Str. 18"
+ },
+ "04DCFC58-4E06-4A15-923E-2C89401F70EF": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Halle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "0523C578-C366-4063-AE73-9160DBEC1C95": {
+  "checked": "2026-12-20",
+  "city": "Planegg",
+  "hall": "Gymnasiumhalle 2",
+  "plz": "82152",
+  "source": "turnier.de",
+  "street": "Feodor Lynen Straße 2"
+ },
+ "05C12950-1080-4DB3-B044-DE3CC1BF0647": {
+  "checked": "2026-12-20",
+  "city": "Neustadt an der Orla",
+  "hall": "Sport- und Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "065369BE-C26D-487F-9D42-863CDEC37A6D": {
+  "checked": "2026-12-20",
+  "city": "Ochsenfurt",
+  "hall": "Dreifachhalle Ochsenfurt",
+  "plz": "97199",
+  "source": "turnier.de",
+  "street": "Fabrikstraße 3-4"
+ },
+ "07788DD0-2300-476E-9784-5DE21BF3B7BF": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "BC Stollbrg-Niederdorf",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "SH Gymnasium Stollberg"
+ },
+ "077F9F90-45BA-4C1F-9108-6B0E32EC5DD1": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph.Giebichenstein Gymnasium",
+  "plz": "06114",
+  "source": "turnier.de",
+  "street": "Friedenstraße 31a"
+ },
+ "07C2DA37-901C-42FA-A2E6-64D0C1E5FC75": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "BV 57 Niedersedlitz",
+  "plz": "01127",
+  "source": "turnier.de",
+  "street": "Sporthalle des Gymnasium Dresden-Pieschen Erfurter Straße 17"
+ },
+ "07D87CD0-733E-4332-AF05-D608AA82A5A1": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "09AF420B-A4B6-4E9B-A66E-73F04B229D1A": {
+  "checked": "2026-12-20",
+  "city": "Jena",
+  "hall": "Turnhalle Sportgymnasium",
+  "plz": "07749",
+  "source": "turnier.de",
+  "street": "Wöllnitzer Straße 40"
+ },
+ "0A132EF2-D559-4047-BB57-EC9F50F083BB": {
+  "checked": "2026-12-20",
+  "city": "Trostberg (9 Felder)",
+  "hall": "Landkreishalle Trostberg",
+  "plz": "83308",
+  "source": "pdf",
+  "street": "Stefan-Günther-Weg 6"
+ },
+ "0A3FFA17-5892-4E6A-8C35-ABB00DAFB4CA": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "0B004990-915A-4496-BAA5-F46EEBF09C55": {
+  "checked": "2026-12-20",
+  "city": "Halle (Saale)",
+  "hall": "Sph.KGS\"Wilhelm von Humboldt\"",
+  "plz": "06122",
+  "source": "turnier.de",
+  "street": "Sanddornweg 16"
+ },
+ "0E945808-21A0-40E3-B9EB-F90022EE7AA0": {
+  "checked": "2026-12-20",
+  "city": "Mühlhausen",
+  "hall": "Georgii-Sporthalle",
+  "plz": "99974",
+  "source": "turnier.de",
+  "street": "Sondershäuser Str. 24A"
+ },
+ "0F32D073-4194-4BE0-99A6-45650659FB53": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1.BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/16"
+ },
+ "1. C-RLT SAC U9/U15 ((abgesagt))|2026-01-17": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "1. D-RLT SAC RVL U9-U17 (Regionalrangliste)|2027-05-02": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "10048C7B-A11A-44A9-A2A2-5B0F5ED762C2": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "10708B19-A28F-4547-8532-57C2D5CCA874": {
+  "checked": "2026-12-20",
+  "city": "Salzwedel",
+  "hall": "Sporthalle Grundschule \"Jenny-Marx\"",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "14ACCE57-2E1B-4CE2-BB42-A4C65FD6D859": {
+  "checked": "2026-12-20",
+  "city": "Neuried",
+  "hall": "Sporthalle TSV Neuried",
+  "plz": "82152",
+  "source": "turnier.de",
+  "street": "Am Sportpark 8"
+ },
+ "17323A2D-5BA2-44C5-8408-7F699FDD6311": {
+  "checked": "2026-12-20",
+  "city": "Spardorf (07-0347)",
+  "hall": "Sporthalle Emil-von-Behring Gymnasium",
+  "plz": "91080",
+  "source": "turnier.de",
+  "street": "Steinbruchstraße 8"
+ },
+ "17D69CF8-0F23-42D3-8A28-3D58E6213B9F": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "Sporthalle Gymnasium Dresden Cotta",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "Cossebauder Straße 35"
+ },
+ "1B4CE835-803A-46BA-A7A5-94168B0E29EF": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Sporthalle Gehren",
+  "plz": "98694",
+  "source": "turnier.de",
+  "street": "Michael-Bach-Straße"
+ },
+ "1C5FC63D-EE0F-4FE1-9891-D4B805DDD69E": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Grundschule „Jenny-Marx“",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "1D01EC21-744E-4E96-A39A-735A02EA33E5": {
+  "checked": "2026-12-20",
+  "city": "Merseburg",
+  "hall": "Rischmühlenhalle",
+  "plz": "06217",
+  "source": "turnier.de",
+  "street": "Rischnmühle 3"
+ },
+ "1DC43DD0-EA31-4FEA-9B09-5A95A5356D5D": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Städtiche Sporthalle Nord",
+  "plz": "93057",
+  "source": "turnier.de",
+  "street": "Isarstraße 24"
+ },
+ "1FA3828B-E1ED-46C6-BF38-06095C749B56": {
+  "checked": "2026-12-20",
+  "city": "Syrgenstein",
+  "hall": "Bachtalhalle Syrgenstein",
+  "plz": "89428",
+  "source": "turnier.de",
+  "street": "Schulstraße 8"
+ },
+ "1FC00025-0179-4B98-8E8D-F2A0582718E6": {
+  "checked": "2026-12-20",
+  "city": "Sohland/Spree",
+  "hall": "BV Sohland",
+  "plz": "02689",
+  "source": "turnier.de",
+  "street": "Oberland Sporthalle Gerhart-Hauptmann-Str. 4a"
+ },
+ "2. A-RLT U11/U13|2027-02-20": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. B-RLT Süd-Ost U11-U19|2027-04-17": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. D-RLT BAY  U11-U19|2027-03-13": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. D-RLT SAC RVL U11-U17 (Regionalrangliste)|2027-03-20": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. D-RLT SAC RVL U13-U19 (Regionalrangliste)|2027-03-06": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. E-RLT BAY  U9-U19|2027-04-10": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "2. E-RLT BAY  U9-U19|2027-06-12": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "20C6BD9E-FE19-4364-BB5B-8D011816A4E2": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger-Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "20F93BAD-B5D7-4881-A4FF-B4A27639276C": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "Sporthalle Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11"
+ },
+ "2160D84E-4A26-437A-8D5A-E41E9A77AD4A": {
+  "checked": "2026-12-20",
+  "city": "Herrenberg",
+  "hall": "Langenholz- u. Kreissporthalle",
+  "plz": "71083",
+  "source": "turnier.de",
+  "street": "Marienstr. beim Freibad"
+ },
+ "21DB7B01-036B-42DA-9C15-EE0D00293076": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Salle)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "2321DA58-783D-4241-AD1B-3889BBF79C27": {
+  "checked": "2026-12-20",
+  "city": "Mellensee",
+  "hall": "Mehrzweckhalle Mellensee",
+  "plz": "15838",
+  "source": "turnier.de",
+  "street": "Hauptstraße 21 [08-0035] [08-0035]"
+ },
+ "23818249-9C4F-44ED-A93B-E5A1A4ED2FD4": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "SH am Grünen Gleis",
+  "plz": "04229",
+  "source": "turnier.de",
+  "street": "Baumannstr.13"
+ },
+ "246F47AF-FC4E-46A6-98EC-7356DE4162F6": {
+  "checked": "2026-12-20",
+  "city": "Neumarkt i.d. Oberpfalz",
+  "hall": "Willibald-Gluck-Gymnasium",
+  "plz": "92318",
+  "source": "turnier.de",
+  "street": "Woffenbacher Str. 33"
+ },
+ "24F22008-AC0D-447A-B2AF-8E35C4C23F71": {
+  "checked": "2026-12-20",
+  "city": "Forchheim",
+  "hall": "Ehrenbürg-Halle",
+  "plz": "91301",
+  "source": "turnier.de",
+  "street": "Ruhalmstraße 5"
+ },
+ "27453943-011D-46F8-B493-49020E6CFFA4": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "27901741-7F1E-4463-82B2-33E2CBB81CEA": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph. KGS \"Wilhelm von Humbolt\"",
+  "plz": "06122",
+  "source": "turnier.de",
+  "street": "Sanddornweg 16"
+ },
+ "282559E4-E114-4362-9B7B-4FFD32D9FF99": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SG Gittersee",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "SH Gymnasium Cotta"
+ },
+ "282F6FDD-A73C-469E-9A9B-E0CEE9E3F2B1": {
+  "checked": "2026-12-20",
+  "city": "Burg (Magdeburg)",
+  "hall": "Täve Schur Sporthalle",
+  "plz": "39288",
+  "source": "turnier.de",
+  "street": "Magdeburger Ch 9"
+ },
+ "29572AB2-37A4-4797-B309-93A9EB2151EE": {
+  "checked": "2026-12-20",
+  "city": "Niederwürschnitz",
+  "hall": "Turnhalle",
+  "plz": "09399",
+  "source": "turnier.de",
+  "street": "Schulweg 2"
+ },
+ "29839C48-2871-446E-875F-4B23570E9537": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger-Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "2A72C569-A60D-4C42-9EAA-E0A140EE96A1": {
+  "checked": "2026-12-20",
+  "city": "Aichach",
+  "hall": "Grundschule Aichach Nord",
+  "plz": "86551",
+  "source": "turnier.de",
+  "street": "Mozartstraße 1"
+ },
+ "2B121117-AFE6-4A32-9D9C-9A5495DE1B67": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "BV 57 Niedersedlitz",
+  "plz": "01127",
+  "source": "turnier.de",
+  "street": "Sporthalle Gymnasium Dresden Pieschen"
+ },
+ "2B38911A-F621-43EB-AC76-80E1120B0BA9": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Saale)",
+  "hall": "Saale-Bode Sporthalle",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schloßstraße 13"
+ },
+ "2C3637B5-9A9C-4300-8CCA-990BEDF08B59": {
+  "checked": "2026-12-20",
+  "city": "Mühlhausen",
+  "hall": "Georgii-Sporthalle",
+  "plz": "99974",
+  "source": "turnier.de",
+  "street": "Sondershäuser Str. 24A"
+ },
+ "2D63BFE6-D0AD-4DBF-A45B-2AA6C38670A7": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Sporthalle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "2DD32929-4044-4C93-A839-3C16FD6918EB": {
+  "checked": "2026-12-20",
+  "city": "Lörrach",
+  "hall": "Neue Halle Brombach",
+  "plz": "79541",
+  "source": "turnier.de",
+  "street": "Franz-Ehret-Straße 14"
+ },
+ "2DFD621F-51AD-4096-A257-6E4592C0C9FA": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "Sporthalle",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "Uhlmannstraße 3"
+ },
+ "2EFF9F98-BE10-4899-9A4E-4A753A47024E": {
+  "checked": "2026-12-20",
+  "city": "Neubiberg",
+  "hall": "Sportzentrum Neubiberg",
+  "plz": "85579",
+  "source": "turnier.de",
+  "street": "Zwergstraße 28"
+ },
+ "2FEE0762-6A2A-48E6-94C1-149DB3CCFC0D": {
+  "checked": "2026-12-20",
+  "city": "Alzenau-Michelbach",
+  "hall": "Kahltalhalle Michelbach",
+  "plz": "63755",
+  "source": "turnier.de",
+  "street": "Streuweg 49"
+ },
+ "3. A-RLT U11/U13|2027-03-13": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "3. A-RLT U17/U19|2027-04-03": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "3. B-RLT Süd-Ost U13-U19|2027-06-19": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "3. D-RLT BAY Süd U11-U19|2027-04-17": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "3. D-RLT SAC RVL U11-U17 (Regionalrangliste)|2027-04-24": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "3. D-RLT SAC RVL U9-U15 (Regionalrangliste)|2027-04-17": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "30D9FF44-68E6-4CA0-9678-36406275A2E5": {
+  "checked": "2026-12-20",
+  "city": "Neustadt/ Orla",
+  "hall": "Sport- u. Festhalle Neustadt/ Orla",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Str  5"
+ },
+ "3122644A-1645-4949-A532-4DB0F0CB8126": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SG Gittersee",
+  "plz": "01069",
+  "source": "turnier.de",
+  "street": "46. OS"
+ },
+ "3339FD7D-D17A-4F12-A27E-C0387909BCA6": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Sporthalle Ossel",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Bauvereinsstraße 49 Einfahrt über Lutherstraße"
+ },
+ "336F5872-8E58-4DEF-902D-123D0329A4E8": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "MSV Bautzen 04",
+  "plz": "",
+  "source": "turnier.de",
+  "street": "Sorbisches Schul- und Begegnungszentrum Friedrich-List-Str.8 02625"
+ },
+ "33E55C92-51C2-4672-8C07-9CE0672CE524": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "3525ACB0-DC2A-4069-A8D8-C8A2F1C902DF": {
+  "checked": "2026-12-20",
+  "city": "Weißwasser",
+  "hall": "SV Grün-Weiß Weißwasser",
+  "plz": "02943",
+  "source": "turnier.de",
+  "street": "TH Bruno-Bürgel-Mittelschule"
+ },
+ "35299A0C-11F6-4FFD-85C2-3ACA6DD1C0AA": {
+  "checked": "2026-12-20",
+  "city": "Konstanz",
+  "hall": "Schänzle-Halle & Pestalozzi-Halle",
+  "plz": "78462",
+  "source": "turnier.de",
+  "street": "Winterersteig 23 (Schänzle-Halle) Pestalozzistr. 1 (Pestalozzi-Halle)"
+ },
+ "369AD717-5778-4D33-AB01-53FAF1653539": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph. KGS \"Wilhem von Humboldt\"",
+  "plz": "06122",
+  "source": "turnier.de",
+  "street": "Sanddornweg 16"
+ },
+ "36C61B39-3D19-4BBA-8371-A6D2EC068A17": {
+  "checked": "2026-12-20",
+  "city": "Nördlingen",
+  "hall": "Hermann-Keßler Halle",
+  "plz": "86720",
+  "source": "turnier.de",
+  "street": "Anton-Jaumann-Industriepark 1"
+ },
+ "3731FD71-5AD9-47B0-805E-3BB0A32E8F08": {
+  "checked": "2026-12-20",
+  "city": "Wendelstein",
+  "hall": "TSV Kleinschwarzenlohe e.V.",
+  "plz": "90530",
+  "source": "turnier.de",
+  "street": "Hans-Seufert Sporthalle"
+ },
+ "37B1B581-A7DD-41BF-B70D-3CB8F913CD6F": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "380DBE23-71B3-4903-8EB4-9E543A24E5A8": {
+  "checked": "2026-12-20",
+  "city": "Quedlinburg",
+  "hall": "Bodelandhalle",
+  "plz": "06484",
+  "source": "turnier.de",
+  "street": "Rambergweg 7"
+ },
+ "38223F80-9B39-4639-AB31-E87EED27204F": {
+  "checked": "2026-12-20",
+  "city": "Olching",
+  "hall": "Mehrzweckhalle Schwaigfeld",
+  "plz": "82140",
+  "source": "turnier.de",
+  "street": "Georgenstraße 9a"
+ },
+ "387AF4AF-5E66-426E-94F8-82CEAA67BCF9": {
+  "checked": "2026-12-20",
+  "city": "Forchheim",
+  "hall": "EGF-Dreifachsporthalle",
+  "plz": "91301",
+  "source": "turnier.de",
+  "street": "Ruhalmstraße 5"
+ },
+ "38804A70-0D99-4979-8A5D-2882DBDC4036": {
+  "checked": "2026-12-20",
+  "city": "Bad Staffelstein",
+  "hall": "Adam-Riese-Halle",
+  "plz": "96231",
+  "source": "turnier.de",
+  "street": "St--Georg-Str. 12"
+ },
+ "39FAB608-4F70-4045-861C-5DD32E068EA8": {
+  "checked": "2026-12-20",
+  "city": "Zittau",
+  "hall": "Sporthalle Ottokarplatz",
+  "plz": "02763",
+  "source": "turnier.de",
+  "street": "An der Sporthalle 4"
+ },
+ "3A97EF46-3E89-4F55-A9E4-B600C112B4D9": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "SH Johanna-Moosdorf-Schule",
+  "plz": "04103",
+  "source": "turnier.de",
+  "street": "Philipp-Rosenthal-Straße 61-63"
+ },
+ "3AD2A19E-D76E-44D6-A511-682CACA76007": {
+  "checked": "2026-12-20",
+  "city": "Radebeul",
+  "hall": "Sporthalle am Lößnitzstadion",
+  "plz": "01445",
+  "source": "turnier.de",
+  "street": "Steinbachstraße 13"
+ },
+ "3BC49AB4-2EC6-410A-A9B4-5ED09EF77A87": {
+  "checked": "2026-12-20",
+  "city": "München",
+  "hall": "Halle des ESV Neuaubing",
+  "plz": "81249",
+  "source": "turnier.de",
+  "street": "Papinstraße 22"
+ },
+ "3BFD92E7-94B3-4B49-966D-CCDE739CDF79": {
+  "checked": "2026-12-20",
+  "city": "Quedlinburg",
+  "hall": "Bodelandhalle",
+  "plz": "6484",
+  "source": "turnier.de",
+  "street": "Rambergweg 7"
+ },
+ "3DFBEB26-7C92-42FB-8035-AB440D5534FF": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "3E367981-7D5E-4EEB-8B01-1F197A669315": {
+  "checked": "2026-12-20",
+  "city": "Dillingen",
+  "hall": "TV Dillingen - Sebastian-Kneipp-Halle",
+  "plz": "89407",
+  "source": "turnier.de",
+  "street": "Georg-Schmid-Ring 35"
+ },
+ "3EB7C44E-68A3-42DE-AA61-DF4976D84FD0": {
+  "checked": "2026-12-20",
+  "city": "Meiningen",
+  "hall": "Sporthalle „Am Drachenberg“",
+  "plz": "98617",
+  "source": "turnier.de",
+  "street": "Tulpenweg 2"
+ },
+ "3F6E6968-4ED9-4BAC-9D4B-42BD3781F424": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "Turnhalle Carl-von-Bach-Gymnasium",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "Parkstraße 8"
+ },
+ "3FB9BFFA-BE7C-466A-A02C-3503E5E4A56A": {
+  "checked": "2026-12-20",
+  "city": "Zwenkau",
+  "hall": "BV Zwenkau 64 e.V.",
+  "plz": "04442",
+  "source": "turnier.de",
+  "street": "Stadthalle Zwenkau Heinrich-Mann-Weg 16"
+ },
+ "3FE64C63-2398-4D27-BB5A-11D5C3E13896": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1. BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Sporthalle BSZ Christoph Lüders"
+ },
+ "4. A-RLT U15/U17|2027-05-08": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "4. D-RLT BAY Nord U11-U19|2027-04-17": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "4. D-RLT SAC RVL U9-U15 (Regionalrangliste)|2027-05-02": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "4. D-RLT SAC RVL U9-U17 (Regionalrangliste)|2027-05-22": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "400EC347-BD45-49C1-91EA-B3F5A8657920": {
+  "checked": "2026-12-20",
+  "city": "Waghäusel-Kirrlach",
+  "hall": "Rheintalhalle",
+  "plz": "68753",
+  "source": "turnier.de",
+  "street": "Rheinstraße 26"
+ },
+ "4044A657-51F6-4069-B2D5-83E640977B49": {
+  "checked": "2026-12-20",
+  "city": "Trostberg",
+  "hall": "Landkreishalle Trostberg",
+  "plz": "83308",
+  "source": "turnier.de",
+  "street": "Stefan-Günther-Weg 6"
+ },
+ "413E54ED-F254-4C4E-BFF7-8CCEC00FF21C": {
+  "checked": "2026-12-20",
+  "city": "Augsburg",
+  "hall": "Erhard-Wunderlich-Sporthalle",
+  "plz": "86159",
+  "source": "turnier.de",
+  "street": "Ulrich-Hofmaier-Str. 30"
+ },
+ "4217A182-F7E7-4E6B-94FE-2B89AB707302": {
+  "checked": "2026-12-20",
+  "city": "Zittau",
+  "hall": "Sporthalle am Ottokarplatz",
+  "plz": "02763",
+  "source": "turnier.de",
+  "street": ""
+ },
+ "455DA811-F452-45EF-9700-8598E5E9AE9D": {
+  "checked": "2026-12-20",
+  "city": "Dornburg-Camburg",
+  "hall": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\"",
+  "plz": "07774",
+  "source": "turnier.de",
+  "street": "Brückenstraße 38"
+ },
+ "45DC6253-4E3B-4B2E-BF95-1DB437FAE066": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Salle)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "46A2907B-F220-4339-B396-F07EDFBAC794": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Liebe-Gymnasium",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Trebnitzer Str. 18"
+ },
+ "46CCAB33-1485-42FD-8248-B67B6E29AD2C": {
+  "checked": "2026-12-20",
+  "city": "Zittau",
+  "hall": "Sporthalle am Ottokarplatz",
+  "plz": "02763",
+  "source": "turnier.de",
+  "street": "An der Sporthalle 4"
+ },
+ "46D607AD-3F3C-4B44-8DA1-27A8A081A03D": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "Stollberg",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "Uhlmannstraße 3"
+ },
+ "489511D7-F5DB-4DC8-B36B-0644E6A727E9": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "49C1F37A-0EEE-4D32-B68B-D43EE0E7304E": {
+  "checked": "2026-12-20",
+  "city": "Suhl",
+  "hall": "SH Paul-Greifzu-Schule",
+  "plz": "98527",
+  "source": "turnier.de",
+  "street": "Otto-Bruchholz-Straße 2"
+ },
+ "4B96C4B7-7987-44DE-9989-9EA9A0F4585C": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Sporthalle Albertus-Magnus-Gymnasium",
+  "plz": "93049",
+  "source": "turnier.de",
+  "street": "Hans-Sachs-Straße"
+ },
+ "4CB71437-E6C7-4407-8F70-FEC5598CD87E": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "4D693092-DADC-4872-B7D8-BCDD8C3D4435": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "4E424782-A20B-4782-82F5-4313FA795C0B": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "Sporthalle HTWK",
+  "plz": "04277",
+  "source": "turnier.de",
+  "street": "Arno-Nitzsche-Straße 29"
+ },
+ "4EE0A17D-6E45-4D99-8C27-D274E60078F1": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Panndorf-Halle",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Neue Straße 23"
+ },
+ "4FC0ED77-04DD-4C5D-8A3C-A37C0531292B": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Grundschule „Jenny-Marx“",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "5. D-RLT SAC RVL U11-U19 (Regionalrangliste)|2027-06-05": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "5. D-RLT SAC RVL U11-U19 (Regionalrangliste)|2027-06-19": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "51095976-8E6D-44F0-B6DC-BCFCA18D7498": {
+  "checked": "2026-12-20",
+  "city": "Themar",
+  "hall": "Halle an der Stadtmauer",
+  "plz": "98660",
+  "source": "turnier.de",
+  "street": "Mauerstr. 1a"
+ },
+ "51538F77-1F31-4567-821B-83BF3590DC05": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SG Gittersee",
+  "plz": "01069",
+  "source": "turnier.de",
+  "street": "46. Oberschule Lukasplatz"
+ },
+ "51F5C5DB-E5FC-44F6-AD70-11E4FF6A29FA": {
+  "checked": "2026-12-20",
+  "city": "Merseburg",
+  "hall": "Sporthalle Albrecht-Dürer",
+  "plz": "06217",
+  "source": "turnier.de",
+  "street": "Albrecht-Dürer-Straße 5"
+ },
+ "535EB1CB-16C2-41B8-BBC4-364C001D72B1": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger-Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "55547DA7-2DBC-4F93-B02C-2B6720CF400C": {
+  "checked": "2026-12-20",
+  "city": "Merseburg",
+  "hall": "Albrecht-Dürer-Halle",
+  "plz": "06217",
+  "source": "turnier.de",
+  "street": "Albrecht-Dürer-Straße 2"
+ },
+ "564C766E-64B3-45E9-B2C6-89D7544E4C98": {
+  "checked": "2026-12-20",
+  "city": "Suhl",
+  "hall": "SH Paul-Greifzu-Schule",
+  "plz": "98527",
+  "source": "turnier.de",
+  "street": "Otto-Bruchholz-Straße 2"
+ },
+ "567996EC-4AA4-41EF-8356-8538272DDAA3": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "",
+  "plz": "93049",
+  "source": "pdf",
+  "street": "Clermont-Ferrand-Allee 23"
+ },
+ "56EADFDF-13F3-40C6-88DB-0D2857E476D8": {
+  "checked": "2026-12-20",
+  "city": "Mühlhausen",
+  "hall": "Georgii-Sporthalle",
+  "plz": "99974",
+  "source": "turnier.de",
+  "street": "Sondershäuser Str. 24A"
+ },
+ "577406B7-AE4F-4204-9ECE-E5CB1F4481E2": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph.Gymnasium \"Thomas Müntzer\"",
+  "plz": "06114",
+  "source": "turnier.de",
+  "street": "Friedenstraße 31a"
+ },
+ "57B59076-A07A-4E2F-B9E5-F1F39B3046F0": {
+  "checked": "2026-12-20",
+  "city": "Spardorf (07-0347)",
+  "hall": "Sporthalle Emil-von-Behring Gymnasium",
+  "plz": "91080",
+  "source": "turnier.de",
+  "street": "Steinbruchstraße 8"
+ },
+ "57DEBBC0-06F7-41DF-84D3-EACE0D90FCDB": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "Sporthalle der 117.GS",
+  "plz": "01069",
+  "source": "turnier.de",
+  "street": "Hochschulstr. 35"
+ },
+ "58027E22-60F2-4D79-8D54-99D8C3FF8966": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "TSV Großschönau",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Friedrich-Ludwig-Jahn-Sportstätte Hauptstraße 57a"
+ },
+ "5826C228-5D77-49F7-B056-58B17DDC0A0D": {
+  "checked": "2026-12-20",
+  "city": ".",
+  "hall": ".",
+  "plz": ".",
+  "source": "turnier.de",
+  "street": "."
+ },
+ "58FF29F9-A0DC-493E-A4D7-3BD0221FA272": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SG Gittersee",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "Sporthalle des Gymnasium Dresden-Cotta Tonbergstraße 4a"
+ },
+ "5A3CC3F0-534E-45BF-A242-8C39E2A4AA50": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "5B566C70-3949-4BEC-AF13-347327C76233": {
+  "checked": "2026-12-20",
+  "city": "Neusäß",
+  "hall": "Eichenwaldhalle",
+  "plz": "86356",
+  "source": "turnier.de",
+  "street": ""
+ },
+ "5C072F74-30C7-45F5-A08C-2AF01ACCD815": {
+  "checked": "2026-12-20",
+  "city": "Limbach-Oberfrohna",
+  "hall": "Großsporthalle",
+  "plz": "09212",
+  "source": "turnier.de",
+  "street": "Anna-Esche-Gäßchen 1"
+ },
+ "5D59C0D6-60D0-46E3-B791-EC85E8D2AA4D": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "TSV Dresden",
+  "plz": "01069",
+  "source": "turnier.de",
+  "street": "SH 117. Grundschule"
+ },
+ "5DA88A09-7C1A-40F7-83D9-A45C2FB61980": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Ostvorstädtische Turnhalle",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Bauvereinsstraße 49"
+ },
+ "5E0280A7-9638-4CA4-B45A-E7F7691D8A52": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Städtische Sporthalle Nord",
+  "plz": "93057",
+  "source": "turnier.de",
+  "street": "Isarstr. 24"
+ },
+ "5E21AEEE-1CA9-44C4-89D1-306B9A69042F": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "5F08BBBF-DE45-434F-A251-8C1EFC49BFBE": {
+  "checked": "2026-12-20",
+  "city": "Themar",
+  "hall": "Halle an der Stadtmauer",
+  "plz": "98660",
+  "source": "turnier.de",
+  "street": "Mauerstr. 1a"
+ },
+ "6. A-RLT U15/U19|2027-09-11": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "6. D-RLT SAC RVL U9-U17 (Regionalrangliste)|2027-06-26": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "6. D-RLT SAC RVL U9-U17 (Regionalrangliste)|2027-07-03": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "606FBB50-171F-4BE4-8D53-1DF785E8E19D": {
+  "checked": "2026-12-20",
+  "city": "Dornburg-Camburg",
+  "hall": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\"",
+  "plz": "07774",
+  "source": "turnier.de",
+  "street": "Brückenstraße 38"
+ },
+ "612F3A18-682C-4051-B704-8042328F8EDE": {
+  "checked": "2026-12-20",
+  "city": "Langenfeld",
+  "hall": "Sporthalle am KAG",
+  "plz": "40764",
+  "source": "turnier.de",
+  "street": "Lindberghstraße"
+ },
+ "61E70C97-A552-4531-844D-6FE4078D0D80": {
+  "checked": "2026-12-20",
+  "city": "Großenhain",
+  "hall": "SV Turbine Großenhain",
+  "plz": "01558",
+  "source": "turnier.de",
+  "street": "Sporthalle Am Schacht Am Schacht 4"
+ },
+ "61F9D963-0494-4062-8C90-62A3EB5AFE2B": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "LSV Südwest Leipzig",
+  "plz": "04229",
+  "source": "turnier.de",
+  "street": "SG am grünen Gleis"
+ },
+ "620B7A27-DF34-4F73-9C0E-F40784A2CD55": {
+  "checked": "2026-12-20",
+  "city": "Wendelstein",
+  "hall": "TSV Kleinschwarzenlohe e.V.",
+  "plz": "90530",
+  "source": "turnier.de",
+  "street": "Hans-Seufert Sporthalle Am Schießhaus 2"
+ },
+ "62435E3B-4F33-4B2D-8209-1E60838257D2": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Ostvorstädtische Turnhalle",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Bauvereinstraße 49"
+ },
+ "63669602-737F-4F54-AD91-2602B1582496": {
+  "checked": "2026-12-20",
+  "city": "Herrenberg",
+  "hall": "Sporthalle Längenholz",
+  "plz": "71083",
+  "source": "turnier.de",
+  "street": "Marienstr. beim Hallenbad"
+ },
+ "64120B37-A886-4B71-B4E6-FA2222F9CEF0": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "Sporthalle Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11"
+ },
+ "6476F1DB-C969-4CCB-8E9A-AC6D77B82C9F": {
+  "checked": "2026-12-20",
+  "city": "Markkleeberg",
+  "hall": "Neuseenlandhalle",
+  "plz": "04416",
+  "source": "turnier.de",
+  "street": "Städtelner Str. 13"
+ },
+ "6499D262-94B0-4D2E-950F-A626A1B15EAF": {
+  "checked": "2026-12-20",
+  "city": "Pfaffenhofen",
+  "hall": "Grundschule Niederscheyern",
+  "plz": "85276",
+  "source": "turnier.de",
+  "street": "Schrobenhausener Str. 24"
+ },
+ "64FA4E59-F331-452D-ABB9-F895DCF5E96B": {
+  "checked": "2026-12-20",
+  "city": "Weißwasser",
+  "hall": "SV Grün-Weiß Weißwasser",
+  "plz": "02943",
+  "source": "turnier.de",
+  "street": "TH Bruno-Bürgel-Mittelschule Lutherstraße 22"
+ },
+ "65B34236-E713-4965-9515-1B7C5308367B": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1.BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Sporthalle BSZ Christoph Lüders Sattigstraße 10"
+ },
+ "65D203A4-864F-4B2C-B5F8-84139F5F14D3": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Sporthalle Nord",
+  "plz": "93057",
+  "source": "turnier.de",
+  "street": "Isarstr.24"
+ },
+ "664C72DA-F9CE-4DA1-BD9C-8D9E97C8C84B": {
+  "checked": "2026-12-20",
+  "city": "Olching",
+  "hall": "Mehrzweckhalle Schwaigfeld",
+  "plz": "82140",
+  "source": "turnier.de",
+  "street": "Georgenstraße9a"
+ },
+ "66E29381-C55C-49C7-8E3A-734C1918D1F0": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "683E0843-1BDD-40D2-90EF-DE60930A270B": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "Sporthalle des 117. GS",
+  "plz": "01069",
+  "source": "turnier.de",
+  "street": "Hochschulstr. 35"
+ },
+ "68535D3D-1FE0-4D25-8A30-00B74E0CB564": {
+  "checked": "2026-12-20",
+  "city": "Trostberg",
+  "hall": "Landkreishalle Trostberg",
+  "plz": "83308",
+  "source": "turnier.de",
+  "street": "Stefan Günther Weg 6"
+ },
+ "69A86E45-34E0-4A03-9990-1B07F74B306E": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "Verein",
+  "plz": "01217",
+  "source": "turnier.de",
+  "street": "Sporthalle Adresse"
+ },
+ "6AC752EF-9C9D-48AC-88B7-E6DFD87095A1": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "6ACD8264-6DF7-462F-81EE-DF92D3AA5D0E": {
+  "checked": "2026-12-20",
+  "city": "Weißwasser",
+  "hall": "SV Grün-Weiß Weißwasser",
+  "plz": "02943",
+  "source": "turnier.de",
+  "street": "Turnhalle Berufsschulzentrum Friedrich-Fröbel-Str."
+ },
+ "6B715D69-C9D3-467E-9FC6-31B3E76A8381": {
+  "checked": "2026-12-20",
+  "city": "Barleben OT Ebendorf",
+  "hall": "Johannes-Liebig-Sporthalle",
+  "plz": "39179",
+  "source": "turnier.de",
+  "street": "Barleber Straße 6B"
+ },
+ "6CED45AE-859E-418C-B974-6017081CEF12": {
+  "checked": "2026-12-20",
+  "city": "Röhrsdorf",
+  "hall": "Turnhalle Grundschule",
+  "plz": "09247",
+  "source": "turnier.de",
+  "street": "Beethovenweg 44"
+ },
+ "6E30700D-8694-4ED3-9310-1419B9C82EA4": {
+  "checked": "2026-12-20",
+  "city": "Salzwedel",
+  "hall": "Grundschule \"Jenny-Marx\"",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "6E36E7DA-4A82-4BE1-ABB9-5A946AF28075": {
+  "checked": "2026-12-20",
+  "city": "Meiningen",
+  "hall": "Sporthalle „Am Drachenberg",
+  "plz": "98617",
+  "source": "turnier.de",
+  "street": "Tulpenweg 2"
+ },
+ "6EBC27CF-072E-426D-B670-87ADEED86411": {
+  "checked": "2026-12-20",
+  "city": "Bamberg",
+  "hall": "Georgendammhalle Bamberg",
+  "plz": "96047",
+  "source": "turnier.de",
+  "street": "Georgendamm 2"
+ },
+ "6ECB2462-1868-423C-AFD0-7F849C1C3163": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Sporthalle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "6F111118-6607-479B-A44E-6A9C1A55FE36": {
+  "checked": "2026-12-20",
+  "city": "Hamburg",
+  "hall": "Landesleistungszentrum (LLZ)",
+  "plz": "22049",
+  "source": "turnier.de",
+  "street": "Gravensteiner Weg 27"
+ },
+ "6FAC261F-6C32-42D9-BDB2-E250BF33C3DD": {
+  "checked": "2026-12-20",
+  "city": "Markranstädt",
+  "hall": "Sportcenter Markranstdt",
+  "plz": "04420",
+  "source": "turnier.de",
+  "street": "Leipziger Straße 47"
+ },
+ "71037C1E-2251-470A-86B2-96C7E70F8F12": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "716E8A9C-8CD2-467E-832B-4BEC2B96A34A": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger-Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "71934B91-141A-49D3-804E-2346A1CBC271": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SV Motor Mickten-Dresden",
+  "plz": "01127",
+  "source": "turnier.de",
+  "street": "Sporthalle des Gymnasium Dresden-Pieschen Erfurter Straße 17"
+ },
+ "72890E00-9A08-4852-AAFA-D373D022616B": {
+  "checked": "2026-12-20",
+  "city": "München",
+  "hall": "ESV München-Ost",
+  "plz": "81673",
+  "source": "turnier.de",
+  "street": "Hermann-Weinhauser-Str. 7"
+ },
+ "73606A24-2A30-4DC1-B113-7162A66C090E": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Salle)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "7405984A-F37D-427E-A8EC-B146FE02DD1A": {
+  "checked": "2026-12-20",
+  "city": "Borna",
+  "hall": "SV Medizin Borna e.V.",
+  "plz": "04552",
+  "source": "turnier.de",
+  "street": "Glück-Auf-Sporthalle"
+ },
+ "760FBF7A-F841-4955-A736-446FD5B16BCF": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "MSV Bautzen 04",
+  "plz": "02625",
+  "source": "turnier.de",
+  "street": "Sorbisches Schul- und Begegnungszentrum Friedrich-List-Str.8"
+ },
+ "76478A66-92C0-4282-B0A9-240483682EFE": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Saale)",
+  "hall": "Saale-Bode Sporthalle",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schloßstraße 2"
+ },
+ "768F84A7-6663-4CF6-893B-A10CCA12F33C": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Sporthalle „Am Stollen",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Stollen 2"
+ },
+ "77059210-6D6B-43C4-A5D0-4757703C354C": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "TSV Dresden",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "Sporthalle Gymnasium Cotta Tonbergstraße 4a"
+ },
+ "7717E172-4654-4932-8CAE-1B6DEAED5437": {
+  "checked": "2026-12-20",
+  "city": "Freiberg",
+  "hall": "ATSV Freiberg",
+  "plz": "09599",
+  "source": "turnier.de",
+  "street": "Heubnerhalle"
+ },
+ "77CFDE6F-BF0D-4A89-B8BE-7ED5918430F3": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "7806701C-1E05-401C-9BE8-70641121ACAC": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "7830E938-340A-4FD1-B172-51F8E9B7DEB0": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "7905DBBF-CB64-4931-9CC7-84ED0F7E2200": {
+  "checked": "2026-12-20",
+  "city": "Regen",
+  "hall": "Dreifachturnhalle",
+  "plz": "94209",
+  "source": "turnier.de",
+  "street": "Böhmerwaldstraße 11"
+ },
+ "798ABFB2-BE82-421A-8F15-E607554C57BC": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "Turnhalle Carl von Bach Gymnasium Stollberg",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "Uhlmannstarße 4"
+ },
+ "79C9FB94-7319-473E-98E8-EDD277C4DC67": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "Sporthalle Baumansstraße",
+  "plz": "04229",
+  "source": "turnier.de",
+  "street": "Baumannstarße 13"
+ },
+ "7A149022-141C-47F7-AB5B-A157802B9690": {
+  "checked": "2026-12-20",
+  "city": "Neustadt/Orla",
+  "hall": "Sport- und Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "7BA582DD-9B3D-457F-B74B-E34C100E1546": {
+  "checked": "2026-12-20",
+  "city": "Neustadt/Orla",
+  "hall": "Sport- und Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "7BB6C114-93EF-4970-8AC0-F162203BA3CA": {
+  "checked": "2026-12-20",
+  "city": "Neustadt an der Orla",
+  "hall": "Sport- und Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "7D9978B6-3372-4830-AF64-B6EA38A69A79": {
+  "checked": "2026-12-20",
+  "city": "Bonn",
+  "hall": "Erwin-Kranz-Halle",
+  "plz": "53225",
+  "source": "turnier.de",
+  "street": "Limpericher Strasse 141"
+ },
+ "7E26F777-E2A7-4BC8-AF9D-32E34CA76A5A": {
+  "checked": "2026-12-20",
+  "city": "Niederwürschnitz",
+  "hall": "Sporthalle",
+  "plz": "09399",
+  "source": "turnier.de",
+  "street": "Schulweg 2"
+ },
+ "7E2D2963-6F10-4813-ABB9-8FE00FD09104": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "8. A-RLT U11/U13|2027-10-30": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "80EF6A3F-AA8E-4051-9728-AC4004E47D95": {
+  "checked": "2026-12-20",
+  "city": "Erdweg",
+  "hall": "Schulsporthalle Erdweg",
+  "plz": "85253",
+  "source": "turnier.de",
+  "street": "Pater-Cherubin-Str. 5"
+ },
+ "813552EE-6031-4B42-B94A-6A22561789E2": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "Sporthalle Bertold-Brecht-Gymnasium Dresden",
+  "plz": "01307",
+  "source": "turnier.de",
+  "street": "Thomaestraße 1"
+ },
+ "81C27B25-31C7-462F-AB13-90890AB8D364": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "MSV Bautzen 04",
+  "plz": "02625",
+  "source": "turnier.de",
+  "street": "Sorbisches Schul- und Begegnungszentrum Friedrich-List-Str.8"
+ },
+ "81FA95EF-59C8-432A-A02C-C456806115EF": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Sporthalle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "826C1395-2459-4A76-8837-DE6788B0F8B7": {
+  "checked": "2026-12-20",
+  "city": "Waghäusel-Kirrlach",
+  "hall": "Rheintalhalle",
+  "plz": "68753",
+  "source": "turnier.de",
+  "street": "Rheinstraße 26"
+ },
+ "833D859A-4C01-4D7F-9E15-9A4A5D135EBB": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph. KGS \"Wilhelm von Humboldt\"",
+  "plz": "06122",
+  "source": "turnier.de",
+  "street": "Saddornweg 16"
+ },
+ "836C93F3-7635-420B-B314-DEDB60884AB2": {
+  "checked": "2026-12-20",
+  "city": "Augsburg",
+  "hall": "Erhard-Wunderlich-Sporthalle",
+  "plz": "86159",
+  "source": "turnier.de",
+  "street": "Ulrich-Hofmaier-Str. 30"
+ },
+ "861A54C7-681E-4F23-9067-E9A433A93ABF": {
+  "checked": "2026-12-20",
+  "city": "Suhl",
+  "hall": "Sporthalle Paul Greifzu",
+  "plz": "98527",
+  "source": "turnier.de",
+  "street": "Otto-Bruchholz-Straße 2"
+ },
+ "878F93AF-EDE4-4312-9715-C896C4EFC230": {
+  "checked": "2026-12-20",
+  "city": "Neustadt/ Orla",
+  "hall": "Sport- u. Festhalle Neustadt",
+  "plz": "070806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "87B58D0F-5BB0-494F-A3ED-49A5CDC51DD8": {
+  "checked": "2026-12-20",
+  "city": "Borna",
+  "hall": "SV Medizin Borna e.V.",
+  "plz": "04552",
+  "source": "turnier.de",
+  "street": "Glück-Auf-Sporthalle"
+ },
+ "881AA63E-1D58-4906-A6EC-F205740BAC7D": {
+  "checked": "2026-12-20",
+  "city": "Neustadt an der Orla",
+  "hall": "Sport- u. Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "89ACF9EE-F506-4810-9338-AA145A9AD32F": {
+  "checked": "2026-12-20",
+  "city": "Halle (Saale)",
+  "hall": "Sph. Gymnasium Thomas Münzer",
+  "plz": "06114",
+  "source": "turnier.de",
+  "street": "Friedenstraße 31a"
+ },
+ "89D02A6C-9703-4274-BCE8-AEE373C6151B": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "Sporthalle",
+  "plz": "09366",
+  "source": "turnier.de",
+  "street": "Uhlmannstraße 1-3"
+ },
+ "8A74B2A2-1C39-43FE-9C62-C8BF99BF67FC": {
+  "checked": "2026-12-20",
+  "city": "Roding",
+  "hall": "Dreifachturnhalle Rodinig",
+  "plz": "93426",
+  "source": "turnier.de",
+  "street": "Adolf-Kolping-Straße 16"
+ },
+ "8B6C1DF5-4A79-45B0-9FA4-6C007B3E5A32": {
+  "checked": "2026-12-20",
+  "city": "Sachsen",
+  "hall": "Verein",
+  "plz": "01096",
+  "source": "turnier.de",
+  "street": "Sporthalle Adresse"
+ },
+ "8C3A7CA0-71A3-45C7-94E7-280AE031A5DF": {
+  "checked": "2026-12-20",
+  "city": "Hauzenberg",
+  "hall": "Dreifachturnhalle Hauzenberg",
+  "plz": "94051",
+  "source": "turnier.de",
+  "street": "Eckmühlstraße 30"
+ },
+ "8D912DAE-040A-4FDF-8CB7-B38D4038AC63": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle GS \"Jenny-Marx\"",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "8DCCD6E0-D736-4E7D-B229-D3C3117B8E0A": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "BV 57 Niedersedlitz",
+  "plz": "01127",
+  "source": "turnier.de",
+  "street": "Sporthalle des Gymnasium Dresden-Pieschen Erfurter Straße 17"
+ },
+ "8FA272FE-82D9-4178-ACCF-41D6DEF68015": {
+  "checked": "2026-12-20",
+  "city": "Großenhain",
+  "hall": "SV Turbine Großenhain",
+  "plz": "01558",
+  "source": "turnier.de",
+  "street": "Sporthalle Am Schacht Am Schacht 4"
+ },
+ "918F18F0-14AC-4F1D-89C9-49DE1F6BCACF": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "91BBC877-6457-4162-88D2-1D5A85B05E7E": {
+  "checked": "2026-12-20",
+  "city": "Hamburg",
+  "hall": "Landesleistungszentrum HBV",
+  "plz": "22049",
+  "source": "turnier.de",
+  "street": "Gravensteiner Weg24"
+ },
+ "921EEB73-F07A-4220-BAC0-BE369EAF821B": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "TSV Dresden",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "SH 117. Grundschule"
+ },
+ "92ED62F7-21AB-4F8A-8CBA-6E0DB1DD6E73": {
+  "checked": "2026-12-20",
+  "city": "Leipzig",
+  "hall": "",
+  "plz": "04229",
+  "source": "turnier.de",
+  "street": "Baumannstraße 13"
+ },
+ "9381FD8D-5AA8-4BC2-90F8-074223D62ED3": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Salle)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "97EC17B5-9E64-4D84-9485-1CCDDEF85692": {
+  "checked": "2026-12-20",
+  "city": "Zittau",
+  "hall": "Sporthalle am Ottokarplatz",
+  "plz": "02763",
+  "source": "turnier.de",
+  "street": "Am Ottokarplatz 4"
+ },
+ "9B823E3C-58CC-446F-8832-8C88861064EC": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "MSV Bautzen 04",
+  "plz": "02625",
+  "source": "turnier.de",
+  "street": "Sorbisches Schul-und Begegungszentrum Friedrich-List-Str.8"
+ },
+ "9D2345AA-06D0-42C7-9483-9710F795BB7C": {
+  "checked": "2026-12-20",
+  "city": "Borna",
+  "hall": "SV Medizin Borna e.V.",
+  "plz": "04552",
+  "source": "turnier.de",
+  "street": "Glück-Auf-Sporthalle"
+ },
+ "9E353582-902A-40AA-B461-F8063F8BAFE0": {
+  "checked": "2026-12-20",
+  "city": "Hofheim am Taunus",
+  "hall": "Brühlwiesenhalle",
+  "plz": "65719",
+  "source": "turnier.de",
+  "street": "Rudolf-Mohr-Straße 4"
+ },
+ "9EFB49E0-8144-4B6B-8B9C-C50C46869816": {
+  "checked": "2026-12-20",
+  "city": "Merseburg",
+  "hall": "Sph. Albrecht Dürer",
+  "plz": "06217",
+  "source": "turnier.de",
+  "street": "Albrecht-Dürer-Straße 2"
+ },
+ "9F08F6F8-1B07-442A-9B94-C1093093C306": {
+  "checked": "2026-12-20",
+  "city": "Lauf",
+  "hall": "Bitterbachhalle Lauf",
+  "plz": "91217",
+  "source": "turnier.de",
+  "street": "Daschstr. 1"
+ },
+ "A-RLT O19 (1. DBV-Ranglistenturnier 2027)|2027-03-12": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "A-RLT O19 (2. DBV-RAnglistenturnier 2027)|2027-05-21": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "A-RLT U13/U15 (24. Int. Hexen-Cup)|2027-06-26": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "A03ADD51-7B82-4A96-864A-9D5EAD4DEBCA": {
+  "checked": "2026-12-20",
+  "city": "Königsburnn",
+  "hall": "Sporthalle Gymnasium Königsbrunn",
+  "plz": "86343",
+  "source": "turnier.de",
+  "street": "Alter Postweg 3"
+ },
+ "A08ACEB6-2B1E-4398-A521-9DA3344D0EA3": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Sporthalle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "A0A3844C-5FDA-4E4A-BE26-AC3554959EFD": {
+  "checked": "2026-12-20",
+  "city": "Quedlinburg",
+  "hall": "Bodelandhalle",
+  "plz": "06484",
+  "source": "turnier.de",
+  "street": "Rambergweg 7"
+ },
+ "A0F084CE-5DB3-4D9F-8384-B7227D8E2BFB": {
+  "checked": "2026-12-20",
+  "city": "Freiberg",
+  "hall": "ATSV Freiberg",
+  "plz": "09599",
+  "source": "turnier.de",
+  "street": "Heubnerhalle"
+ },
+ "A2077EF3-C83B-4A39-AA59-6120B4B551C2": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "A2893246-1073-44AD-8122-19AA9DCAB7D6": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger-Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "A2C50C31-962C-4B05-AD42-064C2F85B5DA": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "Sporthalle Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11"
+ },
+ "A3426E7E-D7B8-4BE1-95EA-37BBB906DB6C": {
+  "checked": "2026-12-20",
+  "city": "Pfaffenhofen",
+  "hall": "Grundschule Niederscheyern",
+  "plz": "85276",
+  "source": "turnier.de",
+  "street": "Schrobenhausener Str. 24"
+ },
+ "A3824836-CB50-4160-BF2C-FDCE297D744A": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "A55889F2-2562-420F-81D7-426C08394B0A": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Grundschule „Jenny-Marx“",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "A60E26DD-CD0D-4D2B-89B3-E06367AAA1B1": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "SH Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11a"
+ },
+ "A63AF87F-162C-4D5A-907E-7C2EBFF3250E": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "A6595A5A-EF83-4873-B104-D1119B613D96": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Saale)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "A69BF7D9-A0B1-47A8-9117-E4FD43BF251F": {
+  "checked": "2026-12-20",
+  "city": "Merseburg",
+  "hall": "Rischmühlen - Halle",
+  "plz": "06217",
+  "source": "turnier.de",
+  "street": "Rischmühle 3"
+ },
+ "A7FD6BBD-D650-4674-ACA1-D7F30E2053B5": {
+  "checked": "2026-12-20",
+  "city": "Lauf",
+  "hall": "Bitterbachhalle",
+  "plz": "91207",
+  "source": "turnier.de",
+  "street": "Daschstraße 1"
+ },
+ "A897C496-2C14-4051-8097-04A19092EFA4": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "TSV Dresden",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "Sporthalle Gymnasium Dresden Cotta Tonbergstraße 4a"
+ },
+ "A8EC5F41-9548-4945-9F0A-8B82E454DD43": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "A9538F65-AA26-46B9-BD77-389A6C82EF9A": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "MSV Bautzen 04",
+  "plz": "02625",
+  "source": "turnier.de",
+  "street": "Sorbisches Schul- und Begegnungszentrum Friedrich-List-Straße 8"
+ },
+ "AA237B5E-7943-4BDD-9E2C-D63937097AEE": {
+  "checked": "2026-12-20",
+  "city": "Augsburg",
+  "hall": "Erhard-Wunderlich-Sporthalle",
+  "plz": "86159",
+  "source": "turnier.de",
+  "street": "Ulrich-Hofmaier-Str. 30"
+ },
+ "AC2B88E0-E5D5-4081-85C1-8099AA24B820": {
+  "checked": "2026-12-20",
+  "city": "Borna",
+  "hall": "BV Zwenkau 64 e.V.",
+  "plz": "04552",
+  "source": "turnier.de",
+  "street": "Glück-Auf-Sporthalle Gerhart-Hauptmann-Straße 1A"
+ },
+ "AC326EEB-A615-4E9B-8C77-72C0BD9E284A": {
+  "checked": "2026-12-20",
+  "city": "Neustadt/Orla",
+  "hall": "Sport- und Festhalle",
+  "plz": "07806",
+  "source": "turnier.de",
+  "street": "Pößnecker Straße 5"
+ },
+ "ACBA7E1B-C311-4168-9A27-91B2CECEFF34": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "B03C6831-E0DF-4FB8-A14B-CEEAD6ED5204": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "B0D43CDC-019F-4704-ABF9-8CC1D2242477": {
+  "checked": "2026-12-20",
+  "city": "Marktheidenfeld",
+  "hall": "Wilhelm-Renkhoff-Halle",
+  "plz": "97828",
+  "source": "pdf",
+  "street": "Am Sportzentrum 5"
+ },
+ "B1A386C5-0823-478C-BE90-22C93037CBBD": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Grundschule „Jenny-Marx“",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "B2AE9EC8-5E5A-4808-8593-B8E711C4D8B7": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1. BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Sporthalle BSZ Christoph Lüders"
+ },
+ "B4C8CF3A-340D-4A6B-A513-F0552C515015": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "Sporthalle Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11"
+ },
+ "B54A0EC3-1EF0-4DF0-8A18-F03C97378210": {
+  "checked": "2026-12-20",
+  "city": "Nienburg (Salle)",
+  "hall": "Sporthalle Nienburg",
+  "plz": "06429",
+  "source": "turnier.de",
+  "street": "Schlossstraße 2"
+ },
+ "B6FCFD2B-3CD0-4251-BEDB-C12DE8EE28DC": {
+  "checked": "2026-12-20",
+  "city": "Trostberg",
+  "hall": "Landkreishalle Trostberg",
+  "plz": "83308",
+  "source": "turnier.de",
+  "street": "Stefan-Günther-Weg 6"
+ },
+ "B836CA54-3928-4439-B01B-F26DD73E0520": {
+  "checked": "2026-12-20",
+  "city": "Halle(Saale)",
+  "hall": "Sph. Gymnasium \"Thomas Müntzer\"",
+  "plz": "06114",
+  "source": "turnier.de",
+  "street": "Friedenstraße 31a"
+ },
+ "B954553A-3C54-42BD-83A9-17542D3E2C4A": {
+  "checked": "2026-12-20",
+  "city": "Eggenstein",
+  "hall": "Sportzentrum Eggenstein",
+  "plz": "76344",
+  "source": "turnier.de",
+  "street": "Buchheimer Weg 8"
+ },
+ "BA3AC429-2B39-4F9C-AD0A-83CFEA84264B": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1. BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Sporthalle BSZ Christoph Lüders"
+ },
+ "BBF13360-B249-4427-BE13-20F97439DB04": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "TSV Großschönau",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a"
+ },
+ "BCAFFAA2-79FC-45A5-9F69-3A21301DDE17": {
+  "checked": "2026-12-20",
+  "city": "Marktheidenfeld",
+  "hall": "Hans-Wilhelm-Renkhoff-Halle",
+  "plz": "97828",
+  "source": "turnier.de",
+  "street": "Am Sportzentrum 5 [07-0117]"
+ },
+ "BD35AE45-FB06-4729-B0B7-ABEAD645339B": {
+  "checked": "2026-12-20",
+  "city": "Waghäusel-Kirrlach",
+  "hall": "Rheintalhalle",
+  "plz": "68753",
+  "source": "turnier.de",
+  "street": "Rheinstraße 26"
+ },
+ "BF31B1CA-FBCC-4631-B911-5E66B89B2904": {
+  "checked": "2026-12-20",
+  "city": "Aichach",
+  "hall": "Grundschulhalle Aichach Nord",
+  "plz": "86551",
+  "source": "turnier.de",
+  "street": "Mozartstraße 1"
+ },
+ "Bezirksmeisterschaften BAY Mittelfranken U9-U19|2027-04-24": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Bezirksmeisterschaften BAY Niederbayern/Oberpfalz U9-U19|2027-04-24": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Bezirksmeisterschaften BAY Oberfranken U9-U19|2027-05-01": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Bezirksmeisterschaften BAY Schwaben U9-U19|2027-05-01": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Bezirksmeisterschaften BAY Unterfranken U9-U19|2027-05-01": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "C-RLT SAH U13/U15|2027-03-06": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "C0C56D02-75DD-45FD-88F4-B10B0B85B6D6": {
+  "checked": "2026-12-20",
+  "city": "Jena",
+  "hall": "Turnhalle Sportgymnasium",
+  "plz": "07749",
+  "source": "turnier.de",
+  "street": "Wöllnitzer Straße 40"
+ },
+ "C0EDB92D-329E-4C5B-951A-D2488B797C67": {
+  "checked": "2026-12-20",
+  "city": "Roding",
+  "hall": "Dreifachturnhalle Roding",
+  "plz": "93426",
+  "source": "turnier.de",
+  "street": "Adolf-Kolping-Straße 16"
+ },
+ "C123CA11-D192-40C4-8436-45DEFCC78D00": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "BV 57 Niedersedlitz",
+  "plz": "01217",
+  "source": "turnier.de",
+  "street": "Sporthalle des Vitzthum Gymnasium Dresden Paradiesstraße 35"
+ },
+ "C287E15A-E5F2-499F-90A4-69B9E4B35DE1": {
+  "checked": "2026-12-20",
+  "city": "Mülheim an der Ruhr",
+  "hall": "Westenergie Sporthalle",
+  "plz": "45470",
+  "source": "turnier.de",
+  "street": "An den Sportstätten 6"
+ },
+ "C46CDA67-B0B0-4D4A-BF8B-8D5D80C78104": {
+  "checked": "2026-12-20",
+  "city": "Gütersloh",
+  "hall": "Sporthalle Alte Ziegelei",
+  "plz": "33335",
+  "source": "turnier.de",
+  "street": "Friedrichsdorfer Str. 231"
+ },
+ "C58CBB1B-E39D-4304-8AD7-8021FC9D2478": {
+  "checked": "2026-12-20",
+  "city": "Annaberg",
+  "hall": "Sportpark Grenzenlos",
+  "plz": "",
+  "source": "turnier.de",
+  "street": "Barbara-Uthmann-Ring 156B"
+ },
+ "C5995634-F860-4148-926C-C5480ACAC6C9": {
+  "checked": "2026-12-20",
+  "city": "Markkleeberg",
+  "hall": "Neuseenlandhalle Markkleeberg",
+  "plz": "04416",
+  "source": "turnier.de",
+  "street": "Städtelner Straße 13"
+ },
+ "C5DF1651-41DB-4A49-BF82-DE9DC1ACB9ED": {
+  "checked": "2026-12-20",
+  "city": "Frankenblick",
+  "hall": "Mengersgereuth-Hämm-Arena",
+  "plz": "96528",
+  "source": "turnier.de",
+  "street": "Quieraustrasse 7"
+ },
+ "C79FCC72-3499-4FB7-8437-57F99293D89F": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Sporthalle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "C9368CF8-3464-4789-8596-44527B4ECE8F": {
+  "checked": "2026-12-20",
+  "city": "Meuselwitz",
+  "hall": "Schnaudertalhalle",
+  "plz": "04610",
+  "source": "turnier.de",
+  "street": "Zeitzer Str.45"
+ },
+ "C97BE7E3-F8A2-425F-938A-698EE0BE1BBB": {
+  "checked": "2026-12-20",
+  "city": "Erfurt",
+  "hall": "Evangelische Gemeinschaftsschule Erfurt",
+  "plz": "99085",
+  "source": "turnier.de",
+  "street": "Eugen-Richter-Straße 22"
+ },
+ "CA3E218D-B4A8-4383-859E-E07A04CDB3EF": {
+  "checked": "2026-12-20",
+  "city": "Bonn",
+  "hall": "Erwin-Kranz-Halle",
+  "plz": "53225",
+  "source": "turnier.de",
+  "street": "Limpericher Straße 141"
+ },
+ "CAA8DC50-6ED9-4C1C-B5E3-AE76812609CC": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Gesamtschule     \"G.-E. Lessing\"",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Lindenallee 29"
+ },
+ "CBEB5969-69F7-4B61-BE33-574762987AAB": {
+  "checked": "2026-12-20",
+  "city": "Weißwassere",
+  "hall": "SV Grün-Weiß Weißwasser",
+  "plz": "02943",
+  "source": "turnier.de",
+  "street": "TH Berrufsschulzentrum"
+ },
+ "CC6868B3-DF44-4D5B-9C6D-D878EE0C6965": {
+  "checked": "2026-12-20",
+  "city": "Hövelhof",
+  "hall": "Dreifachsporthalle am Hallenbad",
+  "plz": "33161",
+  "source": "turnier.de",
+  "street": "Am Hallenbad 6"
+ },
+ "CDD441AC-67A2-4913-ABBE-49726EE41C82": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "",
+  "plz": "01157",
+  "source": "turnier.de",
+  "street": "Raimundstraße 7"
+ },
+ "D-RLT BAY  U11-U19|2026-08-09": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D-RLT SAH Nord U11-U19|2027-04-10": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D-RLT SAH Nord U11-U19|2027-05-29": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D-RLT THÜ THÜ Süd U9-U19 (2)|2027-04-24": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D. D-RLT SAC RV Chemnitz U11/O19|2027-02-28": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D. D-RLT SAC RV Chemnitz U11/U19|2027-04-18": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D. D-RLT SAC RV Chemnitz U13/U17|2027-03-14": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D. D-RLT SAC RV Chemnitz U9/U15|2027-04-11": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "D0060E68-4780-435A-ADF2-3714B5F8B2F8": {
+  "checked": "2026-12-20",
+  "city": "Niederwürschnitz",
+  "hall": "Turnhalle",
+  "plz": "09399",
+  "source": "turnier.de",
+  "street": "Schulweg 2"
+ },
+ "D00E22BF-D1E9-4A64-834E-3B26377F77A9": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "SV Motor Mickten-Dresden",
+  "plz": "01127",
+  "source": "turnier.de",
+  "street": "Sporthalle des Gymnasium Dresden-Pieschen Erfurter Straße 17"
+ },
+ "D30BC769-67BE-4531-9BDB-D12C869D4428": {
+  "checked": "2026-12-20",
+  "city": "Marktheidenfeld",
+  "hall": "Wilheilm-Renkhoff-Halle",
+  "plz": "97828",
+  "source": "turnier.de",
+  "street": "Am Sportzentrum 5"
+ },
+ "D3A2626E-E349-4DCD-A569-1594D2F16D4E": {
+  "checked": "2026-12-20",
+  "city": "Unterschleißheim",
+  "hall": "Halle der Therese-Giehse-Realschule",
+  "plz": "85716",
+  "source": "turnier.de",
+  "street": "Münchener Ring 8"
+ },
+ "D3C51815-AD31-4416-ABD0-BE23830D2544": {
+  "checked": "2026-12-20",
+  "city": "Meerane",
+  "hall": "Karl-Heinz-Freiberger Sporthalle",
+  "plz": "08393",
+  "source": "turnier.de",
+  "street": "Zum Erlengrund 7"
+ },
+ "D572984E-2F12-48DF-A648-ED9E0BB438BE": {
+  "checked": "2026-12-20",
+  "city": "Maintal",
+  "hall": "Maintalhalle",
+  "plz": "63477",
+  "source": "turnier.de",
+  "street": "Berliner Straße"
+ },
+ "D5FDDC8D-088A-461E-806E-8A90669E202F": {
+  "checked": "2026-12-20",
+  "city": "Alzey",
+  "hall": "Rundsporthalle Alzey",
+  "plz": "55232",
+  "source": "turnier.de",
+  "street": "Mehlbergweg 22"
+ },
+ "D77ED94C-4893-4360-BFBF-657CA9AEE7D8": {
+  "checked": "2026-12-20",
+  "city": "Salzwedel",
+  "hall": "Grundschule \"Jenny-Marx\"",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "D77F3A46-CEAA-40D1-9DC8-C1FD653607BF": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Straße 10"
+ },
+ "D7F75E37-920F-4E7E-8F1E-A2FEC9A6FFB9": {
+  "checked": "2026-12-20",
+  "city": "Hoyerswerda",
+  "hall": "Evang. Schule Johanneum",
+  "plz": "02977",
+  "source": "turnier.de",
+  "street": "Fischerstraße 5"
+ },
+ "D88E4537-3DBA-47CC-B655-6A06D019CCF3": {
+  "checked": "2026-12-20",
+  "city": "Allersberg",
+  "hall": "TSV Rothseehalle",
+  "plz": "90584",
+  "source": "turnier.de",
+  "street": "Altenfeldener Str. 16"
+ },
+ "D9B218D4-B349-4D4F-B933-5ABF8FA139BD": {
+  "checked": "2026-12-20",
+  "city": "Bamberg",
+  "hall": "Turnhalle Georgendamm",
+  "plz": "96047",
+  "source": "pdf",
+  "street": "Georgendamm 2a"
+ },
+ "D9BF2C56-D709-477C-90FC-09E28E1C817D": {
+  "checked": "2026-12-20",
+  "city": "Coburg",
+  "hall": "Pestalozzi Turnhalle",
+  "plz": "96450",
+  "source": "turnier.de",
+  "street": "Seidmannsdorfer Straße 72"
+ },
+ "DA9EF29B-12F6-4216-AE09-8238C2971070": {
+  "checked": "2026-12-20",
+  "city": "Bonn",
+  "hall": "Erwin-Kranz-Halle",
+  "plz": "53225",
+  "source": "turnier.de",
+  "street": "Limpericher Strasse 141"
+ },
+ "DC0CBBFD-2D05-4A17-B9BF-0AD1190E11FD": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Sporthalle Nord",
+  "plz": "93057",
+  "source": "turnier.de",
+  "street": "Isarstraße 24"
+ },
+ "DC2ADF62-FD9F-4BC7-8AF5-FBF06DC9A255": {
+  "checked": "2026-12-20",
+  "city": "Dornburg-Camburg",
+  "hall": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\"",
+  "plz": "07774",
+  "source": "turnier.de",
+  "street": "Brückenstraße 38"
+ },
+ "DEA0D472-13CE-4903-A2DF-B84B9856367A": {
+  "checked": "2026-12-20",
+  "city": "Zwenkau",
+  "hall": "BV Zwenkau 64 e.V.",
+  "plz": "04442",
+  "source": "turnier.de",
+  "street": "Stadthalle Zwenkau Heinrich-Mann-Weg 16"
+ },
+ "DEDEE50E-B6E3-4570-A231-1B1800F67F2A": {
+  "checked": "2026-12-20",
+  "city": "Quedlinburg",
+  "hall": "Bodelandhalle",
+  "plz": "06484",
+  "source": "turnier.de",
+  "street": "Rambergweg 7"
+ },
+ "Deutsche Meisterschaften O19 (75. Deutsche Meisterschaften O19 2027)|2027-04-08": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Deutsche Meisterschaften O35ff. (40. Deutsche Meisterschaft O25 - O80 2027)|2027-05-07": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Deutsche Meisterschaften U15/U19 (Deutsche Mannschaftsmeisterschaften U15/U19)|2027-05-01": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "E21E88E3-8236-4683-B36A-9399022D7D50": {
+  "checked": "2026-12-20",
+  "city": "Hermsdorf",
+  "hall": "Werner-Seelenbinder-Halle",
+  "plz": "07629",
+  "source": "turnier.de",
+  "street": "An der Sporthalle"
+ },
+ "E24DC6EE-152A-454D-B00C-E625B751D7D5": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Panndorfhalle, Sportzentrum Hofwiesenpark",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Neue Str. 23"
+ },
+ "E412F69C-C7E5-446E-978C-FF7D007C8793": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "1.BV Görlitz",
+  "plz": "02826",
+  "source": "turnier.de",
+  "street": "Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/16"
+ },
+ "E64C8F8E-E2A3-44CE-83E9-E3165FF90D17": {
+  "checked": "2026-12-20",
+  "city": "Sandau (Elbe)",
+  "hall": "Sporthalle Sandau",
+  "plz": "39524",
+  "source": "turnier.de",
+  "street": "Fehnweg 1"
+ },
+ "E6FC736C-730B-4647-BD8A-90B2D8B08A2F": {
+  "checked": "2026-12-20",
+  "city": "Neusäß",
+  "hall": "Eichenwaldhalle",
+  "plz": "86356",
+  "source": "turnier.de",
+  "street": "Am Eichenwald"
+ },
+ "E72A14D6-B5F3-4A7B-B89F-F855EC460D7F": {
+  "checked": "2026-12-20",
+  "city": "Gera",
+  "hall": "Liebe Gymnasium",
+  "plz": "07545",
+  "source": "turnier.de",
+  "street": "Trebnitzer Str. 18"
+ },
+ "E7B8DBAA-5C5D-4EC5-B332-2131D26116FA": {
+  "checked": "2026-12-20",
+  "city": "Jena",
+  "hall": "Turnhalle Sportgymnasium",
+  "plz": "07749",
+  "source": "turnier.de",
+  "street": "Wöllnitzer Straße 40"
+ },
+ "E8E28674-833A-494F-8615-17F5E1D9DE38": {
+  "checked": "2026-12-20",
+  "city": "Ansbach",
+  "hall": "Fränkische Bezirksmeisterschaften der Aktiven 2026",
+  "plz": "91522",
+  "source": "turnier.de",
+  "street": "Gymnasium Carolinum"
+ },
+ "EA8F0CDD-EAA4-468B-8F58-3A893E047259": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "TSV Großschönau",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Friedrich-Ludwig-Jahn-Sportstätte Hauptstraße 57a"
+ },
+ "EB4D1CAA-1D32-4EC9-91C1-17ED0F754AAA": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "TSV Großschönau",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a"
+ },
+ "ECA5C980-BD76-4814-9824-FB30143AB115": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "TSV Großschönau",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Friedrich-Ludwig-Jahn-Sportstätte Hauptstraße 57a"
+ },
+ "ED1C1201-F3A9-49FF-A81C-F8999E642443": {
+  "checked": "2026-12-20",
+  "city": "Bad Königshofen",
+  "hall": "Dreifachsporthalle Realschule",
+  "plz": "97632",
+  "source": "turnier.de",
+  "street": "Dr.-Ernst-Weber-Straße 28"
+ },
+ "ED935443-FA9A-4EDE-945A-38756A6043CA": {
+  "checked": "2026-12-20",
+  "city": "Landshut",
+  "hall": "Turnhalle des Hans-Carossa-Gymn.",
+  "plz": "84028",
+  "source": "turnier.de",
+  "street": "Loretoweg"
+ },
+ "EE78DE4C-D845-46F5-8BE2-435F6A0C22ED": {
+  "checked": "2026-12-20",
+  "city": "Marienberg",
+  "hall": "Turn-Vater-Jahn Halle",
+  "plz": "09496",
+  "source": "turnier.de",
+  "street": "Turn-Vater-Jahn-Weg 8"
+ },
+ "EEC0DEF0-9E7A-4149-8AE4-1BC38FC577B6": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "",
+  "plz": "02779",
+  "source": "turnier.de",
+  "street": "Hauptstraße 57a"
+ },
+ "EFA99B52-D5E8-4607-87A6-22FE08BD1AC2": {
+  "checked": "2026-12-20",
+  "city": "Spardorf",
+  "hall": "Schulsporthalle EvBG",
+  "plz": "91080",
+  "source": "turnier.de",
+  "street": "Steinbruchstr. 8"
+ },
+ "EFED2FC8-8060-4FC8-AB30-1475C548EAEA": {
+  "checked": "2026-12-20",
+  "city": "Vilsbiburg",
+  "hall": "Schulturnhalle MMG",
+  "plz": "84137",
+  "source": "turnier.de",
+  "street": "Gobener Straße 4"
+ },
+ "F0F3F8DC-C87A-4F99-A668-AA459A9D0F26": {
+  "checked": "2026-12-20",
+  "city": "Ilmenau",
+  "hall": "Ilm-Sporthalle",
+  "plz": "98693",
+  "source": "turnier.de",
+  "street": "Richard-Bock-Str. 10"
+ },
+ "F1E962C7-DDC6-4B76-914D-9A763E18BCC1": {
+  "checked": "2026-12-20",
+  "city": "Hansestadt Salzwedel",
+  "hall": "Sporthalle Grundschule „Jenny-Marx“",
+  "plz": "29410",
+  "source": "turnier.de",
+  "street": "Südbockhorn 66-68"
+ },
+ "F37F62D4-BA45-4E65-AE8F-C534432E355B": {
+  "checked": "2026-12-20",
+  "city": "Wendelstein (07-0101)",
+  "hall": "Hans-Seufert-Halle",
+  "plz": "90530",
+  "source": "turnier.de",
+  "street": "Am Schießhaus 2"
+ },
+ "F3880956-1110-4144-9CA1-3E8EFD37F9FA": {
+  "checked": "2026-12-20",
+  "city": "Gernrode",
+  "hall": "Turnhalle Gernrode",
+  "plz": "37339",
+  "source": "turnier.de",
+  "street": "Schulstraße 11"
+ },
+ "F541441E-11DD-48E5-9E05-342408C78A18": {
+  "checked": "2026-12-20",
+  "city": "Erding",
+  "hall": "Semptsporthalle",
+  "plz": "85435",
+  "source": "turnier.de",
+  "street": "Pretzener Weg 20"
+ },
+ "F5D02E0F-A03E-43C6-815B-3B0E3F72041A": {
+  "checked": "2026-12-20",
+  "city": "Röhrsdorf",
+  "hall": "Sporthalle Grundschule",
+  "plz": "09247",
+  "source": "turnier.de",
+  "street": "Beethovenweg 44"
+ },
+ "F5D748FC-92A9-469C-87D9-27249823F96F": {
+  "checked": "2026-12-20",
+  "city": "Sohland",
+  "hall": "BV Sohland",
+  "plz": "02689",
+  "source": "turnier.de",
+  "street": "Oberland Sporthalle Gerhart-Hauptmann-Straße 4a"
+ },
+ "F5FCD5D2-4287-4434-880B-67DFD29295E6": {
+  "checked": "2026-12-20",
+  "city": "Weimar",
+  "hall": "Sporthalle Nordstraße",
+  "plz": "99427",
+  "source": "turnier.de",
+  "street": "Nordstraße 11"
+ },
+ "F7CC732F-E92B-450E-B24D-E16B3CD20171": {
+  "checked": "2026-12-20",
+  "city": "Nürnberg (07-0157)",
+  "hall": "Sporthalle beim Hans-Sachs-Gymnasium",
+  "plz": "90409",
+  "source": "turnier.de",
+  "street": "Lindenaststraße 66"
+ },
+ "F8EF17AC-7F1B-4063-A49E-E924D884969A": {
+  "checked": "2026-12-20",
+  "city": "Geretsried",
+  "hall": "Sporthalle Schule 14",
+  "plz": "85238",
+  "source": "turnier.de",
+  "street": "Adalbert-Stifter-Str."
+ },
+ "F93EA62D-0E06-4C76-9B65-AEDE1547A785": {
+  "checked": "2026-12-20",
+  "city": "Königsbrunn",
+  "hall": "Sporthalle Gymnasium Königsbrunn",
+  "plz": "86343",
+  "source": "turnier.de",
+  "street": "Alter Postweg 3"
+ },
+ "FAFFECCA-016B-435C-8256-7770A892F6BE": {
+  "checked": "2026-12-20",
+  "city": "Sohland/Spree",
+  "hall": "BV Sohland",
+  "plz": "02689",
+  "source": "turnier.de",
+  "street": "Oberland Sporthalle Gerhart-Hauptmann-Str. 4a"
+ },
+ "FB48B73D-94E1-46CE-9E1A-3051F78A3FEF": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "FB4A637F-C8F1-441D-A860-71EF4AF342A6": {
+  "checked": "2026-12-20",
+  "city": "Bodenwöhr",
+  "hall": "Hammerseehalle",
+  "plz": "92439",
+  "source": "turnier.de",
+  "street": "Schulstraße 3"
+ },
+ "FE220255-67B9-4EB8-BDA8-1DCC28FDA7FA": {
+  "checked": "2026-12-20",
+  "city": "Syrgenstein (9 Felder)",
+  "hall": "Bachtalhalle",
+  "plz": "89428",
+  "source": "pdf",
+  "street": "Schulstraße 8"
+ },
+ "FF01ED4A-280E-49F5-BE19-A79850EC6C19": {
+  "checked": "2026-12-20",
+  "city": "Regensburg",
+  "hall": "Clermont-Ferrand-Halle",
+  "plz": "93049",
+  "source": "pdf",
+  "street": "Clermont-Ferrand-Allee 23"
+ },
+ "FF2B16A1-3429-4B00-8CD1-38B9C67EA1A8": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier 15. Weimarer Zwiebel Cup THÜ O19|2026-10-03": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier 16. Gothaer Schlossturnier THÜ O19|2026-06-13": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier 25. BADMINTONTAG KINDER- & JUGENDTURNIER Nord U9-U17|2026-03-28": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier 5. AirBadmintonturnier Obernzell Niederbayern-Oberpfalz U19/O19|2026-07-04": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier BadIN! Inklusiver Spieltag Bayern O19|2026-06-27": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier Erlanger Stadtmeisterschaft O19|2027-06-05": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier Mühlhäuser Traditionsturnier O19|2026-10-24": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier STADTMEISTERSCHAFT Nord O19|2026-04-25": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Freizeitturnier Turnierwochenende in Halfing Oberbayern U11-O19|2026-04-25": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Landesmeisterschaften BAY U15/U19|2027-01-23": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "Südostdeutsche Meisterschaften U15/U19 (MM U15 und U19)|2027-03-13": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19|2026-11-14": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/1200.pdf": {
+  "checked": "2026-12-20",
+  "city": "Stutensee-Spöck",
+  "hall": "",
+  "plz": "76297",
+  "source": "pdf",
+  "street": "Heinrich-Heine-Straße 1"
+ },
+ "https://turniere.badminton.de/uploads/34115.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/34116.pdf": {
+  "checked": "2026-12-20",
+  "city": "Eggenstein (15 Spielfelder)",
+  "hall": "Sportzentrum Eggenstein",
+  "plz": "76344",
+  "source": "pdf",
+  "street": "Buchheimer Weg 8"
+ },
+ "https://turniere.badminton.de/uploads/34119.pdf": {
+  "checked": "2026-12-20",
+  "city": "Hoyerswerda (9 Spielfelder)",
+  "hall": "Sporthalle Oberschule",
+  "plz": "02977",
+  "source": "pdf",
+  "street": "Claus -von-Stauffenberg-Str. 40a"
+ },
+ "https://turniere.badminton.de/uploads/43208.pdf": {
+  "checked": "2026-12-20",
+  "city": "Kleinblittersdorf (8-9 Spielfelder)",
+  "hall": "Spiel- u. Sporthalle Kleinblitterdorf",
+  "plz": "66271",
+  "source": "pdf",
+  "street": "Wintringer Straße 78"
+ },
+ "https://turniere.badminton.de/uploads/43538.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/43543.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/43681.pdf": {
+  "checked": "2026-12-20",
+  "city": "Augsburg",
+  "hall": "Sporthalle Haunstetten",
+  "plz": "86179",
+  "source": "pdf",
+  "street": "Karl-Rommel-Weg 11"
+ },
+ "https://turniere.badminton.de/uploads/43867.pdf": {
+  "checked": "2026-12-20",
+  "city": "München",
+  "hall": "Halle ESV Neuaubing",
+  "plz": "81249",
+  "source": "pdf",
+  "street": "Papinstraße 22"
+ },
+ "https://turniere.badminton.de/uploads/43877.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44042.pdf": {
+  "checked": "2026-12-20",
+  "city": "Marktheidenfeld",
+  "hall": "Hans-Wilhelm-Renkhoff-Halle",
+  "plz": "97828",
+  "source": "pdf",
+  "street": "Am Sportzentrum 5"
+ },
+ "https://turniere.badminton.de/uploads/44085.pdf": {
+  "checked": "2026-12-20",
+  "city": "Cloppenburg",
+  "hall": "",
+  "plz": "49661",
+  "source": "pdf",
+  "street": "Sporthalle Leharstraße 14"
+ },
+ "https://turniere.badminton.de/uploads/44108.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44236.pdf": {
+  "checked": "2026-12-20",
+  "city": "München (9 Spielfelder)",
+  "hall": "Städtische Berufsschule für Informationstechnik - Sportstätte",
+  "plz": "80992",
+  "source": "pdf",
+  "street": "Riesstraße 34"
+ },
+ "https://turniere.badminton.de/uploads/44245.pdf": {
+  "checked": "2026-12-20",
+  "city": "Penzberg",
+  "hall": "VERANSTALTUNGSORT: Sporthalle an der Birkenstraße",
+  "plz": "82377",
+  "source": "pdf",
+  "street": "Birkenstraße 4"
+ },
+ "https://turniere.badminton.de/uploads/44246.pdf": {
+  "checked": "2026-12-20",
+  "city": "Penzberg",
+  "hall": "VERANSTALTUNGSORT: Sporthalle an der Birkenstraße",
+  "plz": "82377",
+  "source": "pdf",
+  "street": "Birkenstraße 4"
+ },
+ "https://turniere.badminton.de/uploads/44255.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44267.pdf": {
+  "checked": "2026-12-20",
+  "city": "Bad Kissingen",
+  "hall": "Bayernhalle",
+  "plz": "97688",
+  "source": "pdf",
+  "street": "Steinstraße 25"
+ },
+ "https://turniere.badminton.de/uploads/44274.pdf": {
+  "checked": "2026-12-20",
+  "city": "Bächingen",
+  "hall": "Gemeindehalle Bächingen",
+  "plz": "89431",
+  "source": "pdf",
+  "street": "Schulweg 7"
+ },
+ "https://turniere.badminton.de/uploads/44310.pdf": {
+  "checked": "2026-12-20",
+  "city": "Stein",
+  "hall": "Weihersberghalle",
+  "plz": "90547",
+  "source": "pdf",
+  "street": "Faber-Castell Allee 10"
+ },
+ "https://turniere.badminton.de/uploads/44323.pdf": {
+  "checked": "2026-12-20",
+  "city": "Langenfeld",
+  "hall": "Gymnasium",
+  "plz": "40764",
+  "source": "pdf",
+  "street": "Auf dem Sandchen 24"
+ },
+ "https://turniere.badminton.de/uploads/44377.pdf": {
+  "checked": "2026-12-20",
+  "city": "Ingolstadt",
+  "hall": "nöffnung: 08:30 Uhr",
+  "plz": "85051",
+  "source": "pdf",
+  "street": "Lindberghstr. 73"
+ },
+ "https://turniere.badminton.de/uploads/44396.pdf": {
+  "checked": "2026-12-20",
+  "city": "Wendelstein",
+  "hall": "Hans-Seufert Turnhalle",
+  "plz": "90530",
+  "source": "pdf",
+  "street": "Am Schießhaus 2"
+ },
+ "https://turniere.badminton.de/uploads/44427.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44429.pdf": {
+  "checked": "2026-12-20",
+  "city": "Neuried",
+  "hall": "ab 9.00 Uhr (Hallenöffnung ab 8.00 Uhr)",
+  "plz": "82061",
+  "source": "pdf",
+  "street": "TSV Neuried - Am Sportpark 8"
+ },
+ "https://turniere.badminton.de/uploads/44431.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44461.pdf": {
+  "checked": "2026-12-20",
+  "city": "Zirndorf",
+  "hall": "",
+  "plz": "90513",
+  "source": "pdf",
+  "street": "Austragungsort Jahnturnhalle - Jahnstraße 2"
+ },
+ "https://turniere.badminton.de/uploads/44462.pdf": {
+  "checked": "2026-12-20",
+  "city": "Geretsried",
+  "hall": "Zufahrt zur Halle neben Jahnstraße 2",
+  "plz": "82538",
+  "source": "pdf",
+  "street": "Adalbert-Stifter-Straße 14"
+ },
+ "https://turniere.badminton.de/uploads/44464.pdf": {
+  "checked": "2026-12-20",
+  "city": "Bamberg",
+  "hall": "Dreifachsporthalle Georgendamm",
+  "plz": "96047",
+  "source": "pdf",
+  "street": "Georgendamm 2"
+ },
+ "https://turniere.badminton.de/uploads/44509.pdf": {
+  "checked": "2026-12-20",
+  "city": "Aichach",
+  "hall": "Grundschule Aichach Nord",
+  "plz": "86551",
+  "source": "pdf",
+  "street": "Mozartstraße 1"
+ },
+ "https://turniere.badminton.de/uploads/44552.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44554.pdf": {
+  "checked": "2026-12-20",
+  "city": "München",
+  "hall": "",
+  "plz": "80992",
+  "source": "pdf",
+  "street": "Riesstraße 42"
+ },
+ "https://turniere.badminton.de/uploads/44604.pdf": {
+  "checked": "2026-12-20",
+  "city": "Nürnberg",
+  "hall": "",
+  "plz": "90439",
+  "source": "pdf",
+  "street": "Fuggerstraße 11"
+ },
+ "https://turniere.badminton.de/uploads/44611.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44618.pdf": {
+  "checked": "2026-12-20",
+  "city": "Syrgenstein (9 Felder)",
+  "hall": "Bachtalhalle",
+  "plz": "89428",
+  "source": "pdf",
+  "street": "Shculstraße 8"
+ },
+ "https://turniere.badminton.de/uploads/44620.pdf": {
+  "checked": "2026-12-20",
+  "city": "Herzogenaurach (9 Felder)",
+  "hall": "Gymnasiumhalle",
+  "plz": "91074",
+  "source": "pdf",
+  "street": "Burgstallerweg 20"
+ },
+ "https://turniere.badminton.de/uploads/44623.pdf": {
+  "checked": "2026-12-20",
+  "city": "Bamberg (9 Felder)",
+  "hall": "Turnhalle Georgendamm",
+  "plz": "96047",
+  "source": "pdf",
+  "street": "Georgendamm 2a"
+ },
+ "https://turniere.badminton.de/uploads/44625.pdf": {
+  "checked": "2026-12-20",
+  "city": "Neumarkt",
+  "hall": "Willibald-Gluck-Gymnasium",
+  "plz": "92318",
+  "source": "pdf",
+  "street": "Woffenbacherstr. 33"
+ },
+ "https://turniere.badminton.de/uploads/44661.pdf": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "",
+  "plz": "01217",
+  "source": "pdf",
+  "street": "Paradiesstraße 35"
+ },
+ "https://turniere.badminton.de/uploads/44662.pdf": {
+  "checked": "2026-12-20",
+  "city": "Stollberg",
+  "hall": "",
+  "plz": "09366",
+  "source": "pdf",
+  "street": "Uhlmannstraße 4"
+ },
+ "https://turniere.badminton.de/uploads/44663.pdf": {
+  "checked": "2026-12-20",
+  "city": "Großschönau",
+  "hall": "",
+  "plz": "02779",
+  "source": "pdf",
+  "street": "Hauptstraße 57a"
+ },
+ "https://turniere.badminton.de/uploads/44664.pdf": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "",
+  "plz": "01217",
+  "source": "pdf",
+  "street": "Paradiesstraße 35"
+ },
+ "https://turniere.badminton.de/uploads/44665.pdf": {
+  "checked": "2026-12-20",
+  "city": "Bautzen",
+  "hall": "",
+  "plz": "02625",
+  "source": "pdf",
+  "street": "Friedrich-List-Straße 8"
+ },
+ "https://turniere.badminton.de/uploads/44666.pdf": {
+  "checked": "2026-12-20",
+  "city": "Dresden",
+  "hall": "",
+  "plz": "01217",
+  "source": "pdf",
+  "street": "Paradiesstraße 35"
+ },
+ "https://turniere.badminton.de/uploads/44667.pdf": {
+  "checked": "2026-12-20",
+  "city": "Radebeul",
+  "hall": "",
+  "plz": "01445",
+  "source": "pdf",
+  "street": "Steinbachstraße 13"
+ },
+ "https://turniere.badminton.de/uploads/44668.pdf": {
+  "checked": "2026-12-20",
+  "city": "Marienberg",
+  "hall": "",
+  "plz": "09496",
+  "source": "pdf",
+  "street": "Dr.-Wilhelm-Külz-Allee 23"
+ },
+ "https://turniere.badminton.de/uploads/44669.pdf": {
+  "checked": "2026-12-20",
+  "city": "Hoyerswerda",
+  "hall": "",
+  "plz": "02977",
+  "source": "pdf",
+  "street": "Fischerstraße 5"
+ },
+ "https://turniere.badminton.de/uploads/44670.pdf": {
+  "checked": "2026-12-20",
+  "city": "Zwenkau",
+  "hall": "",
+  "plz": "04442",
+  "source": "pdf",
+  "street": "Heinrich-Mann-Weg 16"
+ },
+ "https://turniere.badminton.de/uploads/44671.pdf": {
+  "checked": "2026-12-20",
+  "city": "Marienberg",
+  "hall": "",
+  "plz": "09496",
+  "source": "pdf",
+  "street": "Dr.-Wilhelm-Külz-Allee 23"
+ },
+ "https://turniere.badminton.de/uploads/44672.pdf": {
+  "checked": "2026-12-20",
+  "city": "Görlitz",
+  "hall": "",
+  "plz": "02826",
+  "source": "pdf",
+  "street": "Hugo-Keller-Straße 15/16"
+ },
+ "https://turniere.badminton.de/uploads/44716.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44725.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44754.pdf": {
+  "checked": "2026-12-20",
+  "city": "Marktheidenfeld",
+  "hall": "Hans-Wilhelm-Renkhoﬀ-Halle",
+  "plz": "97828",
+  "source": "pdf",
+  "street": "Am Sportzentrum 5"
+ },
+ "https://turniere.badminton.de/uploads/44769.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44919.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44920.pdf": {
+  "checked": "2026-12-20",
+  "source": "none"
+ },
+ "https://turniere.badminton.de/uploads/44922.pdf": {
+  "checked": "2026-12-20",
+  "city": "Freystadt",
+  "hall": "Mehrzweckhalle Freystadt",
+  "plz": "92342",
+  "source": "pdf",
+  "street": "Allersberger Straße 11"
+ }
+}
