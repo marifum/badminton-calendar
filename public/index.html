@@ -77,9 +77,16 @@
   .pill { display: block; width: 100%; text-align: left; border: 0; font: inherit; font-size: .72rem; line-height: 1.25; margin-top: 2px; padding: 2px 4px;
           border-radius: 4px; background: color-mix(in srgb, var(--c) 18%, white); border-left: 3px solid var(--c);
           color: var(--fg); cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  dialog { border: 0; border-radius: var(--radius); padding: 0; max-width: min(520px, 94vw); box-shadow: 0 10px 40px rgba(0,0,0,.25); }
-  dialog .ev { margin: 0; border-top: 0; border-right: 0; border-bottom: 0; }
-  dialog .close { position: absolute; right: 8px; top: 6px; border: 0; background: none; font-size: 1.3rem; cursor: pointer; color: var(--muted); }
+  /* Termindetails in der Monatsansicht: erscheinen direkt unter dem angetippten Termin
+     (kein zentriertes Fenster, damit nichts springt, auch nicht im iframe auf der Vereinsseite) */
+  #out { position: relative; }
+  .popover { position: absolute; z-index: 10; width: min(460px, 100%); background: var(--bg);
+             border-radius: var(--radius); box-shadow: 0 8px 30px rgba(0,0,0,.22); }
+  .popover .ev { margin: 0; padding-right: 36px; }
+  .popover .close { position: absolute; right: 4px; top: 4px; width: 36px; height: 36px; border: 0; background: none;
+                    font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--muted); border-radius: 8px; }
+  .popover .close:hover { background: var(--soft); }
+  .pill.open { outline: 2px solid var(--c); outline-offset: 1px; }
 
   .subscribe { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
   .subscribe ul { margin: 6px 0 0; padding-left: 18px; }
@@ -134,7 +141,6 @@
 <div id="print"></div>
 <main id="out"></main>
 <section class="subscribe" id="subscribe"></section>
-<dialog id="dlg"><button class="close" aria-label="Schließen" onclick="this.closest('dialog').close()">×</button><div id="dlg-body"></div></dialog>
 
 <script>
 const COLORS = { "mein-sachsen": "#1f9d55", "mein-thueringen": "#2457c5", "mein-info": "#8a93a6",
@@ -297,11 +303,40 @@ function renderMonth(evs) {
   $("#out").innerHTML = html + "</div>";
   $("#prev").onclick = () => { monthCursor = new Date(y, mo - 1, 1); render(); };
   $("#next").onclick = () => { monthCursor = new Date(y, mo + 1, 1); render(); };
-  $("#out").querySelectorAll(".pill").forEach(p => p.onclick = () => {
-    $("#dlg-body").innerHTML = card(evs.find(e => e.id === p.dataset.id));
-    $("#dlg").showModal();
+  $("#out").querySelectorAll(".pill").forEach(p => p.onclick = ev => {
+    ev.stopPropagation();
+    p.classList.contains("open") ? closeDetail() : openDetail(p, evs.find(e => e.id === p.dataset.id));
   });
 }
+
+function openDetail(pill, e) {
+  closeDetail();
+  const out = $("#out"), box = out.getBoundingClientRect(), r = pill.getBoundingClientRect();
+  const pop = document.createElement("div");
+  pop.className = "popover";
+  pop.setAttribute("role", "dialog");
+  pop.setAttribute("aria-label", e.name);
+  pop.innerHTML = card(e) + '<button class="close" aria-label="Schließen">×</button>';
+  out.appendChild(pop);
+  // unter den Termin setzen, seitlich so verschieben, dass nichts über den Rand ragt
+  const w = pop.offsetWidth;
+  const left = Math.max(0, Math.min(r.left - box.left, box.width - w));
+  pop.style.left = left + "px";
+  pop.style.top = (r.bottom - box.top + 6) + "px";
+  pill.classList.add("open");
+  pop.querySelector(".close").onclick = closeDetail;
+  pop.onclick = ev => ev.stopPropagation();
+  pop.querySelector(".close").focus({ preventScroll: true });
+  notifyHeight();
+}
+
+function closeDetail() {
+  document.querySelectorAll(".popover").forEach(p => p.remove());
+  document.querySelectorAll(".pill.open").forEach(p => p.classList.remove("open"));
+  notifyHeight();
+}
+document.addEventListener("click", () => { if (document.querySelector(".popover")) closeDetail(); });
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") closeDetail(); });
 
 function renderSubscribe() {
   const base = new URL(".", location.href);
@@ -324,10 +359,16 @@ function renderSubscribe() {
 }
 
 // Höhe an die einbettende Seite melden, damit das iframe ohne Scrollbalken mitwächst
+// Gemessen wird der Inhalt (body), nicht das Fenster: sonst kann das iframe nie kleiner werden
+// und wächst bei jeder Meldung weiter.
 function notifyHeight() {
-  if (window.parent !== window) {
-    requestAnimationFrame(() => window.parent.postMessage({ type: "badminton-kalender-height", height: document.documentElement.scrollHeight }, "*"));
-  }
+  if (window.parent === window) return;
+  requestAnimationFrame(() => {
+    const pop = document.querySelector(".popover");
+    let h = document.body.getBoundingClientRect().height;
+    if (pop) h = Math.max(h, pop.getBoundingClientRect().bottom + window.scrollY + 8);
+    window.parent.postMessage({ type: "badminton-kalender-height", height: Math.ceil(h) }, "*");
+  });
 }
 window.addEventListener("resize", notifyHeight);
 </script>
