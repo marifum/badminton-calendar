@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badminton-Turnierkalender</title>
+<!--
+  Einbinden / Parameter (alle optional):
+    ?feeds=verein-erwachsene,verein-jugend   welche Kalender angezeigt werden (Standard: alle)
+    &view=list | month                       Startansicht (Standard: list)
+    &embed=1                                 ohne Überschrift, für das iframe auf der Vereinsseite
+  Die Seite lädt nichts von fremden Servern (keine Schriften, kein CDN, kein Google).
+-->
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d2330; --muted: #5d6677; --line: #e3e6ec; --soft: #f5f6f9;
+    --warn-bg: #fff4dc; --warn-fg: #7a4b00; --accent: #2457c5;
+    --radius: 10px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 15px; line-height: 1.45; color: var(--fg); background: var(--bg);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; }
+  body.embed { padding: 4px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 14px; font-size: .9rem; }
+  .embed .head { display: none; }
+
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; }
+  .chip { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 5px 11px 5px 9px;
+          cursor: pointer; font: inherit; font-size: .88rem; display: inline-flex; align-items: center; gap: 6px; color: var(--fg); }
+  .chip .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+  .chip[aria-pressed="false"] { opacity: .45; }
+  .chip[aria-pressed="false"] .dot { background: transparent; box-shadow: inset 0 0 0 2px var(--c); }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: var(--bg); padding: 6px 12px; font: inherit; font-size: .88rem; cursor: pointer; color: var(--fg); }
+  .seg button[aria-pressed="true"] { background: var(--fg); color: #fff; }
+  input[type=search] { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: .88rem; min-width: 0; width: 180px; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Liste */
+  .month-h { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 20px 0 8px; font-weight: 600; }
+  .month-h:first-child { margin-top: 0; }
+  .ev { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; border: 1px solid var(--line);
+        border-left: 4px solid var(--c); border-radius: var(--radius); margin-bottom: 8px; background: var(--bg); }
+  .ev.past { opacity: .55; }
+  .date { text-align: center; line-height: 1.1; }
+  .date .d { font-size: 1.45rem; font-weight: 700; }
+  .date .w { font-size: .78rem; color: var(--muted); }
+  .title { font-weight: 600; margin: 0 0 3px; }
+  .meta { color: var(--muted); font-size: .88rem; }
+  .meta a { color: var(--accent); }
+  .place { margin-top: 6px; font-size: .92rem; }
+  .place .hall { font-weight: 600; }
+  .noaddr { color: var(--muted); font-style: italic; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 7px; font-size: .88rem; }
+  .links a { color: var(--accent); text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
+  .tag { font-size: .72rem; border-radius: 4px; padding: 1px 6px; background: var(--soft); color: var(--muted); }
+  .warn { margin-top: 7px; background: var(--warn-bg); color: var(--warn-fg); border-radius: 6px; padding: 5px 8px; font-size: .85rem; }
+  .empty { padding: 30px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
+  .toggle-past { margin: 0 0 12px; font-size: .88rem; }
+  .toggle-past button { border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; padding: 0; }
+
+  /* Monat */
+  .mhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .mhead strong { font-size: 1.05rem; }
+  .mhead button { border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 4px 12px; cursor: pointer; font: inherit; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .grid > div { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-height: 92px; padding: 3px; overflow: hidden; }
+  .grid .wd { min-height: 0; text-align: center; font-size: .75rem; color: var(--muted); padding: 4px; background: var(--soft); }
+  .grid .other { background: var(--soft); color: #aab; }
+  .grid .num { font-size: .75rem; color: var(--muted); }
+  .grid .today .num { background: var(--fg); color: #fff; border-radius: 999px; padding: 0 6px; }
+  .pill { display: block; width: 100%; text-align: left; border: 0; font: inherit; font-size: .72rem; line-height: 1.25; margin-top: 2px; padding: 2px 4px;
+          border-radius: 4px; background: color-mix(in srgb, var(--c) 18%, white); border-left: 3px solid var(--c);
+          color: var(--fg); cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  dialog { border: 0; border-radius: var(--radius); padding: 0; max-width: min(520px, 94vw); box-shadow: 0 10px 40px rgba(0,0,0,.25); }
+  dialog .ev { margin: 0; border-top: 0; border-right: 0; border-bottom: 0; }
+  dialog .close { position: absolute; right: 8px; top: 6px; border: 0; background: none; font-size: 1.3rem; cursor: pointer; color: var(--muted); }
+
+  .subscribe { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+  .subscribe ul { margin: 6px 0 0; padding-left: 18px; }
+  .subscribe a { color: var(--accent); }
+  .printbox { display: inline-flex; gap: 4px; align-items: center; }
+  .printbox select, .printbox button { border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 6px 8px; font: inherit; font-size: .88rem; cursor: pointer; color: var(--fg); }
+
+  /* Druckansicht: kompakte Tabelle, alles andere ausblenden */
+  #print { display: none; }
+  @media print {
+    @page { size: A4 portrait; margin: 12mm; }
+    body { padding: 0; font-size: 9.5pt; }
+    body > *:not(#print) { display: none !important; }
+    #print { display: block; }
+    #print h1 { font-size: 14pt; margin: 0 0 2mm; }
+    #print .psub { color: #555; margin: 0 0 4mm; font-size: 8.5pt; }
+    #print table { width: 100%; border-collapse: collapse; }
+    #print th { text-align: left; font-size: 8pt; text-transform: uppercase; letter-spacing: .04em; color: #555; border-bottom: 1.5px solid #222; padding: 1.5mm 2mm; }
+    #print td { border-bottom: .5px solid #ccc; padding: 1.6mm 2mm; vertical-align: top; }
+    #print tr { break-inside: avoid; }
+    #print .pm td { background: #eee; font-weight: 700; padding: 1.2mm 2mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #print .pdot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #print .small { color: #555; font-size: 8pt; }
+    #print .legend { margin-top: 4mm; font-size: 8pt; color: #555; }
+  }
+  @media (max-width: 560px) {
+    .ev { grid-template-columns: 48px 1fr; gap: 8px; padding: 10px; }
+    .grid > div { min-height: 64px; }
+    .pill { font-size: .66rem; }
+    input[type=search] { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>🏸 Badminton-Turnierkalender</h1>
+  <p class="sub" id="stand">Lädt …</p>
+</div>
+<div class="bar">
+  <div class="chips" id="chips" role="group" aria-label="Kalender auswählen"></div>
+  <input type="search" id="q" placeholder="Suchen (Ort, Turnier …)" aria-label="Turniere durchsuchen">
+  <div class="seg" role="group" aria-label="Ansicht">
+    <button id="v-list" aria-pressed="true">Liste</button><button id="v-month" aria-pressed="false">Monat</button>
+  </div>
+  <div class="printbox">
+    <select id="p-months" aria-label="Zeitraum für den Ausdruck">
+      <option value="3">3 Monate</option><option value="6" selected>6 Monate</option><option value="12">12 Monate</option>
+    </select>
+    <button id="p-go">🖨️ Drucken</button>
+  </div>
+</div>
+<div id="print"></div>
+<main id="out"></main>
+<section class="subscribe" id="subscribe"></section>
+<dialog id="dlg"><button class="close" aria-label="Schließen" onclick="this.closest('dialog').close()">×</button><div id="dlg-body"></div></dialog>
+
+<script>
+const COLORS = { "mein-sachsen": "#1f9d55", "mein-thueringen": "#2457c5", "mein-info": "#8a93a6",
+                 "verein-erwachsene": "#8e44ad", "verein-jugend": "#1f9d55" };
+const FALLBACK = ["#d35400", "#16a085", "#c0392b", "#2c3e50"];
+const WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+const params = new URLSearchParams(location.search);
+if (params.get("embed") === "1") document.body.classList.add("embed");
+
+let data, feeds = [], active = new Set(), view = params.get("view") === "month" ? "month" : "list";
+let showPast = false, monthCursor = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const day = iso => new Date(iso + "T00:00:00");
+const todayIso = new Date().toLocaleDateString("sv-SE");   // YYYY-MM-DD in Ortszeit
+const fmt = (d, o) => d.toLocaleDateString("de-DE", o);
+
+fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(init).catch(() => {
+  $("#out").innerHTML = '<div class="empty">Die Turnierdaten konnten nicht geladen werden.</div>';
+});
+
+function init(d) {
+  data = d;
+  const wanted = (params.get("feeds") || "").split(",").map(s => s.trim()).filter(Boolean);
+  feeds = data.feeds.filter(f => !wanted.length || wanted.includes(f.id))
+                    .map((f, i) => ({ ...f, color: COLORS[f.id] || FALLBACK[i % FALLBACK.length] }));
+  feeds.forEach(f => active.add(f.id));
+  $("#stand").textContent = "Quelle: turniere.badminton.de · Stand " +
+    new Date(data.generated).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" });
+  $("#chips").innerHTML = feeds.length > 1 ? feeds.map(f =>
+    `<button class="chip" style="--c:${f.color}" aria-pressed="true" data-id="${f.id}"><span class="dot"></span>${esc(f.name)}</button>`).join("") : "";
+  $("#chips").onclick = e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    active.has(b.dataset.id) ? active.delete(b.dataset.id) : active.add(b.dataset.id);
+    b.setAttribute("aria-pressed", active.has(b.dataset.id)); render();
+  };
+  $("#q").oninput = render;
+  $("#v-list").onclick = () => setView("list");
+  $("#v-month").onclick = () => setView("month");
+  $("#p-go").onclick = () => { buildPrint(); window.print(); };
+  window.addEventListener("beforeprint", buildPrint);   // auch Strg+P druckt die Tabelle
+  renderSubscribe();
+  setView(view);
+}
+
+// Druckansicht: kommende Turniere der gewählten Kalender (und Suche) für X Monate als Tabelle
+function buildPrint() {
+  const months = +$("#p-months").value;
+  const from = new Date(); const to = new Date(from.getFullYear(), from.getMonth() + months, from.getDate());
+  const toIso = to.toLocaleDateString("sv-SE");
+  const evs = visibleEvents().filter(e => e.end > todayIso && e.start < toIso);
+  const shown = feeds.filter(f => active.has(f.id));
+  const short = iso => fmt(day(iso), { weekday: "short", day: "2-digit", month: "2-digit" });
+  let rows = "", m = "";
+  for (const e of evs) {
+    const label = fmt(day(e.start), { month: "long", year: "numeric" });
+    if (label !== m) { rows += `<tr class="pm"><td colspan="4">${label}</td></tr>`; m = label; }
+    const last = new Date(day(e.end) - 864e5).toLocaleDateString("sv-SE");
+    const when = e.start === last ? short(e.start) : `${short(e.start)} – ${short(last)}`;
+    const place = e.address_exact ? `${e.hall ? `<strong>${esc(e.hall)}</strong><br>` : ""}${esc(e.address)}` : `${esc(e.address)} <span class="small">(Halle offen)</span>`;
+    rows += `<tr><td style="white-space:nowrap">${when}</td>
+      <td>${shown.length > 1 ? `<span class="pdot" style="background:${e.color}"></span>` : ""}${esc(e.title.replace(/^⚠️\s*/, ""))}
+        ${e.clashes.length ? `<div class="small">⚠️ gleichzeitig: ${e.clashes.map(esc).join(" · ")}</div>` : ""}</td>
+      <td>${place}</td><td style="white-space:nowrap">${esc(e.deadline)}</td></tr>`;
+  }
+  $("#print").innerHTML = `<h1>🏸 ${shown.length === 1 ? esc(shown[0].name) : "Badminton-Turnierkalender"}</h1>
+    <p class="psub">${fmt(from, { day: "numeric", month: "long", year: "numeric" })} bis ${fmt(to, { day: "numeric", month: "long", year: "numeric" })}
+      · ${evs.length} Turniere · Stand ${new Date(data.generated).toLocaleDateString("de-DE")} · Quelle: turniere.badminton.de</p>
+    <table><thead><tr><th>Datum</th><th>Turnier</th><th>Halle / Adresse</th><th>Meldeschluss</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="4">Keine Turniere im Zeitraum.</td></tr>'}</tbody></table>
+    ${shown.length > 1 ? `<div class="legend">${shown.map(f => `<span class="pdot" style="background:${f.color}"></span>${esc(f.name)}`).join(" &nbsp; ")}</div>` : ""}
+    <div class="legend">📋 Rangliste · 🥇 Meisterschaft · 🏸 Freizeitturnier · Startzeiten bitte der Ausschreibung entnehmen.</div>`;
+}
+
+function setView(v) {
+  view = v;
+  $("#v-list").setAttribute("aria-pressed", v === "list");
+  $("#v-month").setAttribute("aria-pressed", v === "month");
+  render();
+}
+
+// Termine, die zu einem sichtbaren Kalender gehören; Titel/Farbe vom ersten passenden Kalender
+function visibleEvents() {
+  const q = $("#q").value.trim().toLowerCase();
+  return data.events.map(e => {
+    const fs = feeds.filter(f => active.has(f.id) && e.feeds[f.id]);
+    if (!fs.length) return null;
+    const first = e.feeds[fs[0].id];
+    const clashes = [...new Set(fs.flatMap(f => e.feeds[f.id].clashes))];
+    return { ...e, title: first.title, color: fs[0].color, feedList: fs, clashes };
+  }).filter(e => e && (!q || [e.name, e.location, e.org, ...(e.also || [])].join(" ").toLowerCase().includes(q)));
+}
+
+function render() {
+  const evs = visibleEvents();
+  view === "list" ? renderList(evs) : renderMonth(evs);
+  notifyHeight();
+}
+
+function dateRange(e) {
+  const s = day(e.start), last = new Date(day(e.end) - 864e5);
+  if (s.getTime() === last.getTime()) return fmt(s, { weekday: "long", day: "numeric", month: "long" });
+  return fmt(s, { weekday: "short", day: "numeric", month: s.getMonth() === last.getMonth() ? undefined : "short" }) +
+         " – " + fmt(last, { weekday: "short", day: "numeric", month: "long" });
+}
+
+function card(e) {
+  const s = day(e.start);
+  const place = e.address_exact
+    ? `${e.hall ? `<span class="hall">${esc(e.hall)}</span><br>` : ""}${esc(e.address)}`
+    : `${esc(e.address)} <span class="noaddr">– Halle noch nicht bekannt</span>`;
+  const links = [`<a href="${esc(e.maps)}" target="_blank" rel="noopener">📍 Route</a>`]
+    .concat(Object.entries(e.links).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${k === "turnier.de" ? "🔗 turnier.de" : "📄 " + esc(k)}</a>`));
+  const deadline = e.deadline ? ` · Meldeschluss ${esc(e.deadline)}` : "";
+  const tags = e.feedList.length > 1 || feeds.length > 1 ? e.feedList.map(f => `<span class="tag">${esc(f.name)}</span>`).join("") : "";
+  return `<article class="ev${e.end <= todayIso ? " past" : ""}" style="--c:${e.color}">
+    <div class="date"><div class="d">${s.getDate()}</div><div class="w">${fmt(s, { weekday: "short" })}</div></div>
+    <div>
+      <p class="title">${esc(e.title)}</p>
+      <div class="meta">${esc(dateRange(e))}${deadline} · ${esc(e.category)}</div>
+      <div class="place">${place}</div>
+      <div class="links">${links.join("")}</div>
+      ${e.also?.length ? `<div class="meta" style="margin-top:6px">Auch als: ${e.also.map(esc).join(", ")}</div>` : ""}
+      ${e.clashes.length ? `<div class="warn">⚠️ Gleichzeitig mit: ${e.clashes.map(esc).join(" · ")}</div>` : ""}
+      ${tags ? `<div class="tags">${tags}</div>` : ""}
+    </div></article>`;
+}
+
+function renderList(evs) {
+  const past = evs.filter(e => e.end <= todayIso), upcoming = evs.filter(e => e.end > todayIso);
+  const list = showPast ? evs : upcoming;
+  let html = past.length ? `<p class="toggle-past"><button id="tp">${showPast ? "Vergangene Turniere ausblenden" : `${past.length} vergangene Turniere anzeigen`}</button></p>` : "";
+  if (!list.length) html += '<div class="empty">Keine Turniere gefunden.</div>';
+  let m = "";
+  for (const e of list) {
+    const label = fmt(day(e.start), { month: "long", year: "numeric" });
+    if (label !== m) { html += `<h2 class="month-h">${label}</h2>`; m = label; }
+    html += card(e);
+  }
+  $("#out").innerHTML = html;
+  const tp = $("#tp"); if (tp) tp.onclick = () => { showPast = !showPast; render(); };
+}
+
+function renderMonth(evs) {
+  if (!monthCursor) { const t = new Date(); monthCursor = new Date(t.getFullYear(), t.getMonth(), 1); }
+  const y = monthCursor.getFullYear(), mo = monthCursor.getMonth();
+  const first = new Date(y, mo, 1), offset = (first.getDay() + 6) % 7;
+  const start = new Date(y, mo, 1 - offset);
+  const cells = Math.ceil((offset + new Date(y, mo + 1, 0).getDate()) / 7) * 7;
+  let html = `<div class="mhead"><button id="prev" aria-label="Vorheriger Monat">‹</button>
+    <strong>${fmt(first, { month: "long", year: "numeric" })}</strong><button id="next" aria-label="Nächster Monat">›</button></div>
+    <div class="grid">${WD.map(w => `<div class="wd">${w}</div>`).join("")}`;
+  for (let i = 0; i < cells; i++) {
+    const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+    const iso = d.toLocaleDateString("sv-SE");
+    const todays = evs.filter(e => e.start <= iso && iso < e.end);
+    html += `<div class="${d.getMonth() !== mo ? "other" : ""}${iso === todayIso ? " today" : ""}"><span class="num">${d.getDate()}</span>
+      ${todays.map(e => `<button class="pill" style="--c:${e.color}" data-id="${esc(e.id)}" title="${esc(e.title)}">${esc(e.title)}</button>`).join("")}</div>`;
+  }
+  $("#out").innerHTML = html + "</div>";
+  $("#prev").onclick = () => { monthCursor = new Date(y, mo - 1, 1); render(); };
+  $("#next").onclick = () => { monthCursor = new Date(y, mo + 1, 1); render(); };
+  $("#out").querySelectorAll(".pill").forEach(p => p.onclick = () => {
+    $("#dlg-body").innerHTML = card(evs.find(e => e.id === p.dataset.id));
+    $("#dlg").showModal();
+  });
+}
+
+function renderSubscribe() {
+  const base = new URL(".", location.href);
+  const item = f => {
+    const https = new URL(f.id + ".ics", base).href;
+    const webcal = https.replace(/^https?:/, "webcal:");
+    return `<li>${esc(f.name)}: <a href="${esc(webcal)}">abonnieren</a> · <a href="${esc(https)}" download>.ics herunterladen</a>
+      · <a href="#" data-copy="${esc(https)}">Link kopieren</a></li>`;
+  };
+  const shownIds = feeds.map(f => f.id);
+  const deadlines = (data.deadline_feeds || []).filter(d => d.sources.some(s => shownIds.includes(s)));
+  $("#subscribe").innerHTML = `📲 <strong>Im eigenen Kalender abonnieren</strong> (aktualisiert sich automatisch):
+    <ul>${feeds.map(item).join("")}</ul>` + (deadlines.length ? `
+    <p style="margin:12px 0 0">📝 <strong>Meldeschlüsse</strong> – ein Termin am Tag des Meldeschlusses, mit Erinnerung 5 Tage vorher:</p>
+    <ul>${deadlines.map(item).join("")}</ul>` : "");
+  $("#subscribe").onclick = e => {
+    const a = e.target.closest("[data-copy]"); if (!a) return;
+    e.preventDefault(); navigator.clipboard?.writeText(a.dataset.copy).then(() => { a.textContent = "kopiert ✓"; });
+  };
+}
+
+// Höhe an die einbettende Seite melden, damit das iframe ohne Scrollbalken mitwächst
+function notifyHeight() {
+  if (window.parent !== window) {
+    requestAnimationFrame(() => window.parent.postMessage({ type: "badminton-kalender-height", height: document.documentElement.scrollHeight }, "*"));
+  }
+}
+window.addEventListener("resize", notifyHeight);
+</script>
+</body>
+</html>

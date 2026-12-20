@@ -1,0 +1,26 @@
+# Zugangsdaten und Geheimnisse nie einchecken
+credentials.json
+cookie_state.json
+*.key
+*.pem
+.env
+.env.*
+
+# Private Notizen (bleiben nur lokal)
+PRIVAT.md
+*.privat.*
+*.private.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editoren, Betriebssystem, lokale Werkzeuge
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

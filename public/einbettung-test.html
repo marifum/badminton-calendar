@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test: Einbettung wie auf der Vereinsseite</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 860px; margin: 0 auto; padding: 24px; background: #fafaf7; color: #222; }
+  .wp-note { font-family: system-ui, sans-serif; font-size: 13px; background: #eef3ff; border-radius: 6px; padding: 8px 12px; color: #334; }
+</style>
+</head>
+<body>
+<p class="wp-note">Simulierte WordPress-Seite. Alles zwischen den Linien unten ist genau der Code für den Block „Individuelles HTML“.</p>
+<h1>Turniere unserer Jugend</h1>
+<p>Hier findet ihr alle Ranglisten und Meisterschaften in Thüringen für U9 bis U19.</p>
+<hr>
+<!-- ===== wie wordpress-block.html, nur mit lokaler Adresse ===== -->
+<iframe class="badminton-kalender"
+        src="index.html?feeds=verein-erwachsene,verein-jugend&embed=1"
+        title="Badminton-Turnierkalender" loading="lazy"
+        style="width:100%;height:900px;border:0;display:block"></iframe>
+<script>
+  (function () {
+    if (window.badmintonKalenderResize) return;
+    window.badmintonKalenderResize = true;
+    window.addEventListener("message", function (e) {
+      if (!e.data || e.data.type !== "badminton-kalender-height") return;
+      document.querySelectorAll("iframe.badminton-kalender").forEach(function (f) {
+        if (f.contentWindow === e.source) f.style.height = (e.data.height + 20) + "px";
+      });
+    });
+  })();
+</script>
+<!-- ===== bis hier ===== -->
+<hr>
+<p>Fragen? Meldet euch beim Jugendwart.</p>
+</body>
+</html>

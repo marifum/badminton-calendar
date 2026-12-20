@@ -1,0 +1,2702 @@
+{
+ "generated": "2026-12-20T22:01+00:00",
+ "feeds": [
+  {
+   "id": "mein-sachsen",
+   "name": "Mein Kalender – Sachsen (Prio)"
+  },
+  {
+   "id": "mein-thueringen",
+   "name": "Mein Kalender – Thüringen"
+  },
+  {
+   "id": "mein-info",
+   "name": "Mein Kalender – Info (Süd-Ost, SAH, BAY, DBV)"
+  },
+  {
+   "id": "verein-erwachsene",
+   "name": "Verein – Erwachsene (Thüringen)"
+  },
+  {
+   "id": "verein-jugend",
+   "name": "Verein – Jugend (Thüringen)"
+  }
+ ],
+ "deadline_feeds": [
+  {
+   "id": "meldeschluss-mein",
+   "name": "Meldeschlüsse – Mein Kalender",
+   "sources": [
+    "mein-sachsen",
+    "mein-thueringen",
+    "mein-info"
+   ]
+  },
+  {
+   "id": "meldeschluss-verein-erwachsene",
+   "name": "Meldeschlüsse – Verein Erwachsene",
+   "sources": [
+    "verein-erwachsene"
+   ]
+  },
+  {
+   "id": "meldeschluss-verein-jugend",
+   "name": "Meldeschlüsse – Verein Jugend",
+   "sources": [
+    "verein-jugend"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "14322956f031e87b2a1c6b172ffa248f@badminton-kalender",
+   "name": "Freizeitturnier Mühlhäuser Traditionsturnier O19",
+   "start": "2026-10-24",
+   "end": "2026-10-26",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "THÜ",
+   "deadline": "",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "99974 Mühlhausen",
+   "location": "99974 Mühlhausen",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=99974%20M%C3%BChlhausen",
+   "links": {
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/s/tfqFcYLnBjM6Yty"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "🏸 [O19] Freizeitturnier Mühlhäuser Traditionsturnier O19",
+     "clashes": []
+    },
+    "verein-erwachsene": {
+     "title": "🏸 [O19] Freizeitturnier Mühlhäuser Traditionsturnier O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "eb4d1caa-1d32-4ec9-91c1-17ed0f754aaa@badminton-kalender",
+   "name": "3. D-RLT SAC RVO U9",
+   "start": "2026-11-07",
+   "end": "2026-11-08",
+   "type": "Rangliste",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "24.10.2026",
+   "ages": [
+    "U9",
+    "O19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [
+    "Bezirksmeisterschaften SAC RVO O19"
+   ],
+   "hall": "TSV Großschönau",
+   "address": "Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a, 02779 Großschönau",
+   "location": "TSV Großschönau, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a, 02779 Großschönau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=TSV%20Gro%C3%9Fsch%C3%B6nau%2C%20Friedrich-Ludwig-Jahn%20Sportst%C3%A4tte%20Hauptstr.%2057a%2C%2002779%20Gro%C3%9Fsch%C3%B6nau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/sport/events.aspx?id=eb4d1caa-1d32-4ec9-91c1-17ed0f754aaa",
+    "PDF": "https://turniere.badminton.de/uploads/44457.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] 3. D-RLT SAC RVO U9",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "37b1b581-a7dd-41bf-b70d-3cb8f913cd6f@badminton-kalender",
+   "name": "3. D-RLT THÜ Nord U9-U13 (GEIMEL KIDS CUP)",
+   "start": "2026-11-07",
+   "end": "2026-11-08",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "28.10.2026",
+   "ages": [
+    "U9",
+    "U11",
+    "U13"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel",
+    "U13": "Einzel"
+   },
+   "also": [],
+   "hall": "Turnhalle Gernrode",
+   "address": "Schulstraße 11, 37339 Gernrode",
+   "location": "Turnhalle Gernrode, Schulstraße 11, 37339 Gernrode",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Gernrode%2C%20Schulstra%C3%9Fe%2011%2C%2037339%20Gernrode",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/37B1B581-A7DD-41BF-B70D-3CB8F913CD6F",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/29QqB2Bpft24eDd"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U13] 3. D-RLT THÜ Nord U9-U13 (GEIMEL KIDS CUP)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "1b4ce835-803a-46ba-a7a5-94168b0e29ef@badminton-kalender",
+   "name": "3. D-RLT THÜ Süd U9-U15",
+   "start": "2026-11-07",
+   "end": "2026-11-08",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "28.10.2026",
+   "ages": [
+    "U9",
+    "U11",
+    "U15"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sporthalle Gehren",
+   "address": "Michael-Bach-Straße, 98694 Ilmenau",
+   "location": "Sporthalle Gehren, Michael-Bach-Straße, 98694 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20Gehren%2C%20Michael-Bach-Stra%C3%9Fe%2C%2098694%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/1B4CE835-803A-46BA-A7A5-94168B0E29EF",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/dD9ditYd2jgyAMN"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15] 3. D-RLT THÜ Süd U9-U15",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "489511d7-f5db-4dc8-b36b-0644e6a727e9@badminton-kalender",
+   "name": "3. D-RLT THÜ Nord U15-U19 (GEIMEL KIDS CUP)",
+   "start": "2026-11-08",
+   "end": "2026-11-09",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "29.10.2026",
+   "ages": [
+    "U15",
+    "U17",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel",
+    "U17": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "Turnhalle Gernrode",
+   "address": "Schulstraße 11, 37339 Gernrode",
+   "location": "Turnhalle Gernrode, Schulstraße 11, 37339 Gernrode",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Gernrode%2C%20Schulstra%C3%9Fe%2011%2C%2037339%20Gernrode",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/489511D7-F5DB-4DC8-B36B-0644E6A727E9",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/a7D6NfTwR2nFoMY"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U17/U19] 3. D-RLT THÜ Nord U15-U19 (GEIMEL KIDS CUP)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "2321da58-783d-4241-ad1b-3889bbf79c27@badminton-kalender",
+   "name": "A-RLT O19 (4. DBV-Ranglistenturnier 2026)",
+   "start": "2026-11-13",
+   "end": "2026-11-16",
+   "type": "Rangliste",
+   "category": "A-Level",
+   "org": "DBV",
+   "deadline": "20.10.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Mehrzweckhalle Mellensee",
+   "address": "Hauptstraße 21, 15838 Mellensee",
+   "location": "Mehrzweckhalle Mellensee, Hauptstraße 21, 15838 Mellensee",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mehrzweckhalle%20Mellensee%2C%20Hauptstra%C3%9Fe%2021%2C%2015838%20Mellensee",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/2321DA58-783D-4241-AD1B-3889BBF79C27",
+    "PDF": "https://turniere.badminton.de/uploads/44390.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 📋 [O19] A-RLT O19 (4. DBV-Ranglistenturnier 2026)",
+     "clashes": [
+      "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+      "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "4217a182-f7e7-4e6b-94fe-2b89ab707302@badminton-kalender",
+   "name": "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+   "start": "2026-11-14",
+   "end": "2026-11-16",
+   "type": "Rangliste",
+   "category": "C1-Level",
+   "org": "SAC",
+   "deadline": "08.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Sporthalle am Ottokarplatz",
+   "address": "02763 Zittau",
+   "location": "Sporthalle am Ottokarplatz, 02763 Zittau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20am%20Ottokarplatz%2C%2002763%20Zittau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/4217A182-F7E7-4E6B-94FE-2B89AB707302",
+    "PDF": "https://turniere.badminton.de/uploads/44707.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "2fe60cfa502a12fa80341924c67ad66c@badminton-kalender",
+   "name": "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19",
+   "start": "2026-11-14",
+   "end": "2026-11-16",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "THÜ",
+   "deadline": "07.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel"
+   },
+   "also": [],
+   "hall": "",
+   "address": "37339 Gernrode",
+   "location": "37339 Gernrode",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=37339%20Gernrode",
+   "links": {
+    "turnier.de": "https://www.svgernrode.de/Abteilungen/badminton/Geimel-Night-Cup.html",
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/s/bMtHg3b9Kz3F3rY"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "⚠️ 🏸 [O19] THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19",
+     "clashes": [
+      "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)"
+     ]
+    },
+    "verein-erwachsene": {
+     "title": "🏸 [O19] THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "d3a2626e-e349-4dcd-a569-1594d2f16d4e@badminton-kalender",
+   "name": "Bezirksmeisterschaften BAY Oberbayern O19 (OBB Einzelmeisterschaften Aktive)",
+   "start": "2026-11-14",
+   "end": "2026-11-16",
+   "type": "Meisterschaft",
+   "category": "E-Level",
+   "org": "BAY",
+   "deadline": "17.10.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Halle der Therese-Giehse-Realschule",
+   "address": "Münchener Ring 8, 85716 Unterschleißheim",
+   "location": "Halle der Therese-Giehse-Realschule, Münchener Ring 8, 85716 Unterschleißheim",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Halle%20der%20Therese-Giehse-Realschule%2C%20M%C3%BCnchener%20Ring%208%2C%2085716%20Unterschlei%C3%9Fheim",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/D3A2626E-E349-4DCD-A569-1594D2F16D4E",
+    "PDF": "https://turniere.badminton.de/uploads/44397.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🥇 [O19] Bezirksmeisterschaften BAY Oberbayern O19 (OBB Einzelmeisterschaften Aktive)",
+     "clashes": [
+      "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+      "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "e8e28674-833a-494f-8615-17f5e1d9de38@badminton-kalender",
+   "name": "Bezirksmeisterschaften BAY Franken O19 (Fränkische Bezirksmeisterschaft)",
+   "start": "2026-11-14",
+   "end": "2026-11-16",
+   "type": "Meisterschaft",
+   "category": "E-Level",
+   "org": "BAY",
+   "deadline": "08.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Fränkische Bezirksmeisterschaften der Aktiven 2026",
+   "address": "Gymnasium Carolinum, 91522 Ansbach",
+   "location": "Fränkische Bezirksmeisterschaften der Aktiven 2026, Gymnasium Carolinum, 91522 Ansbach",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Fr%C3%A4nkische%20Bezirksmeisterschaften%20der%20Aktiven%202026%2C%20Gymnasium%20Carolinum%2C%2091522%20Ansbach",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/E8E28674-833A-494F-8615-17F5E1D9DE38",
+    "PDF": "https://turniere.badminton.de/uploads/44737.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🥇 [O19] Bezirksmeisterschaften BAY Franken O19 (Fränkische Bezirksmeisterschaft)",
+     "clashes": [
+      "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+      "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1fa3828b-e1ed-46c6-bf38-06095c749b56@badminton-kalender",
+   "name": "Freizeitturnier 11. Bachtal Badminton Cup 2026 Schwaben O19",
+   "start": "2026-11-14",
+   "end": "2026-11-15",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "11.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Bachtalhalle Syrgenstein",
+   "address": "Schulstraße 8, 89428 Syrgenstein",
+   "location": "Bachtalhalle Syrgenstein, Schulstraße 8, 89428 Syrgenstein",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bachtalhalle%20Syrgenstein%2C%20Schulstra%C3%9Fe%208%2C%2089428%20Syrgenstein",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/1FA3828B-E1ED-46C6-BF38-06095C749B56",
+    "PDF": "https://turniere.badminton.de/uploads/44658.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🏸 [O19] Freizeitturnier 11. Bachtal Badminton Cup 2026 Schwaben O19",
+     "clashes": [
+      "C-RLT SAC O19 (50. Internationaler Grenzland-Pokal)",
+      "THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP Nord O19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "b03c6831-e0df-4fb8-a14b-ceead6ed5204@badminton-kalender",
+   "name": "4. C-RLT THÜ U13/U17",
+   "start": "2026-11-14",
+   "end": "2026-11-15",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "04.11.2026",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel/Mixed",
+    "U17": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/B03C6831-E0DF-4FB8-A14B-CEEAD6ED5204",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/QXPobSoGwGx5NJg"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 4. C-RLT THÜ U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "04dcfc58-4e06-4a15-923e-2c89401f70ef@badminton-kalender",
+   "name": "C-RLT THÜ O19 (HOLZLAND MASTERS VII 2026)",
+   "start": "2026-11-21",
+   "end": "2026-11-23",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "07.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [
+    "Freizeitturnier HOLZLAND MASTERS VII 2026 O19"
+   ],
+   "hall": "Werner-Seelenbinder-Halle",
+   "address": "An der Sporthalle, 07629 Hermsdorf",
+   "location": "Werner-Seelenbinder-Halle, An der Sporthalle, 07629 Hermsdorf",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Werner-Seelenbinder-Halle%2C%20An%20der%20Sporthalle%2C%2007629%20Hermsdorf",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/sport/events.aspx?id=04dcfc58-4e06-4a15-923e-2c89401f70ef",
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/f/9569109"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VII 2026)",
+     "clashes": []
+    },
+    "verein-erwachsene": {
+     "title": "📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VII 2026)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "10048c7b-a11a-44a9-a2a2-5b0f5ed762c2@badminton-kalender",
+   "name": "4. C-RLT THÜ U15/U19",
+   "start": "2026-11-21",
+   "end": "2026-11-22",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "11.11.2026",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Mixed",
+    "U19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/10048C7B-A11A-44A9-A2A2-5B0F5ED762C2",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/JE2NpofEfJ8rTBe"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] 4. C-RLT THÜ U15/U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "29572ab2-37a4-4797-b309-93a9eb2151ee@badminton-kalender",
+   "name": "Bezirksmeisterschaften SAC RV Chemnitz O19",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "type": "Meisterschaft",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "21.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Turnhalle",
+   "address": "Schulweg 2, 09399 Niederwürschnitz",
+   "location": "Turnhalle, Schulweg 2, 09399 Niederwürschnitz",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%2C%20Schulweg%202%2C%2009399%20Niederw%C3%BCrschnitz",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/29572AB2-37A4-4797-B309-93A9EB2151EE",
+    "PDF": "https://turniere.badminton.de/uploads/44510.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "🥇 [O19] Bezirksmeisterschaften SAC RV Chemnitz O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "032b44e8-6337-4a97-8b17-71cb2edd65c7@badminton-kalender",
+   "name": "4. C-RLT THÜ U9/U11",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "18.11.2026",
+   "ages": [
+    "U9",
+    "U11"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U11": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Karl-Theodor-Liebe-Gymnasium",
+   "address": "Trebnitzer Str. 18, 07545 Gera",
+   "location": "Karl-Theodor-Liebe-Gymnasium, Trebnitzer Str. 18, 07545 Gera",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Karl-Theodor-Liebe-Gymnasium%2C%20Trebnitzer%20Str.%2018%2C%2007545%20Gera",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/032B44E8-6337-4A97-8B17-71CB2EDD65C7",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/zDqaikr8jGRbQc7"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11] 4. C-RLT THÜ U9/U11",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "1d01ec21-744e-4e96-a39a-735a02ea33e5@badminton-kalender",
+   "name": "Landesmeisterschaften SAH O19",
+   "start": "2026-11-29",
+   "end": "2026-11-30",
+   "type": "Meisterschaft",
+   "category": "C2-Level",
+   "org": "SAH",
+   "deadline": "20.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Rischmühlenhalle",
+   "address": "Rischnmühle 3, 06217 Merseburg",
+   "location": "Rischmühlenhalle, Rischnmühle 3, 06217 Merseburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rischm%C3%BChlenhalle%2C%20Rischnm%C3%BChle%203%2C%2006217%20Merseburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/1d01ec21-744e-4e96-a39a-735a02ea33e5",
+    "Ausschreibung": "https://www.blsa.de/images/icagenda/files/20261129-lem-sah-edm-o19-merseburg-4.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🥇 [O19] Landesmeisterschaften SAH O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "798abfb2-be82-421a-8f15-e607554c57bc@badminton-kalender",
+   "name": "Landesmeisterschaften SAC O19 (Victor SEM)",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "type": "Meisterschaft",
+   "category": "C1-Level",
+   "org": "SAC",
+   "deadline": "29.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Turnhalle Carl von Bach Gymnasium Stollberg",
+   "address": "Uhlmannstarße 4, 09366 Stollberg",
+   "location": "Turnhalle Carl von Bach Gymnasium Stollberg, Uhlmannstarße 4, 09366 Stollberg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Carl%20von%20Bach%20Gymnasium%20Stollberg%2C%20Uhlmannstar%C3%9Fe%204%2C%2009366%20Stollberg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/798ABFB2-BE82-421A-8F15-E607554C57BC",
+    "PDF": "https://turniere.badminton.de/uploads/44747.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "🥇 [O19] Landesmeisterschaften SAC O19 (Victor SEM)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "a3824836-cb50-4160-bf2c-fdce297d744a@badminton-kalender",
+   "name": "Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "type": "Meisterschaft",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "25.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/A3824836-CB50-4160-BF2C-FDCE297D744A",
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/s/TQmLjAP4C2p6JW3"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "⚠️ 🥇 [O19] Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)",
+     "clashes": [
+      "Landesmeisterschaften SAC O19 (Victor SEM)"
+     ]
+    },
+    "verein-erwachsene": {
+     "title": "🥇 [O19] Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "3fae0328ef7b40e13f99e352ec748746@badminton-kalender",
+   "name": "E-RLT BAY Oberbayern O19 (Nikolausturnier 2026)",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "type": "Rangliste",
+   "category": "E-Level",
+   "org": "BAY",
+   "deadline": "29.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Halle ESV Neuaubing",
+   "address": "Papinstraße 22, 81249 München",
+   "location": "Halle ESV Neuaubing, Papinstraße 22, 81249 München",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Halle%20ESV%20Neuaubing%2C%20Papinstra%C3%9Fe%2022%2C%2081249%20M%C3%BCnchen",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/43867.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 📋 [O19] E-RLT BAY Oberbayern O19 (Nikolausturnier 2026)",
+     "clashes": [
+      "Landesmeisterschaften SAC O19 (Victor SEM)",
+      "Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "5e0280a7-9638-4ca4-b45a-e7f7691d8a52@badminton-kalender",
+   "name": "Landesmeisterschaften BAY O19 (71. BBV-Victor-Meisterschaft der Aktiven / 23. Bay. Bezirksligen EM der Aktiven)",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "type": "Meisterschaft",
+   "category": "C1-Level",
+   "org": "BAY",
+   "deadline": "24.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Städtische Sporthalle Nord",
+   "address": "Isarstr. 24, 93057 Regensburg",
+   "location": "Städtische Sporthalle Nord, Isarstr. 24, 93057 Regensburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=St%C3%A4dtische%20Sporthalle%20Nord%2C%20Isarstr.%2024%2C%2093057%20Regensburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/5e0280a7-9638-4ca4-b45a-e7f7691d8a52",
+    "PDF": "https://turniere.badminton.de/uploads/44752.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🥇 [O19] Landesmeisterschaften BAY O19 (71. BBV-Victor-Meisterschaft der Aktiven / 23. Bay. Bezirksligen EM der Aktiven)",
+     "clashes": [
+      "Landesmeisterschaften SAC O19 (Victor SEM)",
+      "Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "031e865a80544abd686156a617bf1aa5@badminton-kalender",
+   "name": "Freizeitturnier OCS Xmas Turnier 2026 Bayern O19",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "28.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "Riesstraße 42, 80992 München",
+   "location": "Riesstraße 42, 80992 München",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Riesstra%C3%9Fe%2042%2C%2080992%20M%C3%BCnchen",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/44554.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🏸 [O19] Freizeitturnier OCS Xmas Turnier 2026 Bayern O19",
+     "clashes": [
+      "Landesmeisterschaften SAC O19 (Victor SEM)",
+      "Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "68711e0849abc74749a37017b95a23f3@badminton-kalender",
+   "name": "Freizeitturnier Glühweinturnier Aichach O19",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "24.11.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Grundschule Aichach Nord",
+   "address": "Mozartstraße 1, 86551 Aichach",
+   "location": "Grundschule Aichach Nord, Mozartstraße 1, 86551 Aichach",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Grundschule%20Aichach%20Nord%2C%20Mozartstra%C3%9Fe%201%2C%2086551%20Aichach",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/44509.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🏸 [O19] Freizeitturnier Glühweinturnier Aichach O19",
+     "clashes": [
+      "Landesmeisterschaften SAC O19 (Victor SEM)",
+      "Landesmeisterschaften THÜ O19 (Thüringer Meisterschaft)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dc2adf62-fd9f-4bc7-8af5-fbf06dc9a255@badminton-kalender",
+   "name": "3. D-RLT THÜ Ost U13/U17",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "02.12.2026",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel",
+    "U17": "Einzel"
+   },
+   "also": [],
+   "hall": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\"",
+   "address": "Brückenstraße 38, 07774 Dornburg-Camburg",
+   "location": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\", Brückenstraße 38, 07774 Dornburg-Camburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20der%20Regelschule%20%22Unter%20den%20Dornburger%20Schl%C3%B6ssern%22%2C%20Br%C3%BCckenstra%C3%9Fe%2038%2C%2007774%20Dornburg-Camburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/DC2ADF62-FD9F-4BC7-8AF5-FBF06DC9A255",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/LGfarqPKZQKsg8Z"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 3. D-RLT THÜ Ost U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "833d859a-4c01-4d7f-9e15-9a4a5d135ebb@badminton-kalender",
+   "name": "C-RLT SAH O19",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "SAH",
+   "deadline": "04.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Sph. KGS \"Wilhelm von Humboldt\"",
+   "address": "Saddornweg 16, 06122 Halle(Saale)",
+   "location": "Sph. KGS \"Wilhelm von Humboldt\", Saddornweg 16, 06122 Halle(Saale)",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sph.%20KGS%20%22Wilhelm%20von%20Humboldt%22%2C%20Saddornweg%2016%2C%2006122%20Halle%28Saale%29",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/833D859A-4C01-4D7F-9E15-9A4A5D135EBB",
+    "PDF": "https://turniere.badminton.de/uploads/44569.pdf",
+    "Ausschreibung": "https://blsa.de/images/icagenda/files/20261213-c-rlt-sah-em-o19-halle-3.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] C-RLT SAH O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "c40997db325e8a322f35f77faed06810@badminton-kalender",
+   "name": "Freizeitturnier Winterturnier Freystadt - Offene Kreis- und Stadtmeisterschaften Bayern O19",
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "27.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Mehrzweckhalle Freystadt",
+   "address": "Allersberger Straße 11, 92342 Freystadt",
+   "location": "Mehrzweckhalle Freystadt, Allersberger Straße 11, 92342 Freystadt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mehrzweckhalle%20Freystadt%2C%20Allersberger%20Stra%C3%9Fe%2011%2C%2092342%20Freystadt",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/44922.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier Winterturnier Freystadt - Offene Kreis- und Stadtmeisterschaften Bayern O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "813552ee-6031-4b42-b94a-6a22561789e2@badminton-kalender",
+   "name": "1. D-RLT SAC RV Dresden O19 (XLIV. Traditionsdoppelturnier)",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "type": "Rangliste",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "20.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Sporthalle Bertold-Brecht-Gymnasium Dresden",
+   "address": "Thomaestraße 1, 01307 Dresden",
+   "location": "Sporthalle Bertold-Brecht-Gymnasium Dresden, Thomaestraße 1, 01307 Dresden",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20Bertold-Brecht-Gymnasium%20Dresden%2C%20Thomaestra%C3%9Fe%201%2C%2001307%20Dresden",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/813552EE-6031-4B42-B94A-6A22561789E2",
+    "PDF": "https://turniere.badminton.de/uploads/44748.pdf",
+    "Ausschreibung": "https://tsv-dresden-badminton.de/doppelturnier/"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] 1. D-RLT SAC RV Dresden O19 (XLIV. Traditionsdoppelturnier)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "620b7a27-df34-4f73-9c0e-f40784a2cd55@badminton-kalender",
+   "name": "Freizeitturnier 6. Wendelsteiner Winterturnier Bayern O19",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "25.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "TSV Kleinschwarzenlohe e.V.",
+   "address": "Hans-Seufert Sporthalle Am Schießhaus 2, 90530 Wendelstein",
+   "location": "TSV Kleinschwarzenlohe e.V., Hans-Seufert Sporthalle Am Schießhaus 2, 90530 Wendelstein",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=TSV%20Kleinschwarzenlohe%20e.V.%2C%20Hans-Seufert%20Sporthalle%20Am%20Schie%C3%9Fhaus%202%2C%2090530%20Wendelstein",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/onlineentry/onlineentry.aspx?id=620B7A27-DF34-4F73-9C0E-F40784A2CD55",
+    "PDF": "https://turniere.badminton.de/uploads/44876.pdf",
+    "Ausschreibung": "https://tsv72.de/artikel/winterturnier-2027"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🏸 [O19] Freizeitturnier 6. Wendelsteiner Winterturnier Bayern O19",
+     "clashes": [
+      "1. D-RLT SAC RV Dresden O19 (XLIV. Traditionsdoppelturnier)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "6499d262-94b0-4d2e-950f-a626a1b15eaf@badminton-kalender",
+   "name": "Freizeitturnier Pfaffenhofener Heilig-Drei-König-Turnier 2027 Bayern O19",
+   "start": "2027-01-06",
+   "end": "2027-01-07",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "18.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Grundschule Niederscheyern",
+   "address": "Schrobenhausener Str. 24, 85276 Pfaffenhofen",
+   "location": "Grundschule Niederscheyern, Schrobenhausener Str. 24, 85276 Pfaffenhofen",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Grundschule%20Niederscheyern%2C%20Schrobenhausener%20Str.%2024%2C%2085276%20Pfaffenhofen",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/6499D262-94B0-4D2E-950F-A626A1B15EAF",
+    "PDF": "https://turniere.badminton.de/uploads/44753.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier Pfaffenhofener Heilig-Drei-König-Turnier 2027 Bayern O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "71037c1e-2251-470a-86b2-96c7e70f8f12@badminton-kalender",
+   "name": "D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)",
+   "start": "2027-01-09",
+   "end": "2027-01-17",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "06.01.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/71037C1E-2251-470A-86B2-96C7E70F8F12",
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/s/B7K5fcTTyYP6ti4"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "📋 [O19] D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)",
+     "clashes": []
+    },
+    "verein-erwachsene": {
+     "title": "📋 [O19] D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "63669602-737f-4f54-ad91-2602b1582496@badminton-kalender",
+   "name": "Südostdeutsche Meisterschaften O19 (2027)",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "type": "Meisterschaft",
+   "category": "B-Level",
+   "org": "GRSO",
+   "deadline": "12.12.2026",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Sporthalle Längenholz",
+   "address": "Marienstr. beim Hallenbad, 71083 Herrenberg",
+   "location": "Sporthalle Längenholz, Marienstr. beim Hallenbad, 71083 Herrenberg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20L%C3%A4ngenholz%2C%20Marienstr.%20beim%20Hallenbad%2C%2071083%20Herrenberg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/63669602-737F-4F54-AD91-2602B1582496",
+    "PDF": "https://turniere.badminton.de/uploads/44352.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🥇 [O19] Südostdeutsche Meisterschaften O19 (2027)",
+     "clashes": [
+      "D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "c0edb92d-329e-4c5b-951a-d2488b797c67@badminton-kalender",
+   "name": "Freizeitturnier 30. Rodinger Drei-Königs-Pokal-Turnier Bayern O19",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "02.01.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Dreifachturnhalle Roding",
+   "address": "Adolf-Kolping-Straße 16, 93426 Roding",
+   "location": "Dreifachturnhalle Roding, Adolf-Kolping-Straße 16, 93426 Roding",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle%20Roding%2C%20Adolf-Kolping-Stra%C3%9Fe%2016%2C%2093426%20Roding",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/onlineentry/onlineentry.aspx?id=C0EDB92D-329E-4C5B-951A-D2488B797C67",
+    "PDF": "https://turniere.badminton.de/uploads/44729.pdf",
+    "Ausschreibung": "https://www.tb03-roding.de/badminton/3-koenigs-turnier/2027/"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🏸 [O19] Freizeitturnier 30. Rodinger Drei-Königs-Pokal-Turnier Bayern O19",
+     "clashes": [
+      "D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "881aa63e-1d58-4906-a6ec-f205740bac7d@badminton-kalender",
+   "name": "1. C-RLT THÜ U13/U17",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "31.12.2026",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel/Doppel",
+    "U17": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sport- u. Festhalle",
+   "address": "Pößnecker Straße 5, 07806 Neustadt an der Orla",
+   "location": "Sport- u. Festhalle, Pößnecker Straße 5, 07806 Neustadt an der Orla",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sport-%20u.%20Festhalle%2C%20P%C3%B6%C3%9Fnecker%20Stra%C3%9Fe%205%2C%2007806%20Neustadt%20an%20der%20Orla",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/881AA63E-1D58-4906-A6EC-F205740BAC7D",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/kg9daiYq6yNtAaA"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 1. C-RLT THÜ U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "a08aceb6-2b1e-4398-a521-9da3344d0ea3@badminton-kalender",
+   "name": "1. C-RLT THÜ U9/U11",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "06.01.2027",
+   "ages": [
+    "U9",
+    "U11"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel"
+   },
+   "also": [],
+   "hall": "Werner-Seelenbinder-Sporthalle",
+   "address": "An der Sporthalle, 07629 Hermsdorf",
+   "location": "Werner-Seelenbinder-Sporthalle, An der Sporthalle, 07629 Hermsdorf",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Werner-Seelenbinder-Sporthalle%2C%20An%20der%20Sporthalle%2C%2007629%20Hermsdorf",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/A08ACEB6-2B1E-4398-A521-9DA3344D0EA3",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/stg4dzZmBY8pp9w"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11] 1. C-RLT THÜ U9/U11",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "a2c50c31-962c-4b05-ad42-064c2f85b5da@badminton-kalender",
+   "name": "1. C-RLT THÜ U15/U19",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "13.01.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Doppel",
+    "U19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sporthalle Nordstraße",
+   "address": "Nordstraße 11, 99427 Weimar",
+   "location": "Sporthalle Nordstraße, Nordstraße 11, 99427 Weimar",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20Nordstra%C3%9Fe%2C%20Nordstra%C3%9Fe%2011%2C%2099427%20Weimar",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/A2C50C31-962C-4B05-AD42-064C2F85B5DA",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/W48WiEWzJL6zARm"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] 1. C-RLT THÜ U15/U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "55547da7-2dbc-4f93-b02c-2b6720cf400c@badminton-kalender",
+   "name": "C-RLT SAH O19",
+   "start": "2027-01-24",
+   "end": "2027-01-25",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "SAH",
+   "deadline": "15.01.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Albrecht-Dürer-Halle",
+   "address": "Albrecht-Dürer-Straße 2, 06217 Merseburg",
+   "location": "Albrecht-Dürer-Halle, Albrecht-Dürer-Straße 2, 06217 Merseburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Albrecht-D%C3%BCrer-Halle%2C%20Albrecht-D%C3%BCrer-Stra%C3%9Fe%202%2C%2006217%20Merseburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/55547DA7-2DBC-4F93-B02C-2B6720CF400C",
+    "Ausschreibung": "https://blsa.de/images/icagenda/files/20270124-c-rlt-sah-ed-o19-merseburg-2.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] C-RLT SAH O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "7830e938-340a-4fd1-b172-51f8e9b7deb0@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ THÜ-Süd U15/U19",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "04.02.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Doppel/Mixed",
+    "U19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "98527 Suhl",
+   "location": "98527 Suhl",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=98527%20Suhl",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/sport/tournament.aspx?id=7830e938-340a-4fd1-b172-51f8e9b7deb0"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U15/U19] Bezirksmeisterschaften THÜ THÜ-Süd U15/U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "acba7e1b-c311-4168-9a27-91b2ceceff34@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ THÜ-Ost U11-U19",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "03.02.2027",
+   "ages": [
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel",
+    "U19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "",
+   "address": "07629 Hermsdorf",
+   "location": "07629 Hermsdorf",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=07629%20Hermsdorf",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/sport/tournament.aspx?id=acba7e1b-c311-4168-9a27-91b2ceceff34"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-Ost U11-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "a63af87f-162c-4d5a-907e-7c2ebff3250e@badminton-kalender",
+   "name": "1. D-RLT THÜ THÜ-Nord U9-U19",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "10.02.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel",
+    "U15": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/A63AF87F-162C-4D5A-907E-7C2EBFF3250E"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Nord U9-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "3eb7c44e-68a3-42de-aa61-df4976d84fd0@badminton-kalender",
+   "name": "1. D-RLT THÜ THÜ-Süd U9-U19",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "10.02.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel",
+    "U19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sporthalle „Am Drachenberg“",
+   "address": "Tulpenweg 2, 98617 Meiningen",
+   "location": "Sporthalle „Am Drachenberg“, Tulpenweg 2, 98617 Meiningen",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20%E2%80%9EAm%20Drachenberg%E2%80%9C%2C%20Tulpenweg%202%2C%2098617%20Meiningen",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/3EB7C44E-68A3-42DE-AA61-DF4976D84FD0"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Süd U9-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "2d63bfe6-d0ad-4dbf-a45b-2aa6c38670a7@badminton-kalender",
+   "name": "1. D-RLT THÜ THÜ-Ost U9-U19",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "10.02.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel",
+    "U15": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "Werner-Seelenbinder-Sporthalle",
+   "address": "An der Sporthalle, 07629 Hermsdorf",
+   "location": "Werner-Seelenbinder-Sporthalle, An der Sporthalle, 07629 Hermsdorf",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Werner-Seelenbinder-Sporthalle%2C%20An%20der%20Sporthalle%2C%2007629%20Hermsdorf",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/2D63BFE6-D0AD-4DBF-A45B-2AA6C38670A7"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Ost U9-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "e1fca9cd25e9df961b240f85df2fea28@badminton-kalender",
+   "name": "D. D-RLT SAC RV Chemnitz U11/O19",
+   "start": "2027-02-28",
+   "end": "2027-03-01",
+   "type": "Rangliste",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "21.02.2027",
+   "ages": [
+    "U11",
+    "O19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "O19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "Ort noch offen",
+   "location": "Ort noch offen",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ort%20noch%20offen",
+   "links": {},
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] D. D-RLT SAC RV Chemnitz U11/O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "a2077ef3-c83b-4a39-aa59-6120b4b551c2@badminton-kalender",
+   "name": "1. D-RLT THÜ THÜ-Nord U13/U17",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "24.02.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel",
+    "U17": "Einzel"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/A2077EF3-C83B-4A39-AA59-6120B4B551C2"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 1. D-RLT THÜ THÜ-Nord U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "5f08bbbf-de45-434f-a251-8c1efc49bfbe@badminton-kalender",
+   "name": "1. D-RLT THÜ THÜ-Süd U13/U17",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "24.02.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel/Doppel/Mixed",
+    "U17": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Halle an der Stadtmauer",
+   "address": "Mauerstr. 1a, 98660 Themar",
+   "location": "Halle an der Stadtmauer, Mauerstr. 1a, 98660 Themar",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Halle%20an%20der%20Stadtmauer%2C%20Mauerstr.%201a%2C%2098660%20Themar",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/5F08BBBF-DE45-434F-A251-8C1EFC49BFBE"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 1. D-RLT THÜ THÜ-Süd U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "abfdaacc19bf70c62361d47ca77beffc@badminton-kalender",
+   "name": "A-RLT O19 (1. DBV-Ranglistenturnier 2027)",
+   "start": "2027-03-12",
+   "end": "2027-03-15",
+   "type": "Rangliste",
+   "category": "A-Level",
+   "org": "DBV",
+   "deadline": "16.02.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "31139 Hildesheim",
+   "location": "31139 Hildesheim",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=31139%20Hildesheim",
+   "links": {},
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] A-RLT O19 (1. DBV-Ranglistenturnier 2027)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "38223f80-9b39-4639-ab31-e87eed27204f@badminton-kalender",
+   "name": "Freizeitturnier 5. SV Esting Cup Bayern O19",
+   "start": "2027-03-13",
+   "end": "2027-03-15",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "07.03.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Mehrzweckhalle Schwaigfeld",
+   "address": "Georgenstraße 9a, 82140 Olching",
+   "location": "Mehrzweckhalle Schwaigfeld, Georgenstraße 9a, 82140 Olching",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Mehrzweckhalle%20Schwaigfeld%2C%20Georgenstra%C3%9Fe%209a%2C%2082140%20Olching",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/38223F80-9B39-4639-AB31-E87EED27204F",
+    "PDF": "https://turniere.badminton.de/uploads/44873.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier 5. SV Esting Cup Bayern O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "c0c56d02-75dd-45fd-88f4-b10b0b85b6d6@badminton-kalender",
+   "name": "2. C-RLT THÜ U9/U11",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "03.03.2027",
+   "ages": [
+    "U9",
+    "U11"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U11": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Turnhalle Sportgymnasium",
+   "address": "Wöllnitzer Straße 40, 07749 Jena",
+   "location": "Turnhalle Sportgymnasium, Wöllnitzer Straße 40, 07749 Jena",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Sportgymnasium%2C%20W%C3%B6llnitzer%20Stra%C3%9Fe%2040%2C%2007749%20Jena",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/C0C56D02-75DD-45FD-88F4-B10B0B85B6D6"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11] 2. C-RLT THÜ U9/U11",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "380dbe23-71b3-4903-8eb4-9e543a24e5a8@badminton-kalender",
+   "name": "C-RLT SAH O19",
+   "start": "2027-03-14",
+   "end": "2027-03-15",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "SAH",
+   "deadline": "05.03.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Bodelandhalle",
+   "address": "Rambergweg 7, 06484 Quedlinburg",
+   "location": "Bodelandhalle, Rambergweg 7, 06484 Quedlinburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Bodelandhalle%2C%20Rambergweg%207%2C%2006484%20Quedlinburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/380dbe23-71b3-4903-8eb4-9e543a24e5a8",
+    "Ausschreibung": "https://blsa.de/images/icagenda/files/20270314-c-rlt-sah-o19-em-quedlinburg-2.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] C-RLT SAH O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "c21cd707c0e33def05a310d38599551e@badminton-kalender",
+   "name": "Deutsche Meisterschaften O19 (75. Deutsche Meisterschaften O19 2027)",
+   "start": "2027-04-08",
+   "end": "2027-04-12",
+   "type": "Meisterschaft",
+   "category": "A-Level",
+   "org": "DBV",
+   "deadline": "10.03.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "07545 Gera",
+   "location": "07545 Gera",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=07545%20Gera",
+   "links": {},
+   "feeds": {
+    "mein-info": {
+     "title": "⚠️ 🥇 [O19] Deutsche Meisterschaften O19 (75. Deutsche Meisterschaften O19 2027)",
+     "clashes": [
+      "1. D-RLT SAC RVO U9"
+     ]
+    }
+   }
+  },
+  {
+   "id": "e412f69c-c7e5-446e-978c-ff7d007c8793@badminton-kalender",
+   "name": "1. D-RLT SAC RVO U9",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "type": "Rangliste",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "27.03.2027",
+   "ages": [
+    "U9",
+    "O19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "O19": "Einzel/Doppel"
+   },
+   "also": [
+    "1. D-RLT SAC RVO O19"
+   ],
+   "hall": "1.BV Görlitz",
+   "address": "Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/16, 02826 Görlitz",
+   "location": "1.BV Görlitz, Emil-von-Schenkendorff-Halle Hugo-Keller-Str. 15/16, 02826 Görlitz",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=1.BV%20G%C3%B6rlitz%2C%20Emil-von-Schenkendorff-Halle%20Hugo-Keller-Str.%2015/16%2C%2002826%20G%C3%B6rlitz",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/E412F69C-C7E5-446E-978C-FF7D007C8793",
+    "PDF": "https://turniere.badminton.de/uploads/44865.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] 1. D-RLT SAC RVO U9",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "3dfbeb26-7c92-42fb-8035-ab440d5534ff@badminton-kalender",
+   "name": "2. C-RLT THÜ U15/U19",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "31.03.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Mixed",
+    "U19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/3DFBEB26-7C92-42FB-8035-AB440D5534FF"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] 2. C-RLT THÜ U15/U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "8a793970b1862377fd160dfef0fca448@badminton-kalender",
+   "name": "Freizeitturnier Altöttinger Badmintonturnier Bayern O19",
+   "start": "2027-04-17",
+   "end": "2027-04-19",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "11.04.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "84503 Altötting",
+   "location": "84503 Altötting",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=84503%20Alt%C3%B6tting",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/44920.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier Altöttinger Badmintonturnier Bayern O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "ac326eeb-a615-4e9b-8c77-72c0bd9e284a@badminton-kalender",
+   "name": "2. D-RLT THÜ Ost U9-U19",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "15.04.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel",
+    "U19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sport- und Festhalle",
+   "address": "Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "location": "Sport- und Festhalle, Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sport-%20und%20Festhalle%2C%20P%C3%B6%C3%9Fnecker%20Stra%C3%9Fe%205%2C%2007806%20Neustadt/Orla",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/AC326EEB-A615-4E9B-8C77-72C0BD9E284A"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] 2. D-RLT THÜ Ost U9-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "5a3cc3f0-534e-45bf-a242-8c39e2a4aa50@badminton-kalender",
+   "name": "2. D-RLT THÜ THÜ Nord U9-U19",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "14.04.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel",
+    "U15": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "Turnhalle Gernrode",
+   "address": "Schulstraße 11, 37339 Gernrode",
+   "location": "Turnhalle Gernrode, Schulstraße 11, 37339 Gernrode",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Gernrode%2C%20Schulstra%C3%9Fe%2011%2C%2037339%20Gernrode",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/5A3CC3F0-534E-45BF-A242-8C39E2A4AA50"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] 2. D-RLT THÜ THÜ Nord U9-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "2248b4bcee07dbc54a9e63538ca7fa97@badminton-kalender",
+   "name": "D-RLT THÜ THÜ Süd U9-U19 (2)",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "14.04.2027",
+   "ages": [
+    "U9",
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel",
+    "U15": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "",
+   "address": "98527 Suhl",
+   "location": "98527 Suhl",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=98527%20Suhl",
+   "links": {},
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11/U15/U19] D-RLT THÜ THÜ Süd U9-U19 (2)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "369ad717-5778-4d33-ab01-53faf1653539@badminton-kalender",
+   "name": "C-RLT SAH O19",
+   "start": "2027-05-09",
+   "end": "2027-05-10",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "SAH",
+   "deadline": "30.04.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Sph. KGS \"Wilhem von Humboldt\"",
+   "address": "Sanddornweg 16, 06122 Halle(Saale)",
+   "location": "Sph. KGS \"Wilhem von Humboldt\", Sanddornweg 16, 06122 Halle(Saale)",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sph.%20KGS%20%22Wilhem%20von%20Humboldt%22%2C%20Sanddornweg%2016%2C%2006122%20Halle%28Saale%29",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/369AD717-5778-4D33-AB01-53FAF1653539",
+    "PDF": "https://turniere.badminton.de/uploads/44584.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] C-RLT SAH O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "6a852b72a4a1d7cf5670bb0b85e001eb@badminton-kalender",
+   "name": "A-RLT O19 (2. DBV-RAnglistenturnier 2027)",
+   "start": "2027-05-21",
+   "end": "2027-05-24",
+   "type": "Rangliste",
+   "category": "A-Level",
+   "org": "DBV",
+   "deadline": "20.04.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "Ort noch offen",
+   "location": "Ort noch offen",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ort%20noch%20offen",
+   "links": {},
+   "feeds": {
+    "mein-info": {
+     "title": "📋 [O19] A-RLT O19 (2. DBV-RAnglistenturnier 2027)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "66e29381-c55c-49c7-8e3a-734c1918d1f0@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ THÜ Süd U9-U17",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "12.05.2027",
+   "ages": [
+    "U9",
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U13": "Einzel/Doppel/Mixed",
+    "U17": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/66E29381-C55C-49C7-8E3A-734C1918D1F0"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U9/U13/U17] Bezirksmeisterschaften THÜ THÜ Süd U9-U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "02c0b74a72068ec27c8fd375c052d60e@badminton-kalender",
+   "name": "Freizeitturnier Erlanger Stadtmeisterschaft O19",
+   "start": "2027-06-05",
+   "end": "2027-06-07",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "",
+   "address": "91052 Erlangen",
+   "location": "91052 Erlangen",
+   "address_exact": false,
+   "maps": "https://www.google.com/maps/search/?api=1&query=91052%20Erlangen",
+   "links": {},
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier Erlanger Stadtmeisterschaft O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "7ba582dd-9b3d-457f-b74b-e34c100e1546@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ Ost U11-U19",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "27.05.2027",
+   "ages": [
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel/Mixed",
+    "U19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Sport- und Festhalle",
+   "address": "Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "location": "Sport- und Festhalle, Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sport-%20und%20Festhalle%2C%20P%C3%B6%C3%9Fnecker%20Stra%C3%9Fe%205%2C%2007806%20Neustadt/Orla",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/7BA582DD-9B3D-457F-B74B-E34C100E1546"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ Ost U11-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "49c1f37a-0eee-4d32-b68b-d43ee0e7304e@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ THÜ Süd U11-U19",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "26.05.2027",
+   "ages": [
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel/Mixed",
+    "U19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "SH Paul-Greifzu-Schule",
+   "address": "Otto-Bruchholz-Straße 2, 98527 Suhl",
+   "location": "SH Paul-Greifzu-Schule, Otto-Bruchholz-Straße 2, 98527 Suhl",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=SH%20Paul-Greifzu-Schule%2C%20Otto-Bruchholz-Stra%C3%9Fe%202%2C%2098527%20Suhl",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/49C1F37A-0EEE-4D32-B68B-D43EE0E7304E"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ Süd U11-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "7e2d2963-6f10-4813-abb9-8fe00fd09104@badminton-kalender",
+   "name": "Bezirksmeisterschaften THÜ THÜ-Nord U11-U19",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "type": "Meisterschaft",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "26.05.2027",
+   "ages": [
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel/Mixed",
+    "U19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/7E2D2963-6F10-4813-ABB9-8FE00FD09104"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-Nord U11-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "bbf13360-b249-4427-be13-20f97439db04@badminton-kalender",
+   "name": "2. D-RLT SAC RVO U9",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "type": "Rangliste",
+   "category": "D1-Level",
+   "org": "SAC",
+   "deadline": "29.05.2027",
+   "ages": [
+    "U9",
+    "O19"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "O19": "Einzel/Doppel"
+   },
+   "also": [
+    "2. D-RLT SAC RVO O19"
+   ],
+   "hall": "TSV Großschönau",
+   "address": "Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a, 02779 Großschönau",
+   "location": "TSV Großschönau, Friedrich-Ludwig-Jahn Sportstätte Hauptstr. 57a, 02779 Großschönau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=TSV%20Gro%C3%9Fsch%C3%B6nau%2C%20Friedrich-Ludwig-Jahn%20Sportst%C3%A4tte%20Hauptstr.%2057a%2C%2002779%20Gro%C3%9Fsch%C3%B6nau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/BBF13360-B249-4427-BE13-20F97439DB04",
+    "PDF": "https://turniere.badminton.de/uploads/44871.pdf"
+   },
+   "feeds": {
+    "mein-sachsen": {
+     "title": "📋 [O19] 2. D-RLT SAC RVO U9",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "e7b8dbaa-5c5d-4ec5-b332-2131d26116fa@badminton-kalender",
+   "name": "3. C-RLT THÜ U13/U17",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "02.06.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel/Doppel",
+    "U17": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Turnhalle Sportgymnasium",
+   "address": "Wöllnitzer Straße 40, 07749 Jena",
+   "location": "Turnhalle Sportgymnasium, Wöllnitzer Straße 40, 07749 Jena",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Sportgymnasium%2C%20W%C3%B6llnitzer%20Stra%C3%9Fe%2040%2C%2007749%20Jena",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/E7B8DBAA-5C5D-4EC5-B332-2131D26116FA"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 3. C-RLT THÜ U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "c83dcefd03f065a15f02158f47d2ffbe@badminton-kalender",
+   "name": "Freizeitturnier 2. Hädefelder Spessart-Cup 2027 Unterfranken O19",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "type": "Meisterschaft",
+   "category": "Freizeitturnier",
+   "org": "BAY",
+   "deadline": "11.06.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Hans-Wilhelm-Renkhoﬀ-Halle",
+   "address": "Am Sportzentrum 5, 97828 Marktheidenfeld",
+   "location": "Hans-Wilhelm-Renkhoﬀ-Halle, Am Sportzentrum 5, 97828 Marktheidenfeld",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Hans-Wilhelm-Renkho%EF%AC%80-Halle%2C%20Am%20Sportzentrum%205%2C%2097828%20Marktheidenfeld",
+   "links": {
+    "PDF": "https://turniere.badminton.de/uploads/44754.pdf"
+   },
+   "feeds": {
+    "mein-info": {
+     "title": "🏸 [O19] Freizeitturnier 2. Hädefelder Spessart-Cup 2027 Unterfranken O19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "6ac752ef-9c9d-48ac-88b7-e6dfd87095a1@badminton-kalender",
+   "name": "3. C-RLT THÜ U15/U19",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "16.06.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Doppel",
+    "U19": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/6AC752EF-9C9D-48AC-88B7-E6DFD87095A1"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] 3. C-RLT THÜ U15/U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "5da88a09-7c1a-40f7-83d9-a45c2fb61980@badminton-kalender",
+   "name": "C-RLT THÜ O19 (20. ENNO-CUP)",
+   "start": "2027-07-03",
+   "end": "2027-07-05",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "23.06.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Ostvorstädtische Turnhalle",
+   "address": "Bauvereinsstraße 49, 07545 Gera",
+   "location": "Ostvorstädtische Turnhalle, Bauvereinsstraße 49, 07545 Gera",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ostvorst%C3%A4dtische%20Turnhalle%2C%20Bauvereinsstra%C3%9Fe%2049%2C%2007545%20Gera",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/5DA88A09-7C1A-40F7-83D9-A45C2FB61980",
+    "Ausschreibung": "https://cloud2.badminton.de/index.php/s/2rPRs7ceFfPcMbD"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "📋 [O19] C-RLT THÜ O19 (20. ENNO-CUP)",
+     "clashes": []
+    },
+    "verein-erwachsene": {
+     "title": "📋 [O19] C-RLT THÜ O19 (20. ENNO-CUP)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "77cfde6f-bf0d-4a89-b8be-7ed5918430f3@badminton-kalender",
+   "name": "3. D-RLT THÜ THÜ Nord U9/U11",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "23.06.2027",
+   "ages": [
+    "U9",
+    "U11"
+   ],
+   "disciplines": {
+    "U9": "Einzel",
+    "U11": "Einzel"
+   },
+   "also": [],
+   "hall": "Turnhalle Gernrode",
+   "address": "Schulstraße 11, 37339 Gernrode",
+   "location": "Turnhalle Gernrode, Schulstraße 11, 37339 Gernrode",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Gernrode%2C%20Schulstra%C3%9Fe%2011%2C%2037339%20Gernrode",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/77CFDE6F-BF0D-4A89-B8BE-7ED5918430F3"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11] 3. D-RLT THÜ THÜ Nord U9/U11",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "27453943-011d-46f8-b493-49020e6cffa4@badminton-kalender",
+   "name": "2. D-RLT THÜ  U13/U17",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "18.08.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel",
+    "U17": "Einzel"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/27453943-011D-46F8-B493-49020E6CFFA4"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 2. D-RLT THÜ  U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "64120b37-a886-4b71-b4e6-fa2222f9cef0@badminton-kalender",
+   "name": "Landesmeisterschaften THÜ U9-U17",
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "type": "Meisterschaft",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "25.08.2027",
+   "ages": [
+    "U9",
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U13": "Einzel/Doppel/Mixed",
+    "U17": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Sporthalle Nordstraße",
+   "address": "Nordstraße 11, 99427 Weimar",
+   "location": "Sporthalle Nordstraße, Nordstraße 11, 99427 Weimar",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20Nordstra%C3%9Fe%2C%20Nordstra%C3%9Fe%2011%2C%2099427%20Weimar",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/64120B37-A886-4B71-B4E6-FA2222F9CEF0"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U9/U13/U17] Landesmeisterschaften THÜ U9-U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "07d87cd0-733e-4332-af05-d608aa82a5a1@badminton-kalender",
+   "name": "Landesmeisterschaften THÜ U11-U19",
+   "start": "2027-09-25",
+   "end": "2027-09-26",
+   "type": "Meisterschaft",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "15.09.2027",
+   "ages": [
+    "U11",
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U11": "Einzel/Doppel",
+    "U15": "Einzel/Doppel/Mixed",
+    "U19": "Einzel/Doppel/Mixed"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/07D87CD0-733E-4332-AF05-D608AA82A5A1"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "🥇 [U11/U15/U19] Landesmeisterschaften THÜ U11-U19",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "455da811-f452-45ef-9700-8598e5e9ae9d@badminton-kalender",
+   "name": "3. D-RLT THÜ Ost U13/U17",
+   "start": "2027-11-06",
+   "end": "2027-11-07",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "28.10.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel",
+    "U17": "Einzel"
+   },
+   "also": [],
+   "hall": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\"",
+   "address": "Brückenstraße 38, 07774 Dornburg-Camburg",
+   "location": "Sporthalle der Regelschule \"Unter den Dornburger Schlössern\", Brückenstraße 38, 07774 Dornburg-Camburg",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20der%20Regelschule%20%22Unter%20den%20Dornburger%20Schl%C3%B6ssern%22%2C%20Br%C3%BCckenstra%C3%9Fe%2038%2C%2007774%20Dornburg-Camburg",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/455DA811-F452-45EF-9700-8598E5E9AE9D"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 3. D-RLT THÜ Ost U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "f3880956-1110-4144-9ca1-3e8efd37f9fa@badminton-kalender",
+   "name": "D-RLT THÜ THÜ Nord U13/U17 (3)",
+   "start": "2027-11-06",
+   "end": "2027-11-07",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "27.10.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel",
+    "U17": "Einzel"
+   },
+   "also": [],
+   "hall": "Turnhalle Gernrode",
+   "address": "Schulstraße 11, 37339 Gernrode",
+   "location": "Turnhalle Gernrode, Schulstraße 11, 37339 Gernrode",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Gernrode%2C%20Schulstra%C3%9Fe%2011%2C%2037339%20Gernrode",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/F3880956-1110-4144-9CA1-3E8EFD37F9FA"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] D-RLT THÜ THÜ Nord U13/U17 (3)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "09af420b-a4b6-4e9b-a66e-73f04b229d1a@badminton-kalender",
+   "name": "C-RLT THÜ U15/U19 (4)",
+   "start": "2027-11-13",
+   "end": "2027-11-14",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "03.11.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel/Mixed",
+    "U19": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Turnhalle Sportgymnasium",
+   "address": "Wöllnitzer Straße 40, 07749 Jena",
+   "location": "Turnhalle Sportgymnasium, Wöllnitzer Straße 40, 07749 Jena",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Turnhalle%20Sportgymnasium%2C%20W%C3%B6llnitzer%20Stra%C3%9Fe%2040%2C%2007749%20Jena",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/09AF420B-A4B6-4E9B-A66E-73F04B229D1A"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] C-RLT THÜ U15/U19 (4)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "e21e88e3-8236-4683-b36a-9399022d7d50@badminton-kalender",
+   "name": "C-RLT THÜ O19 (HOLZLAND MASTERS VIII 2027)",
+   "start": "2027-11-20",
+   "end": "2027-11-22",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "07.11.2027",
+   "ages": [
+    "O19"
+   ],
+   "disciplines": {
+    "O19": "Einzel/Doppel/Mixed"
+   },
+   "also": [
+    "Freizeitturnier HOLZLAND MASTERS VIII 2027 O19"
+   ],
+   "hall": "Werner-Seelenbinder-Halle",
+   "address": "An der Sporthalle, 07629 Hermsdorf",
+   "location": "Werner-Seelenbinder-Halle, An der Sporthalle, 07629 Hermsdorf",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Werner-Seelenbinder-Halle%2C%20An%20der%20Sporthalle%2C%2007629%20Hermsdorf",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/E21E88E3-8236-4683-B36A-9399022D7D50",
+    "Ausschreibung": "https://cloud.badminton.de/index.php/s/c2knDKQFwFHnByG"
+   },
+   "feeds": {
+    "mein-thueringen": {
+     "title": "📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VIII 2027)",
+     "clashes": []
+    },
+    "verein-erwachsene": {
+     "title": "📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VIII 2027)",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "7a149022-141c-47f7-ab5b-a157802b9690@badminton-kalender",
+   "name": "4. C-RLT THÜ U13/U17",
+   "start": "2027-11-20",
+   "end": "2027-11-21",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "11.11.2027",
+   "ages": [
+    "U13",
+    "U17"
+   ],
+   "disciplines": {
+    "U13": "Einzel/Mixed",
+    "U17": "Einzel/Mixed"
+   },
+   "also": [],
+   "hall": "Sport- und Festhalle",
+   "address": "Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "location": "Sport- und Festhalle, Pößnecker Straße 5, 07806 Neustadt/Orla",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Sport-%20und%20Festhalle%2C%20P%C3%B6%C3%9Fnecker%20Stra%C3%9Fe%205%2C%2007806%20Neustadt/Orla",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/7A149022-141C-47F7-AB5B-A157802B9690"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U13/U17] 4. C-RLT THÜ U13/U17",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "d77f3a46-ceaa-40d1-9dc8-c1fd653607bf@badminton-kalender",
+   "name": "4. C-RLT THÜ U9/U11",
+   "start": "2027-11-27",
+   "end": "2027-11-28",
+   "type": "Rangliste",
+   "category": "C2-Level",
+   "org": "THÜ",
+   "deadline": "17.11.2027",
+   "ages": [
+    "U9",
+    "U11"
+   ],
+   "disciplines": {
+    "U9": "Einzel/Doppel",
+    "U11": "Einzel/Doppel"
+   },
+   "also": [],
+   "hall": "Ilm-Sporthalle",
+   "address": "Richard-Bock-Straße 10, 98693 Ilmenau",
+   "location": "Ilm-Sporthalle, Richard-Bock-Straße 10, 98693 Ilmenau",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ilm-Sporthalle%2C%20Richard-Bock-Stra%C3%9Fe%2010%2C%2098693%20Ilmenau",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/D77F3A46-CEAA-40D1-9DC8-C1FD653607BF"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U9/U11] 4. C-RLT THÜ U9/U11",
+     "clashes": []
+    }
+   }
+  },
+  {
+   "id": "7806701c-1e05-401c-9be8-70641121acac@badminton-kalender",
+   "name": "3. D-RLT THÜ THÜ-Nord U15/U19",
+   "start": "2027-12-11",
+   "end": "2027-12-12",
+   "type": "Rangliste",
+   "category": "D2-Level",
+   "org": "THÜ",
+   "deadline": "01.12.2027",
+   "ages": [
+    "U15",
+    "U19"
+   ],
+   "disciplines": {
+    "U15": "Einzel",
+    "U19": "Einzel"
+   },
+   "also": [],
+   "hall": "Evangelische Gemeinschaftsschule Erfurt",
+   "address": "Eugen-Richter-Straße 22, 99085 Erfurt",
+   "location": "Evangelische Gemeinschaftsschule Erfurt, Eugen-Richter-Straße 22, 99085 Erfurt",
+   "address_exact": true,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Evangelische%20Gemeinschaftsschule%20Erfurt%2C%20Eugen-Richter-Stra%C3%9Fe%2022%2C%2099085%20Erfurt",
+   "links": {
+    "turnier.de": "https://dbv.turnier.de/tournament/7806701C-1E05-401C-9BE8-70641121ACAC"
+   },
+   "feeds": {
+    "verein-jugend": {
+     "title": "📋 [U15/U19] 3. D-RLT THÜ THÜ-Nord U15/U19",
+     "clashes": []
+    }
+   }
+  }
+ ]
+}

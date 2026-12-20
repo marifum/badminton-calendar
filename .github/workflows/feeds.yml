@@ -1,0 +1,65 @@
+name: Turnierkalender aktualisieren
+
+on:
+  schedule:
+    # Montag und Donnerstag um 04:00 UTC (05:00/06:00 Uhr deutscher Zeit)
+    - cron: '0 4 * * 1,4'
+  workflow_dispatch:      # manuell starten über "Run workflow"
+  push:
+    branches: [main]
+    paths:                # bei Änderungen am Skript oder an der Kalenderseite sofort neu bauen
+      - 'build_feeds.py'
+      - 'public/index.html'
+      - 'requirements.txt'
+      - '.github/workflows/feeds.yml'
+
+permissions:
+  contents: write         # Adress-Cache und Kalenderdateien zurück ins Repo schreiben
+  pages: write
+  id-token: write
+
+concurrency:
+  group: turnierkalender
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Bibliotheken installieren
+        run: pip install -r requirements.txt
+
+      - name: Kalender erzeugen
+        run: python build_feeds.py
+
+      - name: Adressen und Kalender ins Repo speichern
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ public/
+          git diff --cached --quiet || git commit -m "Turnierkalender aktualisiert ($(date +%d.%m.%Y))"
+          git push
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
