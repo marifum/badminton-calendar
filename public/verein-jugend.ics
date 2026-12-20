@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U13] 3. D-RLT THÜ Nord U9-U13 (GEIMEL KIDS CUP)
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:37b1b581-a7dd-41bf-b70d-3cb8f913cd6f@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
  rnrode\n\nMeldeschluss: 28.10.2026\nRangliste · D2-Level · Veranstalter 
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15] 3. D-RLT THÜ Süd U9-U15
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:1b4ce835-803a-46ba-a7a5-94168b0e29ef@badminton-kalender
 DESCRIPTION:Halle: Sporthalle Gehren\nAdresse: Michael-Bach-Straße\, 9869
  4 Ilmenau\n\nMeldeschluss: 28.10.2026\nRangliste · D2-Level · Veranstalt
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U17/U19] 3. D-RLT THÜ Nord U15-U19 (GEIMEL KIDS CUP)
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:489511d7-f5db-4dc8-b36b-0644e6a727e9@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
  rnrode\n\nMeldeschluss: 29.10.2026\nRangliste · D2-Level · Veranstalter 
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 4. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:b03c6831-e0df-4fb8-a14b-ceead6ed5204@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 04.11.2026\nRangliste 
@@ -76,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] 4. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:10048c7b-a11a-44a9-a2a2-5b0f5ed762c2@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 11.11.2026\nRangliste · C2-Level · Veranstalt
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11] 4. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:032b44e8-6337-4a97-8b17-71cb2edd65c7@badminton-kalender
 DESCRIPTION:Halle: Karl-Theodor-Liebe-Gymnasium\nAdresse: Trebnitzer Str. 
  18\, 07545 Gera\n\nMeldeschluss: 18.11.2026\nRangliste · C2-Level · Vera
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 3. D-RLT THÜ Ost U13/U17
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:dc2adf62-fd9f-4bc7-8af5-fbf06dc9a255@badminton-kalender
 DESCRIPTION:Halle: Sporthalle der Regelschule "Unter den Dornburger Schlö
  ssern"\nAdresse: Brückenstraße 38\, 07774 Dornburg-Camburg\n\nMeldeschlu
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 1. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:881aa63e-1d58-4906-a6ec-f205740bac7d@badminton-kalender
 DESCRIPTION:Halle: Sport- u. Festhalle\nAdresse: Pößnecker Straße 5\, 0
  7806 Neustadt an der Orla\n\nMeldeschluss: 31.12.2026\nRangliste · C2-Lev
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11] 1. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:a08aceb6-2b1e-4398-a521-9da3344d0ea3@badminton-kalender
 DESCRIPTION:Halle: Werner-Seelenbinder-Sporthalle\nAdresse: An der Sportha
  lle\, 07629 Hermsdorf\n\nMeldeschluss: 06.01.2027\nRangliste · C2-Level 
@@ -160,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] 1. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:a2c50c31-962c-4b05-ad42-064c2f85b5da@badminton-kalender
 DESCRIPTION:Halle: Sporthalle Nordstraße\nAdresse: Nordstraße 11\, 99427
   Weimar\n\nMeldeschluss: 13.01.2027\nRangliste · C2-Level · Veranstalter
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U15/U19] Bezirksmeisterschaften THÜ THÜ-Süd U15/U19
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:7830e938-340a-4fd1-b172-51f8e9b7deb0@badminton-kalender
 DESCRIPTION:Adresse: 98527 Suhl\n(Keine genaue Hallenadresse gefunden – 
  bitte Ausschreibung prüfen.)\n\nMeldeschluss: 04.02.2027\nMeisterschaft 
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-Ost U11-U19
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:acba7e1b-c311-4168-9a27-91b2ceceff34@badminton-kalender
 DESCRIPTION:Adresse: 07629 Hermsdorf\n(Keine genaue Hallenadresse gefunden
   – bitte Ausschreibung prüfen.)\n\nMeldeschluss: 03.02.2027\nMeistersch
@@ -210,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Nord U9-U19
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:a63af87f-162c-4d5a-907e-7c2ebff3250e@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 10.02.2027\nRangliste 
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Süd U9-U19
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:3eb7c44e-68a3-42de-aa61-df4976d84fd0@badminton-kalender
 DESCRIPTION:Halle: Sporthalle „Am Drachenberg“\nAdresse: Tulpenweg 2\,
   98617 Meiningen\n\nMeldeschluss: 10.02.2027\nRangliste · D2-Level · Ver
@@ -243,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Ost U9-U19
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:2d63bfe6-d0ad-4dbf-a45b-2aa6c38670a7@badminton-kalender
 DESCRIPTION:Halle: Werner-Seelenbinder-Sporthalle\nAdresse: An der Sportha
  lle\, 07629 Hermsdorf\n\nMeldeschluss: 10.02.2027\nRangliste · D2-Level 
@@ -260,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 1. D-RLT THÜ THÜ-Nord U13/U17
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:a2077ef3-c83b-4a39-aa59-6120b4b551c2@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 24.02.2027\nRangliste 
@@ -276,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 1. D-RLT THÜ THÜ-Süd U13/U17
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:5f08bbbf-de45-434f-a251-8c1efc49bfbe@badminton-kalender
 DESCRIPTION:Halle: Halle an der Stadtmauer\nAdresse: Mauerstr. 1a\, 98660 
  Themar\n\nMeldeschluss: 24.02.2027\nRangliste · D2-Level · Veranstalter 
@@ -291,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11] 2. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:c0c56d02-75dd-45fd-88f4-b10b0b85b6d6@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Sportgymnasium\nAdresse: Wöllnitzer Straße 
  40\, 07749 Jena\n\nMeldeschluss: 03.03.2027\nRangliste · C2-Level · Vera
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] 2. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:3dfbeb26-7c92-42fb-8035-ab440d5534ff@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 31.03.2027\nRangliste · C2-Level · Veranstalt
@@ -321,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] 2. D-RLT THÜ Ost U9-U19
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:ac326eeb-a615-4e9b-8c77-72c0bd9e284a@badminton-kalender
 DESCRIPTION:Halle: Sport- und Festhalle\nAdresse: Pößnecker Straße 5\, 
  07806 Neustadt/Orla\n\nMeldeschluss: 15.04.2027\nRangliste · D2-Level · 
@@ -338,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] 2. D-RLT THÜ THÜ Nord U9-U19
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:5a3cc3f0-534e-45bf-a242-8c39e2a4aa50@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
  rnrode\n\nMeldeschluss: 14.04.2027\nRangliste · D2-Level · Veranstalter 
@@ -353,7 +353,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11/U15/U19] D-RLT THÜ THÜ Süd U9-U19 (2)
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:2248b4bcee07dbc54a9e63538ca7fa97@badminton-kalender
 DESCRIPTION:Adresse: 98527 Suhl\n(Keine genaue Hallenadresse gefunden – 
  bitte Ausschreibung prüfen.)\n\nMeldeschluss: 14.04.2027\nRangliste · D2
@@ -367,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U9/U13/U17] Bezirksmeisterschaften THÜ THÜ Süd U9-U17
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:66e29381-c55c-49c7-8e3a-734c1918d1f0@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 12.05.2027\nMeisterschaft · D2-Level · Verans
@@ -383,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ Ost U11-U19
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:7ba582dd-9b3d-457f-b74b-e34c100e1546@badminton-kalender
 DESCRIPTION:Halle: Sport- und Festhalle\nAdresse: Pößnecker Straße 5\, 
  07806 Neustadt/Orla\n\nMeldeschluss: 27.05.2027\nMeisterschaft · D2-Level
@@ -400,7 +400,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ Süd U11-U19
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:49c1f37a-0eee-4d32-b68b-d43ee0e7304e@badminton-kalender
 DESCRIPTION:Halle: SH Paul-Greifzu-Schule\nAdresse: Otto-Bruchholz-Straße
   2\, 98527 Suhl\n\nMeldeschluss: 26.05.2027\nMeisterschaft · D2-Level · 
@@ -416,7 +416,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-Nord U11-U19
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:7e2d2963-6f10-4813-abb9-8fe00fd09104@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 26.05.2027\nMeistersch
@@ -433,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 3. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:e7b8dbaa-5c5d-4ec5-b332-2131d26116fa@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Sportgymnasium\nAdresse: Wöllnitzer Straße 
  40\, 07749 Jena\n\nMeldeschluss: 02.06.2027\nRangliste · C2-Level · Vera
@@ -448,7 +448,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] 3. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:6ac752ef-9c9d-48ac-88b7-e6dfd87095a1@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 16.06.2027\nRangliste 
@@ -465,7 +465,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11] 3. D-RLT THÜ THÜ Nord U9/U11
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:77cfde6f-bf0d-4a89-b8be-7ed5918430f3@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
  rnrode\n\nMeldeschluss: 23.06.2027\nRangliste · D2-Level · Veranstalter 
@@ -480,7 +480,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 2. D-RLT THÜ  U13/U17
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:27453943-011d-46f8-b493-49020e6cffa4@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 18.08.2027\nRangliste 
@@ -496,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U9/U13/U17] Landesmeisterschaften THÜ U9-U17
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:64120b37-a886-4b71-b4e6-fa2222f9cef0@badminton-kalender
 DESCRIPTION:Halle: Sporthalle Nordstraße\nAdresse: Nordstraße 11\, 99427
   Weimar\n\nMeldeschluss: 25.08.2027\nMeisterschaft · C2-Level · Veransta
@@ -512,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [U11/U15/U19] Landesmeisterschaften THÜ U11-U19
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:07d87cd0-733e-4332-af05-d608aa82a5a1@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 15.09.2027\nMeisterschaft · C2-Level · Verans
@@ -528,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 3. D-RLT THÜ Ost U13/U17
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:455da811-f452-45ef-9700-8598e5e9ae9d@badminton-kalender
 DESCRIPTION:Halle: Sporthalle der Regelschule "Unter den Dornburger Schlö
  ssern"\nAdresse: Brückenstraße 38\, 07774 Dornburg-Camburg\n\nMeldeschlu
@@ -545,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] D-RLT THÜ THÜ Nord U13/U17 (3)
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:f3880956-1110-4144-9ca1-3e8efd37f9fa@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Gernrode\nAdresse: Schulstraße 11\, 37339 Ge
  rnrode\n\nMeldeschluss: 27.10.2027\nRangliste · D2-Level · Veranstalter 
@@ -560,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] C-RLT THÜ U15/U19 (4)
 DTSTART;VALUE=DATE:20271113
 DTEND;VALUE=DATE:20271114
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:09af420b-a4b6-4e9b-a66e-73f04b229d1a@badminton-kalender
 DESCRIPTION:Halle: Turnhalle Sportgymnasium\nAdresse: Wöllnitzer Straße 
  40\, 07749 Jena\n\nMeldeschluss: 03.11.2027\nRangliste · C2-Level · Vera
@@ -575,7 +575,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U13/U17] 4. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:7a149022-141c-47f7-ab5b-a157802b9690@badminton-kalender
 DESCRIPTION:Halle: Sport- und Festhalle\nAdresse: Pößnecker Straße 5\, 
  07806 Neustadt/Orla\n\nMeldeschluss: 11.11.2027\nRangliste · C2-Level · 
@@ -591,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U9/U11] 4. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20271127
 DTEND;VALUE=DATE:20271128
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:d77f3a46-ceaa-40d1-9dc8-c1fd653607bf@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 17.11.2027\nRangliste · C2-Level · Veranstalt
@@ -606,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [U15/U19] 3. D-RLT THÜ THÜ-Nord U15/U19
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
-DTSTAMP:20261220T223546Z
+DTSTAMP:20261220T224112Z
 UID:7806701c-1e05-401c-9be8-70641121acac@badminton-kalender
 DESCRIPTION:Halle: Evangelische Gemeinschaftsschule Erfurt\nAdresse: Eugen
  -Richter-Straße 22\, 99085 Erfurt\n\nMeldeschluss: 01.12.2027\nRangliste 
