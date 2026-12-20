@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:🏸 [O19] Freizeitturnier Mühlhäuser Traditionsturnier O19
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:14322956f031e87b2a1c6b172ffa248f@badminton-kalender
 DESCRIPTION:Adresse: 99974 Mühlhausen\n(Keine genaue Hallenadresse gefund
  en – bitte Ausschreibung prüfen.)\n\nMeisterschaft · Freizeitturnier 
@@ -25,7 +25,7 @@ SUMMARY:⚠️ 🏸 [O19] THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP No
  rd O19
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:2fe60cfa502a12fa80341924c67ad66c@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• C-RLT SAC O19 (50. Internatio
  naler Grenzland-Pokal)\n\nAdresse: 37339 Gernrode\n(Keine genaue Hallenadr
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VII 2026)
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:04dcfc58-4e06-4a15-923e-2c89401f70ef@badminton-kalender
 DESCRIPTION:Halle: Werner-Seelenbinder-Halle\nAdresse: An der Sporthalle\,
   07629 Hermsdorf\n\nGleichzeitig ausgeschrieben als:\n• Freizeitturnier 
@@ -61,7 +61,7 @@ SUMMARY:⚠️ 🥇 [O19] Landesmeisterschaften THÜ O19 (Thüringer Meist
  erschaft)
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:a3824836-cb50-4160-bf2c-fdce297d744a@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• Landesmeisterschaften SAC O19
   (Victor SEM)\n\nHalle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\,
@@ -78,7 +78,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] D-RLT THÜ THÜ-Süd O19 (BM-Süd O19)
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:71037c1e-2251-470a-86b2-96c7e70f8f12@badminton-kalender
 DESCRIPTION:Halle: Ilm-Sporthalle\nAdresse: Richard-Bock-Straße 10\, 9869
  3 Ilmenau\n\nMeldeschluss: 06.01.2027\nRangliste · D2-Level · Veranstalt
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT THÜ O19 (20. ENNO-CUP)
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270705
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:5da88a09-7c1a-40f7-83d9-a45c2fb61980@badminton-kalender
 DESCRIPTION:Halle: Ostvorstädtische Turnhalle\nAdresse: Bauvereinsstraße
   49\, 07545 Gera\n\nMeldeschluss: 23.06.2027\nRangliste · C2-Level · Ver
@@ -110,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT THÜ O19 (HOLZLAND MASTERS VIII 2027)
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271122
-DTSTAMP:20261220T220153Z
+DTSTAMP:20261220T222549Z
 UID:e21e88e3-8236-4683-b36a-9399022d7d50@badminton-kalender
 DESCRIPTION:Halle: Werner-Seelenbinder-Halle\nAdresse: An der Sporthalle\,
   07629 Hermsdorf\n\nGleichzeitig ausgeschrieben als:\n• Freizeitturnier 
