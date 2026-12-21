@@ -11,7 +11,7 @@ SUMMARY:📝 Meldeschluss: [U9/U11/U13] 3. D-RLT THÜ Nord U9-U13 (GEIMEL
  KIDS CUP)
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-37b1b581-a7dd-41bf-b70d-3cb8f913cd6f@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 28.10.2026\n\nTurnier: 3. D-RLT 
  THÜ Nord U9-U13 (GEIMEL KIDS CUP)\nTermin: Sa 07.11.2026\nAltersklassen: 
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15] 3. D-RLT THÜ Süd U9-U15
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-1b4ce835-803a-46ba-a7a5-94168b0e29ef@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 28.10.2026\n\nTurnier: 3. D-RLT 
  THÜ Süd U9-U15\nTermin: Sa 07.11.2026\nAltersklassen: U9/U11/U15\nHalle:
@@ -55,7 +55,7 @@ SUMMARY:📝 Meldeschluss: [U15/U17/U19] 3. D-RLT THÜ Nord U15-U19 (GEIME
  L KIDS CUP)
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-489511d7-f5db-4dc8-b36b-0644e6a727e9@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 29.10.2026\n\nTurnier: 3. D-RL
  T THÜ Nord U15-U19 (GEIMEL KIDS CUP)\nTermin: So 08.11.2026\nAltersklasse
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 4. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-b03c6831-e0df-4fb8-a14b-ceead6ed5204@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 04.11.2026\n\nTurnier: 4. C-RLT 
  THÜ U13/U17\nTermin: Sa 14.11.2026\nAltersklassen: U13/U17\nHalle: Evange
@@ -99,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] 4. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-10048c7b-a11a-44a9-a2a2-5b0f5ed762c2@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 11.11.2026\n\nTurnier: 4. C-RLT 
  THÜ U15/U19\nTermin: Sa 21.11.2026\nAltersklassen: U15/U19\nHalle: Ilm-Sp
@@ -120,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11] 4. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-032b44e8-6337-4a97-8b17-71cb2edd65c7@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 18.11.2026\n\nTurnier: 4. C-RLT 
  THÜ U9/U11\nTermin: Sa 28.11.2026\nAltersklassen: U9/U11\nHalle: Karl-The
@@ -141,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 3. D-RLT THÜ Ost U13/U17
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-dc2adf62-fd9f-4bc7-8af5-fbf06dc9a255@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 02.12.2026\n\nTurnier: 3. D-RLT 
  THÜ Ost U13/U17\nTermin: Sa 12.12.2026\nAltersklassen: U13/U17\nHalle: Sp
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 1. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-881aa63e-1d58-4906-a6ec-f205740bac7d@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 31.12.2026\n\nTurnier: 1. C-RL
  T THÜ U13/U17\nTermin: Sa 09.01.2027\nAltersklassen: U13/U17\nHalle: Spor
@@ -186,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11] 1. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-a08aceb6-2b1e-4398-a521-9da3344d0ea3@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 06.01.2027\n\nTurnier: 1. C-RLT 
  THÜ U9/U11\nTermin: Sa 16.01.2027\nAltersklassen: U9/U11\nHalle: Werner-S
@@ -208,7 +208,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] 1. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-a2c50c31-962c-4b05-ad42-064c2f85b5da@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 13.01.2027\n\nTurnier: 1. C-RLT 
  THÜ U15/U19\nTermin: Sa 23.01.2027\nAltersklassen: U15/U19\nHalle: Sporth
@@ -230,7 +230,7 @@ SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-
  Ost U11-U19
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-acba7e1b-c311-4168-9a27-91b2ceceff34@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.02.2027\n\nTurnier: Bezirksme
  isterschaften THÜ THÜ-Ost U11-U19\nTermin: Sa 13.02.2027\nAltersklassen:
@@ -253,7 +253,7 @@ SUMMARY:📝 Meldeschluss: [U15/U19] Bezirksmeisterschaften THÜ THÜ-Süd
   U15/U19
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-7830e938-340a-4fd1-b172-51f8e9b7deb0@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 04.02.2027\n\nTurnier: Bezirks
  meisterschaften THÜ THÜ-Süd U15/U19\nTermin: Sa 13.02.2027\nAltersklass
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Nord U9-U19
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-a63af87f-162c-4d5a-907e-7c2ebff3250e@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
  THÜ THÜ-Nord U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U1
@@ -298,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Süd U9-U19
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-3eb7c44e-68a3-42de-aa61-df4976d84fd0@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
  THÜ THÜ-Süd U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U1
@@ -319,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 1. D-RLT THÜ THÜ-Ost U9-U19
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-2d63bfe6-d0ad-4dbf-a45b-2aa6c38670a7@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 10.02.2027\n\nTurnier: 1. D-RLT 
  THÜ THÜ-Ost U9-U19\nTermin: Sa 20.02.2027\nAltersklassen: U9/U11/U15/U19
@@ -342,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 1. D-RLT THÜ THÜ-Nord U13/U17
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-a2077ef3-c83b-4a39-aa59-6120b4b551c2@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 24.02.2027\n\nTurnier: 1. D-RLT 
  THÜ THÜ-Nord U13/U17\nTermin: Sa 06.03.2027\nAltersklassen: U13/U17\nHal
@@ -365,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 1. D-RLT THÜ THÜ-Süd U13/U17
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-5f08bbbf-de45-434f-a251-8c1efc49bfbe@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 24.02.2027\n\nTurnier: 1. D-RLT 
  THÜ THÜ-Süd U13/U17\nTermin: Sa 06.03.2027\nAltersklassen: U13/U17\nHal
@@ -386,7 +386,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11] 2. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-c0c56d02-75dd-45fd-88f4-b10b0b85b6d6@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.03.2027\n\nTurnier: 2. C-RLT 
  THÜ U9/U11\nTermin: Sa 13.03.2027\nAltersklassen: U9/U11\nHalle: Turnhall
@@ -406,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] 2. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-3dfbeb26-7c92-42fb-8035-ab440d5534ff@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 31.03.2027\n\nTurnier: 2. C-RLT 
  THÜ U15/U19\nTermin: Sa 10.04.2027\nAltersklassen: U15/U19\nHalle: Ilm-Sp
@@ -426,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 2. D-RLT THÜ THÜ Nord U9-U19
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-5a3cc3f0-534e-45bf-a242-8c39e2a4aa50@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 14.04.2027\n\nTurnier: 2. D-RLT 
  THÜ THÜ Nord U9-U19\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/U1
@@ -448,7 +448,7 @@ SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] D-RLT THÜ THÜ Süd U9-U19 (2
  )
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-2248b4bcee07dbc54a9e63538ca7fa97@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 14.04.2027\n\nTurnier: D-RLT TH
  Ü THÜ Süd U9-U19 (2)\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/
@@ -466,7 +466,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11/U15/U19] 2. D-RLT THÜ Ost U9-U19
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-ac326eeb-a615-4e9b-8c77-72c0bd9e284a@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 15.04.2027\n\nTurnier: 2. D-RL
  T THÜ Ost U9-U19\nTermin: Sa 24.04.2027\nAltersklassen: U9/U11/U15/U19\nH
@@ -488,7 +488,7 @@ SUMMARY:📝 Meldeschluss: [U9/U13/U17] Bezirksmeisterschaften THÜ THÜ S
  üd U9-U17
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-66e29381-c55c-49c7-8e3a-734c1918d1f0@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 12.05.2027\n\nTurnier: Bezirksme
  isterschaften THÜ THÜ Süd U9-U17\nTermin: Sa 22.05.2027\nAltersklassen:
@@ -511,7 +511,7 @@ SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ
  Süd U11-U19
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-49c1f37a-0eee-4d32-b68b-d43ee0e7304e@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 26.05.2027\n\nTurnier: Bezirksme
  isterschaften THÜ THÜ Süd U11-U19\nTermin: Sa 05.06.2027\nAltersklassen
@@ -534,7 +534,7 @@ SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ THÜ-
  Nord U11-U19
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-7e2d2963-6f10-4813-abb9-8fe00fd09104@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 26.05.2027\n\nTurnier: Bezirksme
  isterschaften THÜ THÜ-Nord U11-U19\nTermin: Sa 05.06.2027\nAltersklassen
@@ -558,7 +558,7 @@ SUMMARY:📝 Meldeschluss: [U11/U15/U19] Bezirksmeisterschaften THÜ Ost U
  11-U19
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-7ba582dd-9b3d-457f-b74b-e34c100e1546@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 27.05.2027\n\nTurnier: Bezirks
  meisterschaften THÜ Ost U11-U19\nTermin: Sa 05.06.2027\nAltersklassen: U1
@@ -581,7 +581,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 3. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-e7b8dbaa-5c5d-4ec5-b332-2131d26116fa@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 02.06.2027\n\nTurnier: 3. C-RLT 
  THÜ U13/U17\nTermin: Sa 12.06.2027\nAltersklassen: U13/U17\nHalle: Turnha
@@ -601,7 +601,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] 3. C-RLT THÜ U15/U19
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-6ac752ef-9c9d-48ac-88b7-e6dfd87095a1@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 16.06.2027\n\nTurnier: 3. C-RLT 
  THÜ U15/U19\nTermin: Sa 26.06.2027\nAltersklassen: U15/U19\nHalle: Evange
@@ -622,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11] 3. D-RLT THÜ THÜ Nord U9/U11
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-77cfde6f-bf0d-4a89-b8be-7ed5918430f3@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 23.06.2027\n\nTurnier: 3. D-RLT 
  THÜ THÜ Nord U9/U11\nTermin: Sa 03.07.2027\nAltersklassen: U9/U11\nHalle
@@ -643,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 2. D-RLT THÜ  U13/U17
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-27453943-011d-46f8-b493-49020e6cffa4@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 18.08.2027\n\nTurnier: 2. D-RLT 
  THÜ  U13/U17\nTermin: Sa 28.08.2027\nAltersklassen: U13/U17\nHalle: Evang
@@ -665,7 +665,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U13/U17] Landesmeisterschaften THÜ U9-U17
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-64120b37-a886-4b71-b4e6-fa2222f9cef0@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 25.08.2027\n\nTurnier: Landesmei
  sterschaften THÜ U9-U17\nTermin: Sa 04.09.2027\nAltersklassen: U9/U13/U17
@@ -687,7 +687,7 @@ SUMMARY:📝 Meldeschluss: [U11/U15/U19] Landesmeisterschaften THÜ U11-U1
  9
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-07d87cd0-733e-4332-af05-d608aa82a5a1@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 15.09.2027\n\nTurnier: Landesmei
  sterschaften THÜ U11-U19\nTermin: Sa 25.09.2027\nAltersklassen: U11/U15/U
@@ -708,7 +708,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] D-RLT THÜ THÜ Nord U13/U17 (3)
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-f3880956-1110-4144-9ca1-3e8efd37f9fa@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 27.10.2027\n\nTurnier: D-RLT TH
  Ü THÜ Nord U13/U17 (3)\nTermin: Sa 06.11.2027\nAltersklassen: U13/U17\nH
@@ -729,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 3. D-RLT THÜ Ost U13/U17
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-455da811-f452-45ef-9700-8598e5e9ae9d@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 28.10.2027\n\nTurnier: 3. D-RL
  T THÜ Ost U13/U17\nTermin: Sa 06.11.2027\nAltersklassen: U13/U17\nHalle: 
@@ -751,7 +751,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] C-RLT THÜ U15/U19 (4)
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-09af420b-a4b6-4e9b-a66e-73f04b229d1a@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 03.11.2027\n\nTurnier: C-RLT TH
  Ü U15/U19 (4)\nTermin: Sa 13.11.2027\nAltersklassen: U15/U19\nHalle: Turn
@@ -771,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U13/U17] 4. C-RLT THÜ U13/U17
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-7a149022-141c-47f7-ab5b-a157802b9690@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Donnerstag\, 11.11.2027\n\nTurnier: 4. C-RL
  T THÜ U13/U17\nTermin: Sa 20.11.2027\nAltersklassen: U13/U17\nHalle: Spor
@@ -792,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U9/U11] 4. C-RLT THÜ U9/U11
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-d77f3a46-ceaa-40d1-9dc8-c1fd653607bf@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 17.11.2027\n\nTurnier: 4. C-RLT 
  THÜ U9/U11\nTermin: Sa 27.11.2027\nAltersklassen: U9/U11\nHalle: Ilm-Spor
@@ -812,7 +812,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Meldeschluss: [U15/U19] 3. D-RLT THÜ THÜ-Nord U15/U19
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
-DTSTAMP:20261220T224112Z
+DTSTAMP:20261221T113339Z
 UID:meldeschluss-7806701c-1e05-401c-9be8-70641121acac@badminton-kalender
 DESCRIPTION:📝 Meldeschluss: Mittwoch\, 01.12.2027\n\nTurnier: 3. D-RLT 
  THÜ THÜ-Nord U15/U19\nTermin: Sa 11.12.2027\nAltersklassen: U15/U19\nHal
