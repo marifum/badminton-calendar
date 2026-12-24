@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:⚠️ 📋 [O19] A-RLT O19 (4. DBV-Ranglistenturnier 2026)
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:2321da58-783d-4241-ad1b-3889bbf79c27@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• C-RLT SAC O19 (50. Internatio
  naler Grenzland-Pokal)\n• THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP 
@@ -29,7 +29,7 @@ SUMMARY:⚠️ 🥇 [O19] Bezirksmeisterschaften BAY Oberbayern O19 (OBB E
  inzelmeisterschaften Aktive)
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:d3a2626e-e349-4dcd-a569-1594d2f16d4e@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• C-RLT SAC O19 (50. Internatio
  naler Grenzland-Pokal)\n• THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP 
@@ -49,7 +49,7 @@ SUMMARY:⚠️ 🥇 [O19] Bezirksmeisterschaften BAY Franken O19 (Fränkis
  che Bezirksmeisterschaft)
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:e8e28674-833a-494f-8615-17f5e1d9de38@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• C-RLT SAC O19 (50. Internatio
  naler Grenzland-Pokal)\n• THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP 
@@ -69,7 +69,7 @@ SUMMARY:⚠️ 🏸 [O19] Freizeitturnier 11. Bachtal Badminton Cup 2026 S
  chwaben O19
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:1fa3828b-e1ed-46c6-bf38-06095c749b56@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• C-RLT SAC O19 (50. Internatio
  naler Grenzland-Pokal)\n• THÜ-Nord.Freizeitturnier 9. GEIMEL-NIGHT-CUP 
@@ -87,7 +87,7 @@ BEGIN:VEVENT
 SUMMARY:🥇 [O19] Landesmeisterschaften SAH O19
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:1d01ec21-744e-4e96-a39a-735a02ea33e5@badminton-kalender
 DESCRIPTION:Halle: Rischmühlenhalle\nAdresse: Rischnmühle 3\, 06217 Mers
  eburg\n\nMeldeschluss: 20.11.2026\nMeisterschaft · C2-Level · Veranstalt
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:⚠️ 📋 [O19] E-RLT BAY Oberbayern O19 (Nikolausturnier 2026)
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:3fae0328ef7b40e13f99e352ec748746@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• Landesmeisterschaften SAC O19
   (Victor SEM)\n• Landesmeisterschaften THÜ O19 (Thüringer Meisterschaf
@@ -121,7 +121,7 @@ SUMMARY:⚠️ 🥇 [O19] Landesmeisterschaften BAY O19 (71. BBV-Victor-Me
  isterschaft der Aktiven / 23. Bay. Bezirksligen EM der Aktiven)
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:5e0280a7-9638-4ca4-b45a-e7f7691d8a52@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• Landesmeisterschaften SAC O19
   (Victor SEM)\n• Landesmeisterschaften THÜ O19 (Thüringer Meisterschaf
@@ -139,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:⚠️ 🏸 [O19] Freizeitturnier OCS Xmas Turnier 2026 Bayern O19
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:031e865a80544abd686156a617bf1aa5@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• Landesmeisterschaften SAC O19
   (Victor SEM)\n• Landesmeisterschaften THÜ O19 (Thüringer Meisterschaf
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:⚠️ 🏸 [O19] Freizeitturnier Glühweinturnier Aichach O19
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:68711e0849abc74749a37017b95a23f3@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• Landesmeisterschaften SAC O19
   (Victor SEM)\n• Landesmeisterschaften THÜ O19 (Thüringer Meisterschaf
@@ -172,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT SAH O19
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:833d859a-4c01-4d7f-9e15-9a4a5d135ebb@badminton-kalender
 DESCRIPTION:Halle: Sph. KGS "Wilhelm von Humboldt"\nAdresse: Saddornweg 16
  \, 06122 Halle(Saale)\n\nMeldeschluss: 04.12.2026\nRangliste · C2-Level 
@@ -191,7 +191,7 @@ SUMMARY:🏸 [O19] Freizeitturnier Winterturnier Freystadt - Offene Kreis-
   und Stadtmeisterschaften Bayern O19
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:c40997db325e8a322f35f77faed06810@badminton-kalender
 DESCRIPTION:Halle: Mehrzweckhalle Freystadt\nAdresse: Allersberger Straße
   11\, 92342 Freystadt\n\nMeldeschluss: 27.12.2026\nMeisterschaft · Freize
@@ -208,7 +208,7 @@ SUMMARY:⚠️ 🏸 [O19] Freizeitturnier 6. Wendelsteiner Winterturnier B
  ayern O19
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:620b7a27-df34-4f73-9c0e-f40784a2cd55@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• 1. D-RLT SAC RV Dresden O19 (
  XLIV. Traditionsdoppelturnier)\n\nHalle: TSV Kleinschwarzenlohe e.V.\nAdre
@@ -230,7 +230,7 @@ SUMMARY:🏸 [O19] Freizeitturnier Pfaffenhofener Heilig-Drei-König-Turni
  er 2027 Bayern O19
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:6499d262-94b0-4d2e-950f-a626a1b15eaf@badminton-kalender
 DESCRIPTION:Halle: Grundschule Niederscheyern\nAdresse: Schrobenhausener S
  tr. 24\, 85276 Pfaffenhofen\n\nMeldeschluss: 18.12.2026\nMeisterschaft · 
@@ -247,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:⚠️ 🥇 [O19] Südostdeutsche Meisterschaften O19 (2027)
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:63669602-737f-4f54-ad91-2602b1582496@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• D-RLT THÜ THÜ-Süd O19 (BM-
  Süd O19)\n\nHalle: Sporthalle Längenholz\nAdresse: Marienstr. beim Halle
@@ -266,7 +266,7 @@ SUMMARY:⚠️ 🏸 [O19] Freizeitturnier 30. Rodinger Drei-Königs-Pokal-
  Turnier Bayern O19
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:c0edb92d-329e-4c5b-951a-d2488b797c67@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• D-RLT THÜ THÜ-Süd O19 (BM-
  Süd O19)\n\nHalle: Dreifachturnhalle Roding\nAdresse: Adolf-Kolping-Stra
@@ -287,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT SAH O19
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:55547da7-2dbc-4f93-b02c-2b6720cf400c@badminton-kalender
 DESCRIPTION:Halle: Albrecht-Dürer-Halle\nAdresse: Albrecht-Dürer-Straße
   2\, 06217 Merseburg\n\nMeldeschluss: 15.01.2027\nRangliste · C2-Level ·
@@ -304,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] A-RLT O19 (1. DBV-Ranglistenturnier 2027)
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:abfdaacc19bf70c62361d47ca77beffc@badminton-kalender
 DESCRIPTION:Adresse: 31139 Hildesheim\n(Keine genaue Hallenadresse gefunde
  n – bitte Ausschreibung prüfen.)\n\nMeldeschluss: 16.02.2027\nRangliste
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:🏸 [O19] Freizeitturnier 5. SV Esting Cup Bayern O19
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:38223f80-9b39-4639-ab31-e87eed27204f@badminton-kalender
 DESCRIPTION:Halle: Mehrzweckhalle Schwaigfeld\nAdresse: Georgenstraße 9a
  \, 82140 Olching\n\nMeldeschluss: 07.03.2027\nMeisterschaft · Freizeittur
@@ -333,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT SAH O19
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:380dbe23-71b3-4903-8eb4-9e543a24e5a8@badminton-kalender
 DESCRIPTION:Halle: Bodelandhalle\nAdresse: Rambergweg 7\, 06484 Quedlinbur
  g\n\nMeldeschluss: 05.03.2027\nRangliste · C2-Level · Veranstalter SAH\n
@@ -350,7 +350,7 @@ SUMMARY:⚠️ 🥇 [O19] Deutsche Meisterschaften O19 (75. Deutsche Meist
  erschaften O19 2027)
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:c21cd707c0e33def05a310d38599551e@badminton-kalender
 DESCRIPTION:⚠️ Überschneidung mit:\n• 1. D-RLT SAC RVO U9\n\nAdress
  e: 07545 Gera\n(Keine genaue Hallenadresse gefunden – bitte Ausschreibun
@@ -365,7 +365,7 @@ SUMMARY:🏸 [O19] Freizeitturnier Altöttinger Badmintonturnier Bayern O1
  9
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:8a793970b1862377fd160dfef0fca448@badminton-kalender
 DESCRIPTION:Adresse: 84503 Altötting\n(Keine genaue Hallenadresse gefunde
  n – bitte Ausschreibung prüfen.)\n\nMeldeschluss: 11.04.2027\nMeistersc
@@ -380,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] C-RLT SAH O19
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:369ad717-5778-4d33-ab01-53faf1653539@badminton-kalender
 DESCRIPTION:Halle: Sph. KGS "Wilhem von Humboldt"\nAdresse: Sanddornweg 16
  \, 06122 Halle(Saale)\n\nMeldeschluss: 30.04.2027\nRangliste · C2-Level 
@@ -397,7 +397,7 @@ BEGIN:VEVENT
 SUMMARY:📋 [O19] A-RLT O19 (2. DBV-RAnglistenturnier 2027)
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:6a852b72a4a1d7cf5670bb0b85e001eb@badminton-kalender
 DESCRIPTION:Adresse: Ort noch offen\n(Keine genaue Hallenadresse gefunden 
  – bitte Ausschreibung prüfen.)\n\nMeldeschluss: 20.04.2027\nRangliste 
@@ -410,7 +410,7 @@ BEGIN:VEVENT
 SUMMARY:🏸 [O19] Freizeitturnier Erlanger Stadtmeisterschaft O19
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270607
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:02c0b74a72068ec27c8fd375c052d60e@badminton-kalender
 DESCRIPTION:Adresse: 91052 Erlangen\n(Keine genaue Hallenadresse gefunden 
  – bitte Ausschreibung prüfen.)\n\nMeisterschaft · Freizeitturnier · V
@@ -424,7 +424,7 @@ SUMMARY:🏸 [O19] Freizeitturnier 2. Hädefelder Spessart-Cup 2027 Unterf
  ranken O19
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
-DTSTAMP:20261221T113339Z
+DTSTAMP:20261224T111229Z
 UID:c83dcefd03f065a15f02158f47d2ffbe@badminton-kalender
 DESCRIPTION:Halle: Hans-Wilhelm-Renkhoﬀ-Halle\nAdresse: Am Sportzentrum 
  5\, 97828 Marktheidenfeld\n\nMeldeschluss: 11.06.2027\nMeisterschaft · Fr
